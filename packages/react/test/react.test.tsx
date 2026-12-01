@@ -12,14 +12,26 @@ describe("icon component", () => {
     expect(html).toContain('viewBox="0 0 16 16"');
     expect(html).toContain('shape-rendering="crispEdges"');
     expect(html).toContain('aria-hidden="true"');
-    expect(html).toContain("<style>");
+    expect(html).toContain('data-href="pxu-heart"');
     expect(html).toContain('fill="currentColor"');
     expect(html).toContain('class="pxu-f pxu-heart-big"');
   });
 
+  it("emits each icon's CSS once however many copies render (React 19 hoisting)", () => {
+    const html = renderToStaticMarkup(
+      <div>
+        <HeartIcon />
+        <HeartIcon size={48} />
+        <BellIcon />
+      </div>,
+    );
+    expect(html.match(/@keyframes pxu-heart-hover-big/g)).toHaveLength(1);
+    expect(html.match(/@keyframes pxu-bell-hover-left/g)).toHaveLength(1);
+  });
+
   it("is static with animate={false}", () => {
     const html = renderToStaticMarkup(<HeartIcon animate={false} />);
-    expect(html).not.toContain("<style>");
+    expect(html).not.toContain("<style");
     expect(html).not.toContain("pxu-auto");
   });
 
@@ -28,7 +40,7 @@ describe("icon component", () => {
   });
 
   it("falls back to static for a state the icon doesn't have", () => {
-    expect(renderToStaticMarkup(<HeartIcon animate="idle" />)).not.toContain("<style>");
+    expect(renderToStaticMarkup(<HeartIcon animate="idle" />)).not.toContain("<style");
   });
 
   it("supports size, width/height, color, className, title and extra SVG props", () => {

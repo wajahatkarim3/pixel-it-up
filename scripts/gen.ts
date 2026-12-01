@@ -3,7 +3,7 @@
  *   pnpm gen
  * Never edit generated files by hand: change the icon JSON and run this again.
  */
-import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import {
   ANIM_STATES,
@@ -54,6 +54,10 @@ for (const icon of icons) {
   for (const state of ANIM_STATES)
     if (icon.animations[state]) write(`svg/animated/${icon.name}-${state}.svg`, toSvg(icon, { play: state }) + "\n");
 }
+
+// The site serves these as static files (fetched on demand, not embedded in the page).
+rmSync(join(root, "apps/site/public/svg"), { recursive: true, force: true });
+cpSync(join(root, "svg"), join(root, "apps/site/public/svg"), { recursive: true });
 
 // ---------- packages/react ----------
 const RG = "packages/react/src/generated";

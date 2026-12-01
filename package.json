@@ -8,7 +8,7 @@
     "build": "pnpm gen && turbo run build",
     "test": "pnpm gen && turbo run test",
     "typecheck": "pnpm gen && turbo run typecheck",
-    "dev": "turbo run dev",
+    "dev": "pnpm gen && turbo run dev --filter site",
     "preview": "tsx scripts/preview.ts"
   },
   "devDependencies": {

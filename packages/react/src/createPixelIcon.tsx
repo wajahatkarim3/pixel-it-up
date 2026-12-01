@@ -81,7 +81,7 @@ export function createPixelIcon(data: PixelIconData) {
     if (animated) cls.push(play === "auto" ? "pxu-auto" : `pxu-play-${play}`);
     if (className) cls.push(className);
 
-    return (
+    const svg = (
       <svg
         xmlns="http://www.w3.org/2000/svg"
         width={width ?? size}
@@ -98,7 +98,6 @@ export function createPixelIcon(data: PixelIconData) {
         {title ? <title>{title}</title> : null}
         {animated ? (
           <>
-            <style>{data.css}</style>
             {layers(mode.sh, over)}
             {data.frames!.map((f, i) => (
               <g key={f} className={`pxu-f pxu-${data.name}-${f}`}>
@@ -110,6 +109,17 @@ export function createPixelIcon(data: PixelIconData) {
           layers(mode.s, over)
         )}
       </svg>
+    );
+    if (!animated) return svg;
+    // React 19 hoists this <style> into <head> once per icon type (keyed by href), however many copies render.
+    // React 18 renders it in place next to the svg, which also works.
+    return (
+      <>
+        <style href={`pxu-${data.name}`} precedence="pxu">
+          {data.css}
+        </style>
+        {svg}
+      </>
     );
   }
   Icon.displayName = `${data.name.split("-").map((w) => w[0]!.toUpperCase() + w.slice(1)).join("")}Icon`;
