@@ -1,9 +1,9 @@
 export * from "./types";
 export { validateIcon, parseIcon, IconError } from "./validate";
-export { frameGrid, gridRows } from "./grid";
+export { frameGrid, gridRows, withoutFace } from "./grid";
 export { mergeRects, rectsToPath, pathToRects } from "./rects";
 export { buildCss, playClass } from "./css";
-export { compileIcon } from "./compile";
+export { compileIcon, bodyKey, faceKey } from "./compile";
 export { toSvg, layerToSvg, type SvgOptions } from "./svg";
 
 /** "arrow-left" -> "ArrowLeft" */

@@ -2,18 +2,43 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/wajahatkarim3/pixel-it-up/schema/icon.schema.json",
   "title": "Pixel It Up icon",
-  "description": "One icon: a 16x16 grid of palette roles, plus optional frames and animations. Rows are strings, one character per pixel: . empty, x ink, a accent, s shade, h highlight.",
+  "description": "One icon: a 16x16 grid of palette roles, plus optional frames and animations. Rows are strings, one character per pixel: . empty, o outline, b body, h highlight, s shade, a accent, w white, k detail, e eye, p blush (e and p draw as body unless the face is on).",
   "type": "object",
-  "required": ["name", "tags", "category", "size", "base"],
+  "required": [
+    "name",
+    "tags",
+    "category",
+    "size",
+    "base"
+  ],
   "additionalProperties": false,
   "$defs": {
-    "row": { "type": "string", "pattern": "^[.xash]{16}$", "description": "16 cells: . empty, x ink, a accent, s shade (50% in mono), h highlight (color mode only)" },
-    "grid": { "type": "array", "items": { "$ref": "#/$defs/row" }, "minItems": 16, "maxItems": 16 },
-    "frameId": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
-    "hex": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "row": {
+      "type": "string",
+      "pattern": "^[.obhsawkep]{16}$",
+      "description": "16 cells: . empty, o outline, b body, h highlight, s shade, a accent, w white, k detail, e eye, p blush"
+    },
+    "grid": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/row"
+      },
+      "minItems": 16,
+      "maxItems": 16
+    },
+    "frameId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
     "animation": {
       "type": "object",
-      "required": ["seq"],
+      "required": [
+        "seq"
+      ],
       "additionalProperties": false,
       "properties": {
         "seq": {
@@ -22,45 +47,132 @@
           "description": "Steps of [frameId, milliseconds]. Use \"base\" for the base grid.",
           "items": {
             "type": "array",
-            "prefixItems": [{ "$ref": "#/$defs/frameId" }, { "type": "integer", "minimum": 16, "maximum": 10000 }],
+            "prefixItems": [
+              {
+                "$ref": "#/$defs/frameId"
+              },
+              {
+                "type": "integer",
+                "minimum": 16,
+                "maximum": 10000
+              }
+            ],
             "minItems": 2,
             "maxItems": 2
           }
         },
-        "loop": { "type": "boolean", "description": "Default: true for idle and hover, false for active." }
+        "loop": {
+          "type": "boolean",
+          "description": "Default: true for idle and hover, false for active."
+        }
       }
     }
   },
   "properties": {
-    "$schema": { "type": "string" },
-    "name": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "kebab-case, same as the file name" },
-    "title": { "type": "string", "description": "Display name. Default: name in Title Case." },
-    "tags": { "type": "array", "items": { "type": "string" }, "description": "Search keywords" },
-    "category": { "type": "string" },
-    "size": { "const": 16 },
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "kebab-case, same as the file name"
+    },
+    "title": {
+      "type": "string",
+      "description": "Display name. Default: name in Title Case."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Search keywords"
+    },
+    "category": {
+      "type": "string"
+    },
+    "size": {
+      "const": 16
+    },
     "colors": {
       "type": "object",
       "description": "Color-mode palette. Missing roles use the library defaults.",
       "additionalProperties": false,
-      "properties": { "x": { "$ref": "#/$defs/hex" }, "a": { "$ref": "#/$defs/hex" }, "s": { "$ref": "#/$defs/hex" }, "h": { "$ref": "#/$defs/hex" } }
+      "properties": {
+        "o": {
+          "$ref": "#/$defs/hex"
+        },
+        "b": {
+          "$ref": "#/$defs/hex"
+        },
+        "h": {
+          "$ref": "#/$defs/hex"
+        },
+        "s": {
+          "$ref": "#/$defs/hex"
+        },
+        "a": {
+          "$ref": "#/$defs/hex"
+        },
+        "w": {
+          "$ref": "#/$defs/hex"
+        },
+        "k": {
+          "$ref": "#/$defs/hex"
+        },
+        "e": {
+          "$ref": "#/$defs/hex"
+        },
+        "p": {
+          "$ref": "#/$defs/hex"
+        }
+      }
     },
-    "base": { "$ref": "#/$defs/grid" },
+    "base": {
+      "$ref": "#/$defs/grid"
+    },
     "frames": {
       "type": "object",
       "description": "Extra frames. Either a full grid, or derived: start from `from` (default base), move by `shift`, then replace `rows`.",
-      "propertyNames": { "$ref": "#/$defs/frameId", "not": { "const": "base" } },
+      "propertyNames": {
+        "$ref": "#/$defs/frameId",
+        "not": {
+          "const": "base"
+        }
+      },
       "additionalProperties": {
         "type": "object",
         "additionalProperties": false,
         "minProperties": 1,
         "properties": {
-          "grid": { "$ref": "#/$defs/grid" },
-          "from": { "$ref": "#/$defs/frameId" },
-          "shift": { "type": "array", "prefixItems": [{ "type": "integer" }, { "type": "integer" }], "minItems": 2, "maxItems": 2, "description": "[dx, dy]; pixels moved off the grid are dropped" },
+          "grid": {
+            "$ref": "#/$defs/grid"
+          },
+          "from": {
+            "$ref": "#/$defs/frameId"
+          },
+          "shift": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "integer"
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2,
+            "description": "[dx, dy]; pixels moved off the grid are dropped"
+          },
           "rows": {
             "type": "object",
-            "propertyNames": { "pattern": "^(\\d|1[0-5])$" },
-            "additionalProperties": { "$ref": "#/$defs/row" },
+            "propertyNames": {
+              "pattern": "^(\\d|1[0-5])$"
+            },
+            "additionalProperties": {
+              "$ref": "#/$defs/row"
+            },
             "description": "{ rowIndex: row } overrides, applied after shift"
           }
         }
@@ -70,9 +182,18 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "idle": { "$ref": "#/$defs/animation", "description": "Loops all the time (loader, flame)" },
-        "hover": { "$ref": "#/$defs/animation", "description": "Plays while hovered" },
-        "active": { "$ref": "#/$defs/animation", "description": "Plays while pressed" }
+        "idle": {
+          "$ref": "#/$defs/animation",
+          "description": "Loops all the time (loader, flame)"
+        },
+        "hover": {
+          "$ref": "#/$defs/animation",
+          "description": "Plays while hovered"
+        },
+        "active": {
+          "$ref": "#/$defs/animation",
+          "description": "Plays while pressed"
+        }
       }
     }
   }

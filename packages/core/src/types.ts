@@ -1,17 +1,48 @@
-/** Palette roles. Every pixel in an icon grid is one of these, or `.` for empty. */
-export const ROLES = ["x", "a", "s", "h"] as const;
+/**
+ * Palette roles (same keys as the heysole.app sprites). Every pixel is one of these, or `.` for empty.
+ * `e` (eye) and `p` (blush) are the face: drawn as body `b` unless the face is turned on.
+ */
+export const ROLES = ["o", "b", "h", "s", "a", "w", "k", "e", "p"] as const;
 export type Role = (typeof ROLES)[number];
 
-/** x = ink (main shape), a = accent, s = secondary/shade, h = highlight. */
-export const ROLE_NAMES: Record<Role, string> = { x: "ink", a: "accent", s: "shade", h: "highlight" };
+export const ROLE_NAMES: Record<Role, string> = {
+  o: "outline",
+  b: "body",
+  h: "highlight",
+  s: "shade",
+  a: "accent",
+  w: "white",
+  k: "detail",
+  e: "eye",
+  p: "blush",
+};
+
+/** Face roles: only shown with the face variant. */
+export const FACE_ROLES: readonly Role[] = ["e", "p"];
 
 /** Default colors for color mode when an icon doesn't set its own. */
 export const DEFAULT_COLORS: Record<Role, string> = {
-  x: "#1F1A2E",
-  a: "#FF4D6D",
-  s: "#9AA0B4",
+  o: "#2A2438",
+  b: "#C9C6D6",
   h: "#FFFFFF",
+  s: "#9A96AE",
+  a: "#FF4D6D",
+  w: "#FFFFFF",
+  k: "#2A2438",
+  e: "#1F1A2E",
+  p: "#FF9FB5",
 };
+
+/**
+ * Mono mode: one color (currentColor) at different strengths, like a duotone.
+ * null = not drawn. Order = paint order.
+ */
+export const MONO_TONES: { key: string; opacity: number; roles: Role[] }[] = [
+  { key: "body", opacity: 0.22, roles: ["b", "h", "w"] },
+  { key: "shade", opacity: 0.45, roles: ["s"] },
+  { key: "accent", opacity: 0.75, roles: ["a"] },
+  { key: "ink", opacity: 1, roles: ["o", "k"] },
+];
 
 export const ANIM_STATES = ["idle", "hover", "active"] as const;
 export type AnimState = (typeof ANIM_STATES)[number];
@@ -69,13 +100,19 @@ export interface Layer {
   d: string;
 }
 
-export interface CompiledMode {
+/** Layers for one look. Animated icons split pixels into `shared` (same in every frame) plus a diff per frame. */
+export interface LayerSet {
   /** The base frame, complete. Used for static output and reduced motion. */
   static: Layer[];
   /** Animated icons only: pixels identical in every frame. */
   shared: Layer[];
   /** Animated icons only: each frame minus `shared`. Always includes "base". */
   frames: Record<string, Layer[]>;
+}
+
+export interface CompiledMode extends LayerSet {
+  /** Face overlay (eyes, blush), painted on top of the body when the face variant is on. Empty if the icon has no face. */
+  face: LayerSet;
 }
 
 export interface CompiledAnimation {
@@ -92,6 +129,8 @@ export interface CompiledIcon {
   size: number;
   colors: Record<Role, string>;
   animated: boolean;
+  /** Has eye/blush pixels, so the face variant does something. */
+  hasFace: boolean;
   /** "base" first, then every frame an animation uses, in first-use order. */
   frameIds: string[];
   animations: Partial<Record<AnimState, CompiledAnimation>>;

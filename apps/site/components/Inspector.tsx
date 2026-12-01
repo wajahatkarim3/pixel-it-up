@@ -10,12 +10,13 @@ import { svgUrl } from "@/lib/svg";
 type Play = "auto" | "none" | "idle" | "hover" | "active";
 type Tab = "react" | "dynamic" | "svg" | "compose" | "swiftui";
 
-const PLAY_LABEL: Record<Play, string> = { auto: "Auto", none: "Static", idle: "Idle", hover: "Hover", active: "Press" };
+const PLAY_LABEL: Record<Play, string> = { auto: "auto", none: "static", idle: "idle", hover: "hover", active: "press" };
 
-function reactProps(look: Look, play: Play) {
+function reactProps(look: Look, play: Play, face: boolean) {
   const p: string[] = [`size={${look.size}}`];
   if (look.palette) p.push("palette");
-  else if (look.color.toUpperCase() !== "#1F1A2E") p.push(`color="${look.color}"`);
+  else if (look.color.toLowerCase() !== "#121212") p.push(`color="${look.color}"`);
+  if (face) p.push("face");
   if (play === "none") p.push("animate={false}");
   else if (play !== "auto") p.push(`animate="${play}"`);
   return p.join(" ");
@@ -25,6 +26,7 @@ export function Inspector({ icon, look, onClose }: { icon: IconEntry; look: Look
   const [play, setPlay] = useState<Play>(icon.states.length ? "auto" : "none");
   const [tab, setTab] = useState<Tab>("react");
   const [dark, setDark] = useState(look.dark);
+  const [face, setFace] = useState(look.face && icon.face);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -32,9 +34,9 @@ export function Inspector({ icon, look, onClose }: { icon: IconEntry; look: Look
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose]);
 
-  const props = reactProps(look, play);
+  const props = reactProps(look, play, face);
   const animated = icon.states.length > 0;
-  const svgKind = play === "none" || !animated ? (look.palette ? "color" : "mono") : "animated";
+  const svgKind = play === "none" || !animated ? (face ? "face" : look.palette ? "color" : "mono") : "animated";
   const [svg, setSvg] = useState("Loading…");
   useEffect(() => {
     let live = true;
@@ -64,13 +66,21 @@ export function Inspector({ icon, look, onClose }: { icon: IconEntry; look: Look
           <PixelIcon
             name={icon.name as IconName}
             size={128}
-            color={look.palette ? undefined : dark && look.color === "#1F1A2E" ? "#F4F1EA" : look.color}
+            color={look.palette ? undefined : dark && look.color === "#121212" ? "#f4f4f1" : look.color}
             palette={look.palette}
+            face={face}
             animate={play === "none" ? false : play}
           />
-          <button className="stage-bg" onClick={() => setDark(!dark)}>
-            {dark ? "Light" : "Dark"} background
-          </button>
+          <div className="stage-tools">
+            <button className="chip" onClick={() => setDark(!dark)}>
+              {dark ? "light" : "dark"}
+            </button>
+            {icon.face && (
+              <button className={face ? "chip on" : "chip"} onClick={() => setFace(!face)} aria-pressed={face}>
+                face
+              </button>
+            )}
+          </div>
         </div>
         <div className="sheet-body">
           <h2>{icon.title}</h2>
@@ -86,12 +96,14 @@ export function Inspector({ icon, look, onClose }: { icon: IconEntry; look: Look
               ))}
             </div>
           )}
-          {play === "auto" && icon.states.length > 0 && <p className="hint">Auto: {icon.states.includes("idle") ? "loops by itself" : "hover the icon to play"}.</p>}
+          {play === "auto" && icon.states.length > 0 && (
+            <p className="hint">auto: {icon.states.includes("hover") ? "hover the icon to play" : "loops by itself"}.</p>
+          )}
 
           <div className="tabs code-tabs" role="tablist">
             {(["react", "dynamic", "svg", "compose", "swiftui"] as Tab[]).map((t) => (
               <button key={t} role="tab" aria-selected={tab === t} className={tab === t ? "tab on" : "tab"} onClick={() => setTab(t)}>
-                {{ react: "React", dynamic: "React (by name)", svg: "SVG", compose: "Compose", swiftui: "SwiftUI" }[t]}
+                {{ react: "react", dynamic: "react (by name)", svg: "svg", compose: "compose", swiftui: "swiftui" }[t]}
               </button>
             ))}
           </div>
@@ -99,16 +111,21 @@ export function Inspector({ icon, look, onClose }: { icon: IconEntry; look: Look
             <code>{code[tab]}</code>
           </pre>
           <div className="actions">
-            <CopyButton text={code[tab]} label="Copy code" className="btn" />
-            <a className="btn btn-ghost" href={svgUrl(icon.name, "mono")} download={`${icon.name}.svg`}>
-              SVG
+            <CopyButton text={code[tab]} label="copy code" className="pill dark" />
+            <a className="pill" href={svgUrl(icon.name, "mono")} download={`${icon.name}.svg`}>
+              svg
             </a>
-            <a className="btn btn-ghost" href={svgUrl(icon.name, "color")} download={`${icon.name}-color.svg`}>
-              Color SVG
+            <a className="pill" href={svgUrl(icon.name, "color")} download={`${icon.name}-color.svg`}>
+              color svg
             </a>
+            {icon.face && (
+              <a className="pill" href={svgUrl(icon.name, "face")} download={`${icon.name}-face.svg`}>
+                face svg
+              </a>
+            )}
             {animated && (
-              <a className="btn btn-ghost" href={svgUrl(icon.name, "animated")} download={`${icon.name}-animated.svg`}>
-                Animated SVG
+              <a className="pill" href={svgUrl(icon.name, "animated")} download={`${icon.name}-animated.svg`}>
+                animated svg
               </a>
             )}
           </div>

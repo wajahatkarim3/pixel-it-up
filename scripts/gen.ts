@@ -49,6 +49,7 @@ rmSync(join(root, "svg"), { recursive: true, force: true });
 for (const icon of icons) {
   write(`svg/${icon.name}.svg`, toSvg(icon, { play: "none" }) + "\n");
   write(`svg/color/${icon.name}.svg`, toSvg(icon, { mode: "color", play: "none" }) + "\n");
+  if (icon.hasFace) write(`svg/face/${icon.name}.svg`, toSvg(icon, { mode: "color", play: "none", face: true }) + "\n");
   if (!icon.animated) continue;
   write(`svg/animated/${icon.name}.svg`, toSvg(icon) + "\n");
   for (const state of ANIM_STATES)
@@ -63,10 +64,11 @@ cpSync(join(root, "svg"), join(root, "apps/site/public/svg"), { recursive: true 
 const RG = "packages/react/src/generated";
 rmSync(join(root, RG), { recursive: true, force: true });
 const tuple = (l: Layer) => (l.opacity != null ? [l.key, l.fill, l.d, l.opacity] : [l.key, l.fill, l.d]);
-const modeData = (m: CompiledMode, icon: CompiledIcon) =>
+const set = (m: CompiledMode["face"], icon: CompiledIcon, p = "") =>
   icon.animated
-    ? { s: m.static.map(tuple), sh: m.shared.map(tuple), f: icon.frameIds.map((id) => (m.frames[id] ?? []).map(tuple)) }
-    : { s: m.static.map(tuple) };
+    ? { [`${p}s`]: m.static.map(tuple), [`${p}sh`]: m.shared.map(tuple), [`${p}f`]: icon.frameIds.map((id) => (m.frames[id] ?? []).map(tuple)) }
+    : { [`${p}s`]: m.static.map(tuple) };
+const modeData = (m: CompiledMode, icon: CompiledIcon) => ({ ...set(m, icon), ...(icon.hasFace ? set(m.face, icon, "f") : {}) });
 
 for (const icon of icons) {
   const data = {

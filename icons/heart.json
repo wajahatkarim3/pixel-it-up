@@ -1,25 +1,37 @@
 {
   "$schema": "../schema/icon.schema.json",
   "name": "heart",
-  "tags": ["love", "like", "favorite", "health"],
+  "tags": [
+    "love",
+    "like",
+    "favorite",
+    "health"
+  ],
   "category": "social",
   "size": 16,
-  "colors": { "x": "#FF3B5C", "h": "#FFC2CE" },
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "e": "#2A0A12",
+    "p": "#FF9FB5"
+  },
   "base": [
     "................",
     "................",
-    "...xxx....xxx...",
-    "..x...x..x...x..",
-    ".x.h...xx.....x.",
-    ".x............x.",
-    ".x............x.",
-    "..x..........x..",
-    "...x........x...",
-    "....x......x....",
-    ".....x....x.....",
-    "......x..x......",
-    ".......xx.......",
     "................",
+    "...ooo....ooo...",
+    "..ohhbo..obbso..",
+    ".ohbbbboobbbbso.",
+    ".ohbbebbbbebbso.",
+    ".obbbebbbbebbso.",
+    "..obpbbbbbbpso..",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obbbso.....",
+    "......obso......",
+    ".......oo.......",
     "................",
     "................"
   ],
@@ -27,26 +39,49 @@
     "big": {
       "grid": [
         "................",
-        "..xxxx....xxxx..",
-        ".x....x..x....x.",
-        "x.h....xx......x",
-        "x..............x",
-        "x..............x",
-        "x..............x",
-        ".x............x.",
-        "..x..........x..",
-        "...x........x...",
-        "....x......x....",
-        ".....x....x.....",
-        "......x..x......",
-        ".......xx.......",
         "................",
+        "..oooo....oooo..",
+        ".ohhbbo..obbbso.",
+        "ohhbbbboobbbbbso",
+        "ohbbbbbbbbbbbbso",
+        "obbbbebbbbebbbso",
+        "obbbbebbbbebbsso",
+        ".obbpbbbbbbpsso.",
+        "..obbbbbbbbsso..",
+        "...obbbbbbsso...",
+        "....obbbbsso....",
+        ".....obbsso.....",
+        "......osso......",
+        ".......oo.......",
         "................"
       ]
+    },
+    "blink": {
+      "rows": {
+        "6": ".ohbbbbbbbbbbso."
+      }
     }
   },
   "animations": {
-    "hover": { "seq": [["big", 110], ["base", 110], ["big", 110], ["base", 420]] },
-    "active": { "seq": [["big", 90], ["base", 90]] }
+    "idle": {
+      "seq": [
+        ["base", 2600],
+        ["blink", 120]
+      ]
+    },
+    "hover": {
+      "seq": [
+        ["big", 110],
+        ["base", 110],
+        ["big", 110],
+        ["base", 420]
+      ]
+    },
+    "active": {
+      "seq": [
+        ["big", 90],
+        ["base", 90]
+      ]
+    }
   }
 }

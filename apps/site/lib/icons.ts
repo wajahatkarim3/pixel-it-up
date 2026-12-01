@@ -11,6 +11,8 @@ export interface IconEntry {
   category: string;
   /** Animation states this icon has, e.g. ["hover"]. Empty = static. */
   states: string[];
+  /** Has a face (the face prop does something). */
+  face: boolean;
 }
 
 
@@ -30,6 +32,7 @@ export function loadIcons(): IconEntry[] {
         tags: icon.tags,
         category: icon.category,
         states: ANIM_STATES.filter((s) => icon.animations[s]),
+        face: icon.hasFace,
       };
     });
 }

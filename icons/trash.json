@@ -10,47 +10,67 @@
   "category": "actions",
   "size": 16,
   "colors": {
-    "x": "#5B6170"
+    "o": "#23262F",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C",
+    "e": "#23262F",
+    "p": "#F2A3B3"
   },
   "base": [
     "................",
-    "......xxxx......",
-    "..xxxxxxxxxxxx..",
-    "................",
-    "...xxxxxxxxxx...",
-    "...x........x...",
-    "...x..x..x..x...",
-    "...x..x..x..x...",
-    "...x..x..x..x...",
-    "...x..x..x..x...",
-    "...x..x..x..x...",
-    "...x..x..x..x...",
-    "...x........x...",
-    "...x........x...",
-    "...xxxxxxxxxx...",
+    "......oooo......",
+    "..oooooooooooo..",
+    "..ohhhbbbbbbso..",
+    "..oooooooooooo..",
+    "...obbbbbbbbo...",
+    "...ohbebbebso...",
+    "...ohbebbebso...",
+    "...ohpbbbbpso...",
+    "...ohbbbbbbso...",
+    "...ohbsbbsbso...",
+    "...ohbsbbsbso...",
+    "...ohbsbbsbso...",
+    "...obbbbbbsso...",
+    "....oooooooo....",
     "................"
   ],
   "frames": {
     "lift": {
       "rows": {
-        "0": "......xxxx......",
-        "1": "..xxxxxxxxxxxx..",
-        "2": "................"
+        "0": "......oooo......",
+        "1": "..oooooooooooo..",
+        "2": "..ohhhbbbbbbso..",
+        "3": "..oooooooooooo..",
+        "4": "................"
       }
     },
-    "tilt": {
+    "pop": {
       "rows": {
-        "0": ".........xxx....",
-        "1": "........xxxxxx..",
-        "2": "..xxxxxx........"
+        "0": ".......oooo.....",
+        "1": "...oooooooooooo.",
+        "2": "...ohhhbbbbbbso.",
+        "3": "...oooooooooooo.",
+        "4": "................"
+      }
+    },
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
       }
     }
   },
   "animations": {
+    "idle": {
+      "seq": [
+        ["base", 2800],
+        ["blink", 120]
+      ]
+    },
     "hover": {
       "seq": [
         ["lift", 80],
-        ["tilt", 360],
+        ["pop", 300],
         ["lift", 80],
         ["base", 480]
       ]

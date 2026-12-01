@@ -8,6 +8,8 @@ export interface SvgOptions {
   play?: "auto" | "none" | AnimState;
   /** width/height attributes in px. Default 24. */
   size?: number;
+  /** Draw the face (eyes, blush) if the icon has one. */
+  face?: boolean;
 }
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
@@ -20,19 +22,20 @@ export function toSvg(icon: CompiledIcon, opts: SvgOptions = {}): string {
   const mode = opts.mode ?? "mono";
   const size = opts.size ?? 24;
   const m = icon[mode];
+  const f = opts.face && icon.hasFace ? m.face : null;
   const play = opts.play ?? "auto";
   const animate = icon.animated && play !== "none" && (play === "auto" || icon.animations[play] != null);
 
   const head =
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${icon.size} ${icon.size}"` +
     ` fill="none" shape-rendering="crispEdges"`;
-  if (!animate) return `${head} class="pxu pxu-${icon.name}"><title>${esc(icon.title)}</title>${m.static.map(layerToSvg).join("")}</svg>`;
+  if (!animate) return `${head} class="pxu pxu-${icon.name}"><title>${esc(icon.title)}</title>${[...m.static, ...(f?.static ?? [])].map(layerToSvg).join("")}</svg>`;
 
   const groups = icon.frameIds
-    .map((f) => `<g class="pxu-f pxu-${icon.name}-${f}">${(m.frames[f] ?? []).map(layerToSvg).join("")}</g>`)
+    .map((id) => `<g class="pxu-f pxu-${icon.name}-${id}">${[...(m.frames[id] ?? []), ...(f?.frames[id] ?? [])].map(layerToSvg).join("")}</g>`)
     .join("");
   return (
     `${head} class="pxu pxu-${icon.name} ${playClass(play as "auto" | AnimState)}">` +
-    `<title>${esc(icon.title)}</title><style>${icon.css}</style>${m.shared.map(layerToSvg).join("")}${groups}</svg>`
+    `<title>${esc(icon.title)}</title><style>${icon.css}</style>${[...m.shared, ...(f?.shared ?? [])].map(layerToSvg).join("")}${groups}</svg>`
   );
 }

@@ -37,3 +37,24 @@ export function gridRows(g: Grid, n: number): string[] {
   for (let y = 0; y < n; y++) rows.push(g.slice(y * n, y * n + n).map((c) => c ?? ".").join(""));
   return rows;
 }
+
+/**
+ * The grid with the face removed: each eye/blush pixel takes the role of the nearest non-face pixel
+ * in its row (left first, then right), or body if none. So a face can sit on any color and vanish cleanly.
+ */
+export function withoutFace(g: Grid, n: number): Grid {
+  const face = (c: Role | null) => c === "e" || c === "p";
+  return g.map((c, i) => {
+    if (!face(c)) return c;
+    const y = Math.floor(i / n);
+    const x = i % n;
+    for (let d = 1; d < n; d++) {
+      for (const xx of [x - d, x + d]) {
+        if (xx < 0 || xx >= n) continue;
+        const v = g[y * n + xx] ?? null;
+        if (v != null && !face(v)) return v;
+      }
+    }
+    return "b";
+  });
+}

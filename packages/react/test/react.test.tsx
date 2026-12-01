@@ -2,7 +2,7 @@ import { buildSync } from "esbuild";
 import { join } from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { BellIcon, HeartIcon, iconNames, PixelIcon } from "../src/index";
+import { BellIcon, HeartIcon, iconNames, PixelIcon, RefreshIcon } from "../src/index";
 
 describe("icon component", () => {
   it("renders an auto-animated mono icon by default, decorative", () => {
@@ -40,7 +40,7 @@ describe("icon component", () => {
   });
 
   it("falls back to static for a state the icon doesn't have", () => {
-    expect(renderToStaticMarkup(<HeartIcon animate="idle" />)).not.toContain("<style");
+    expect(renderToStaticMarkup(<RefreshIcon animate="idle" />)).not.toContain("<style");
   });
 
   it("supports size, width/height, color, className, title and extra SVG props", () => {
@@ -59,9 +59,18 @@ describe("icon component", () => {
 
   it("palette mode uses icon colors, and an object overrides roles", () => {
     expect(renderToStaticMarkup(<HeartIcon palette animate={false} />)).toContain("#FF3B5C");
-    const over = renderToStaticMarkup(<HeartIcon palette={{ x: "#00FF00" }} animate={false} />);
+    const over = renderToStaticMarkup(<HeartIcon palette={{ b: "#00FF00" }} animate={false} />);
     expect(over).toContain("#00FF00");
     expect(over).not.toContain("#FF3B5C");
+  });
+
+  it("face adds eyes and blush only when asked", () => {
+    const plain = renderToStaticMarkup(<HeartIcon palette animate={false} />);
+    const face = renderToStaticMarkup(<HeartIcon palette face animate={false} />);
+    expect(plain).not.toContain("#2A0A12");
+    expect(face).toContain("#2A0A12");
+    expect(face).toContain("#FF9FB5");
+    expect(renderToStaticMarkup(<HeartIcon palette face />)).toContain("#2A0A12"); // animated path too
   });
 
   it("PixelIcon renders by name", () => {

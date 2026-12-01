@@ -1,6 +1,7 @@
 import type { ReactElement, SVGProps } from "react";
 
-export type PixelRole = "x" | "a" | "s" | "h";
+/** o outline, b body, h highlight, s shade, a accent, w white, k detail, e eye, p blush. */
+export type PixelRole = "o" | "b" | "h" | "s" | "a" | "w" | "k" | "e" | "p";
 export type PixelAnimState = "idle" | "hover" | "active";
 
 /** One <path>: [fill group, default fill, path data, opacity?]. Fill group is a role in color mode. */
@@ -13,6 +14,10 @@ export interface PixelModeData {
   sh?: PixelLayer[];
   /** Animated only: per-frame layers, in frame order. */
   f?: PixelLayer[][];
+  /** Face overlay (eyes, blush), same shape as s / sh / f. Only for icons with a face. */
+  fs?: PixelLayer[];
+  fsh?: PixelLayer[];
+  ff?: PixelLayer[][];
 }
 
 /** What the generator emits for each icon. */
@@ -35,7 +40,7 @@ export interface PixelIconProps extends Omit<SVGProps<SVGSVGElement>, "color" | 
   size?: number | string;
   /** Icon color in mono mode (any CSS color). Default: currentColor. */
   color?: string;
-  /** Use the icon's own colors. Pass an object to override roles: { x: ink, a: accent, s: shade, h: highlight }. */
+  /** Use the icon's own colors. Pass an object to override roles, e.g. { b: "#FF3B5C" } (o outline, b body, h highlight, s shade, a accent, w white, k detail, e eye, p blush). */
   palette?: boolean | Partial<Record<PixelRole, string>>;
   /**
    * "auto" (default): idle loops, hover plays on hover, active plays while pressed.
@@ -44,6 +49,8 @@ export interface PixelIconProps extends Omit<SVGProps<SVGSVGElement>, "color" | 
    * Hover/press anywhere inside an element with class `pxu-group` also triggers "auto" icons.
    */
   animate?: "auto" | "none" | PixelAnimState | boolean;
+  /** Show the icon's face (eyes and blush, like the heysole buddies). Icons without a face ignore it. */
+  face?: boolean;
   /** Accessible name. Without it (or aria-label) the icon is decorative (aria-hidden). */
   title?: string;
 }
@@ -65,6 +72,7 @@ export function createPixelIcon(data: PixelIconData) {
     color,
     palette,
     animate = "auto",
+    face = false,
     title,
     className,
     style,
@@ -99,14 +107,19 @@ export function createPixelIcon(data: PixelIconData) {
         {animated ? (
           <>
             {layers(mode.sh, over)}
+            {face && layers(mode.fsh, over)}
             {data.frames!.map((f, i) => (
               <g key={f} className={`pxu-f pxu-${data.name}-${f}`}>
                 {layers(mode.f?.[i], over)}
+                {face && layers(mode.ff?.[i], over)}
               </g>
             ))}
           </>
         ) : (
-          layers(mode.s, over)
+          <>
+            {layers(mode.s, over)}
+            {face && layers(mode.fs, over)}
+          </>
         )}
       </svg>
     );

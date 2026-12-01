@@ -1,65 +1,77 @@
 /**
- * Renders icons to a PNG contact sheet for eyeballing while drawing.
+ * Renders icons to a PNG contact sheet for checking art while drawing.
  *   pnpm preview              all icons
  *   pnpm preview heart bell   just these
- * Each row: every frame at 8x on a grid (color mode), then mono at 1x, 2x and 3x on light and dark.
- * Writes .preview/sheet.png (gitignored).
+ *   ICONS_DIR=path pnpm preview   read icons from another folder
+ * Each row: every frame at 8x (color, face on), then real sizes 1x/2x/3x: color, color + face,
+ * and mono on light and dark. Writes .preview/sheet.png (gitignored).
  */
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { compileIcon, frameGrid, parseIcon, type Role } from "../packages/core/src/index";
+import { frameGrid, MONO_TONES, parseIcon, withoutFace, compileIcon, type Grid, type Role } from "../packages/core/src/index";
 import { Canvas, hexRgb } from "./png";
 
+type RGB = [number, number, number];
 const root = join(import.meta.dirname, "..");
+const dir = process.env.ICONS_DIR ?? join(root, "icons");
 const want = process.argv.slice(2);
-const files = readdirSync(join(root, "icons"))
+const files = readdirSync(dir)
   .filter((f) => f.endsWith(".json"))
   .filter((f) => !want.length || want.includes(f.replace(/\.json$/, "")))
   .sort();
 
-const Z = 8; // zoom for frame tiles
+const Z = 8;
 const N = 16;
 const GAP = 12;
 const tile = N * Z;
 const icons = files.map((f) => {
-  const src = parseIcon(JSON.parse(readFileSync(join(root, "icons", f), "utf8")), f);
+  const src = parseIcon(JSON.parse(readFileSync(join(dir, f), "utf8")), f);
   return { src, icon: compileIcon(src) };
 });
 const maxFrames = Math.max(...icons.map((i) => i.icon.frameIds.length));
-const smallW = (N * 1 + N * 2 + N * 3 + GAP * 3) * 2;
-const W = GAP + maxFrames * (tile + GAP) + smallW + GAP;
+const strip = N * 6 + GAP * 2; // 1x + 2x + 3x side by side
+const W = GAP + maxFrames * (tile + GAP) + 4 * (strip + GAP) + GAP;
 const H = GAP + icons.length * (tile + GAP);
-const c = new Canvas(W, H, [236, 236, 240, 255]);
-const ink: [number, number, number] = [31, 26, 46];
+const c = new Canvas(W, H, [244, 244, 241, 255]);
+const monoAlpha = new Map<Role, number>(MONO_TONES.flatMap((t) => t.roles.map((r) => [r, Math.round(t.opacity * 255)] as [Role, number])));
+
+function draw(g: Grid, x0: number, y0: number, s: number, color: (r: Role) => [RGB, number] | null) {
+  g.forEach((cell, i) => {
+    if (!cell) return;
+    const v = color(cell);
+    if (v) c.rect(x0 + (i % N) * s, y0 + Math.floor(i / N) * s, s, s, v[0], v[1]);
+  });
+}
 
 icons.forEach(({ src, icon }, row) => {
   const y0 = GAP + row * (tile + GAP);
+  const col = (r: Role): [RGB, number] => [hexRgb(icon.colors[r]), 255];
   icon.frameIds.forEach((id, k) => {
     const x0 = GAP + k * (tile + GAP);
     c.rect(x0, y0, tile, tile, [255, 255, 255]);
     for (let i = 0; i <= N; i++) {
-      c.rect(x0 + i * Z, y0, 1, tile, [225, 225, 232]);
-      c.rect(x0, y0 + i * Z, tile, 1, [225, 225, 232]);
+      c.rect(x0 + i * Z, y0, 1, tile, [232, 232, 236]);
+      c.rect(x0, y0 + i * Z, tile, 1, [232, 232, 236]);
     }
-    frameGrid(src, id).forEach((cell, i) => {
-      if (cell) c.rect(x0 + (i % N) * Z, y0 + Math.floor(i / N) * Z, Z, Z, hexRgb(icon.colors[cell as Role]));
-    });
+    draw(frameGrid(src, id), x0, y0, Z, col);
   });
-  // mono at true sizes, light then dark
+  const base = frameGrid(src, "base");
+  const plain = withoutFace(base, N);
+  const looks: { bg: RGB; grid: Grid; color: (r: Role) => [RGB, number] | null }[] = [
+    { bg: [255, 255, 255], grid: plain, color: col },
+    { bg: [255, 255, 255], grid: base, color: col },
+    { bg: [255, 255, 255], grid: plain, color: (r) => (monoAlpha.has(r) ? [[18, 18, 18], monoAlpha.get(r)!] : null) },
+    { bg: [11, 11, 10], grid: plain, color: (r) => (monoAlpha.has(r) ? [[244, 244, 241], monoAlpha.get(r)!] : null) },
+  ];
   let x = GAP + maxFrames * (tile + GAP);
-  for (const [bg, fg] of [
-    [[255, 255, 255], ink],
-    [[24, 22, 32], [240, 240, 245]],
-  ] as [[number, number, number], [number, number, number]][]) {
-    c.rect(x - 4, y0, N * 6 + GAP * 3 + 8, tile, bg);
+  for (const look of looks) {
+    c.rect(x - 4, y0, strip + 8, tile, look.bg);
+    let xx = x;
     for (const s of [1, 2, 3]) {
-      frameGrid(src, "base").forEach((cell, i) => {
-        if (!cell || cell === "h") return;
-        c.rect(x + (i % N) * s, y0 + 8 + Math.floor(i / N) * s, s, s, fg, cell === "s" ? 128 : 255);
-      });
-      x += N * s + GAP;
+      draw(look.grid, xx, y0 + 10, s, look.color);
+      xx += N * s + GAP;
     }
-    x += GAP;
+    x += strip + GAP;
   }
 });
 

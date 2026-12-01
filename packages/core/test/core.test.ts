@@ -2,7 +2,9 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
+  bodyKey,
   compileIcon,
+  faceKey,
   frameGrid,
   mergeRects,
   MODES,
@@ -10,6 +12,7 @@ import {
   pathToRects,
   toSvg,
   validateIcon,
+  withoutFace,
   type CompiledIcon,
   type Grid,
   type Layer,
@@ -20,16 +23,18 @@ const ICONS = join(__dirname, "../../../icons");
 const files = readdirSync(ICONS).filter((f) => f.endsWith(".json"));
 const load = (f: string) => JSON.parse(readFileSync(join(ICONS, f), "utf8"));
 
-const MONO: Record<string, string | null> = { x: "ink", a: "ink", s: "soft", h: null };
-const keyed = (g: Grid, mode: Mode) => g.map((c) => (c == null ? null : mode === "mono" ? MONO[c]! : c));
+const keyed = (g: Grid, mode: Mode, face = false) => {
+  const body = withoutFace(g, 16);
+  return g.map((c, i) => (face ? faceKey(c, mode) : null) ?? bodyKey(body[i] ?? null, mode));
+};
 
-/** Paint layers back onto an empty grid; fails on overlap. */
-function paint(layers: Layer[], n: number, into: (string | null)[] = new Array(n * n).fill(null)) {
+/** Paint layers onto a grid. Body layers must not overlap each other; `over` layers (face) may paint on top. */
+function paint(layers: Layer[], n: number, into: (string | null)[] = new Array(n * n).fill(null), over = false) {
   for (const l of layers)
     for (const r of pathToRects(l.d))
       for (let y = r.y; y < r.y + r.h; y++)
         for (let x = r.x; x < r.x + r.w; x++) {
-          expect(into[y * n + x], `overlap at ${x},${y}`).toBeNull();
+          if (!over) expect(into[y * n + x], `overlap at ${x},${y}`).toBeNull();
           into[y * n + x] = l.key;
         }
   return into;
@@ -45,14 +50,20 @@ describe("every icon in icons/", () => {
       const src = parseIcon(load(f));
       const icon: CompiledIcon = compileIcon(src);
       for (const mode of MODES) {
+        const m = icon[mode];
         it(`${mode}: static output round-trips to the base grid`, () => {
-          expect(paint(icon[mode].static, icon.size)).toEqual(keyed(frameGrid(src, "base"), mode));
+          const body = paint(m.static, icon.size);
+          expect(body).toEqual(keyed(frameGrid(src, "base"), mode));
+          if (icon.hasFace) expect(paint(m.face.static, icon.size, body, true)).toEqual(keyed(frameGrid(src, "base"), mode, true));
         });
         if (icon.animated)
           it(`${mode}: shared + each frame round-trips to that frame`, () => {
             for (const id of icon.frameIds) {
-              const shared = paint(icon[mode].shared, icon.size);
-              expect(paint(icon[mode].frames[id]!, icon.size, shared), id).toEqual(keyed(frameGrid(src, id), mode));
+              const body = paint(m.frames[id]!, icon.size, paint(m.shared, icon.size));
+              expect(body, id).toEqual(keyed(frameGrid(src, id), mode));
+              if (!icon.hasFace) continue;
+              const faced = paint(m.face.frames[id]!, icon.size, paint(m.face.shared, icon.size, body, true), true);
+              expect(faced, `${id} with face`).toEqual(keyed(frameGrid(src, id), mode, true));
             }
           });
       }
@@ -86,17 +97,19 @@ describe("validateIcon", () => {
 
 describe("frames", () => {
   it("applies shift then row overrides", () => {
-    const src = parseIcon({ ...load("heart.json"), frames: { up: { shift: [0, -1], rows: { "15": "x..............." } } }, animations: {} });
-    const rows = frameGrid(src, "up");
-    expect(rows[1 * 16 + 3]).toBe("x"); // base row 2 col 3 moved up one
-    expect(rows[15 * 16]).toBe("x");
+    const heart = load("heart.json");
+    const src = parseIcon({ ...heart, frames: { up: { shift: [0, -1], rows: { "15": "o..............." } } }, animations: {} });
+    const g = frameGrid(src, "up");
+    const at = (rows: string[], x: number, y: number) => rows[y]![x];
+    for (let y = 1; y < 15; y++) for (let x = 0; x < 16; x++) expect(g[(y - 1) * 16 + x] ?? ".").toBe(at(heart.base, x, y));
+    expect(g[15 * 16]).toBe("o");
   });
 });
 
 describe("mergeRects", () => {
   it("merges a filled square into one rect", () => {
-    const cells = new Array(16).fill("x");
-    expect(mergeRects(cells, 4).get("x")).toEqual([{ x: 0, y: 0, w: 4, h: 4 }]);
+    const cells = new Array(16).fill("o");
+    expect(mergeRects(cells, 4).get("o")).toEqual([{ x: 0, y: 0, w: 4, h: 4 }]);
   });
 });
 
@@ -107,10 +120,19 @@ describe("toSvg", () => {
     expect(svg).toContain('fill="currentColor"');
     expect(svg).toContain('shape-rendering="crispEdges"');
     expect(svg).not.toContain("<style>");
-    expect(svg).not.toContain("FFC2CE"); // highlight dropped in mono
+    expect(svg).toContain('fill-opacity="0.22"'); // body tone
+    expect(svg).not.toContain("#"); // no palette colors in mono
   });
   it("color mode uses the palette", () => {
-    expect(toSvg(heart, { mode: "color", play: "none" })).toContain("#FFC2CE");
+    expect(toSvg(heart, { mode: "color", play: "none" })).toContain(heart.colors.b);
+  });
+  it("face adds eyes only when asked", () => {
+    expect(heart.hasFace).toBe(true);
+    const plain = toSvg(heart, { mode: "color", play: "none" });
+    const face = toSvg(heart, { mode: "color", play: "none", face: true });
+    expect(plain).not.toContain(heart.colors.e);
+    expect(face).toContain(heart.colors.e);
+    expect(face).toContain(heart.colors.p);
   });
   it("animated output matches snapshot", () => {
     expect(toSvg(heart)).toMatchSnapshot();
