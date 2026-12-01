@@ -1,0 +1,10 @@
+node_modules/
+.turbo/
+.next/
+out/
+dist/
+build/
+.gradle/
+.build/
+.DS_Store
+*.log
