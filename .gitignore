@@ -10,3 +10,5 @@ build/
 *.log
 *.tgz
 .vitest/
+.preview/
+packages/react/src/generated/

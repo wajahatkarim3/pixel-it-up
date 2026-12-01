@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "trash",
+  "tags": [
+    "delete",
+    "remove",
+    "bin",
+    "garbage"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "x": "#5B6170"
+  },
+  "base": [
+    "................",
+    "......xxxx......",
+    "..xxxxxxxxxxxx..",
+    "................",
+    "...xxxxxxxxxx...",
+    "...x........x...",
+    "...x..x..x..x...",
+    "...x..x..x..x...",
+    "...x..x..x..x...",
+    "...x..x..x..x...",
+    "...x..x..x..x...",
+    "...x..x..x..x...",
+    "...x........x...",
+    "...x........x...",
+    "...xxxxxxxxxx...",
+    "................"
+  ],
+  "frames": {
+    "lift": {
+      "rows": {
+        "0": "......xxxx......",
+        "1": "..xxxxxxxxxxxx..",
+        "2": "................"
+      }
+    },
+    "tilt": {
+      "rows": {
+        "0": ".........xxx....",
+        "1": "........xxxxxx..",
+        "2": "..xxxxxx........"
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["lift", 80],
+        ["tilt", 360],
+        ["lift", 80],
+        ["base", 480]
+      ]
+    }
+  }
+}
