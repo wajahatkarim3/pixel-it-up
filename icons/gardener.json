@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "gardener",
+  "tags": [
+    "garden",
+    "plants",
+    "landscaping",
+    "green"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#3B2410",
+    "o": "#1F2937",
+    "a": "#34D399",
+    "w": "#C77D45"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    "....oaaaaaao....",
+    ".ooaaaaaaaaaaoo.",
+    ".ooohbbbbbbsooo.",
+    "...ohbkbbkbso...",
+    "...ohbkbbkbso...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..oaaaaaaaaaao..",
+    ".oaawwwwwwwwaao.",
+    ".oaawwwwwwwwaao.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

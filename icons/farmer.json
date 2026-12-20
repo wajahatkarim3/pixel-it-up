@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "farmer",
+  "tags": [
+    "farm",
+    "agriculture",
+    "harvest",
+    "rural"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#3B2410",
+    "o": "#1F2937",
+    "a": "#C98A4B",
+    "w": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    "....oaaaaaao....",
+    ".ooaaaaaaaaaaoo.",
+    ".oooohbbbbbsooo.",
+    "...ohbkbbkbso...",
+    "...ohbkbbkbso...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..okkwwwwwwkko..",
+    ".okkwwwwwwwwkko.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3600],
+        ["blink", 120]
+      ]
+    }
+  }
+}

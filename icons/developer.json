@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "developer",
+  "tags": [
+    "programmer",
+    "coder",
+    "engineer",
+    "tech"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#3B2410",
+    "o": "#1F2937",
+    "a": "#8C73F0",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    "....oooooooo....",
+    "...okkkkkkkko...",
+    "..okkkkkkkkkko..",
+    "..okkbbbbbbkko..",
+    ".owwohkbbksowwo.",
+    ".owwohkbbksowwo.",
+    "...ohbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..oaaaaaaaaaao..",
+    ".oaaawaaaawaaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".owwohbbbbsowwo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

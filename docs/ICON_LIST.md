@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **313** (bold). Left: 214.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **333** (bold). Left: 194.
 
 | Group | Icons |
 |---|---|
@@ -13,6 +13,7 @@
 ## Rules
 
 - **Faces** where the shape fits (characters, animals, food, rounded objects). Arrows, chevrons, glyphs and logos get none. Every icon also ships without a face, which is the default.
+- **Characters** use emoji-yellow skin (no implied skin tone) and always-on eyes (`k`), because a character with its face switched off would have a blank head; they still blink on idle.
 - **Characters are original.** No third-party characters (Spider-Man, Batman, etc.): they are copyrighted and trademarked, and the MIT license cannot pass on rights we do not have. Hero types (caped hero, masked hero, speedster) are our own designs.
 - **Logos and language marks** are trademarks of their owners. They ship as a separate set (`@pixelitup/brands`, `<GithubLogo />`-style names, so `apple` the fruit and `apple` the logo never clash) with a notice: for referring to the brand only, removed on the owner's request.
 - **Batches** of ~20 with a preview sheet each (`scripts/drafts/static-icons.mjs`). Order: core UI by rank first, then the fun sets, then logos.
@@ -107,7 +108,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Characters: jobs (20)
 
-doctor, nurse, firefighter, police-officer, chef, teacher, student, engineer, construction-worker, farmer, scientist, astronaut, pilot, artist, developer, mail-carrier, mechanic, detective, gardener, barista
+**doctor**, **nurse**, **firefighter**, **police-officer**, **chef**, **teacher**, **student**, **engineer**, **construction-worker**, **farmer**, **scientist**, **astronaut**, **pilot**, **artist**, **developer**, **mail-carrier**, **mechanic**, **detective**, **gardener**, **barista**
 
 ### Characters: heroes & fantasy (14)
 

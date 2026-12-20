@@ -2592,3 +2592,92 @@ save({ name: "submarine", tags: ["sub", "underwater", "ocean", "navy"], category
 { const u = outline(paint((x, y) => { if (y <= 7 && Math.hypot(x - 7.5, y - 7) <= 3.4) return "w"; if (((x - 7.5) / 7) ** 2 + ((y - 8.5) / 2.3) ** 2 <= 1) return "b"; return null; }));
   faced({ name: "ufo", tags: ["alien", "space", "saucer", "sci-fi"], category: "vehicles", size: 16, colors: { ...SILVER, w: "#B7F5C8", a: "#FFC531", e: "#1F2937", p: "#FF9FB5" },
     base: shade(setCells(setCells(u, [[3, 9], [6, 10], [9, 10], [12, 9]], "a"), FACE_EYES(6, 9, 5), "e")) }, 2900); }
+
+// ======================= batch 16: characters, jobs (2026-12-20) =======================
+// Chibi base: head rows 3-9, body rows 10-14. Skin is emoji yellow (no implied skin tone). Eyes are dark detail `k`
+// and always on (a character with the face switched off would have a blank head); they still blink on idle.
+const PERSON = [
+  "................",
+  "................",
+  "................",
+  "....oooooooo....",
+  "...obbbbbbbbo...",
+  "...obbbbbbbbo...",
+  "...obbkbbkbbo...",
+  "...obbkbbkbbo...",
+  "...obbbbbbbbo...",
+  "....obbbbbbo....",
+  "...oooooooooo...",
+  "..oaaaaaaaaaao..",
+  ".oaaaaaaaaaaaao.",
+  ".oaaaaaaaaaaaao.",
+  ".oooooooooooooo.",
+  "................",
+];
+const SKIN = { b: "#FFC531", h: "#FFF0A8", s: "#E09A00", k: "#3B2410", o: "#1F2937" };
+const HAIR = { 3: "....oooooooo....", 4: "...okkkkkkkko...", 5: "...okbbbbbbko..." };
+/** overlay rows onto a grid: spaces keep what is under them */
+const lay = (rs, over) => rs.map((r, y) => (over[y] === undefined ? r : [...r].map((c, x) => (over[y][x] === " " || over[y][x] === undefined ? c : over[y][x])).join("")));
+const character = (name, tags, category, colors, over, { eyes = [[6, 6], [9, 6]], cells = {}, shadeSkin = true } = {}) => {
+  let g = lay(PERSON, over); for (const [role, cs] of Object.entries(cells)) g = setCells(g, cs, role); if (shadeSkin) g = shade(g);
+  const blink = setCells(g, eyes, "b");
+  save({ name, tags, category, size: 16, colors: { ...SKIN, ...colors }, base: g, frames: { blink: { rows: diffRows(g, blink) } }, animations: { idle: { seq: [["base", 3000 + (name.length % 7) * 100], BLINK] } } });
+};
+const J = "characters";
+
+character("doctor", ["medical", "physician", "health", "hospital"], J, { w: "#FFFFFF", a: "#3B82F6" },
+  { ...HAIR, 4: "...okkkwwkkko...", 11: "..owwwwaawwwwo..", 12: ".owwwwwaawwwwwo.", 13: ".owwwwwwwwwwwwo." });
+character("nurse", ["medical", "care", "health", "hospital"], J, { w: "#FFFFFF", a: "#FF3B5C" },
+  { 1: ".....oooooo.....", 2: "....owwaawwo....", 3: "...owwwaawwwo...", 4: "...okkkkkkkko...", 5: "...okbbbbbbko...", 11: "..owwwwaawwwwo..", 12: ".owwwwwwwwwwwwo.", 13: ".owwwwwwwwwwwwo." });
+character("firefighter", ["fire", "rescue", "emergency", "hero"], J, { a: "#FF3B5C", w: "#FFC531" },
+  { 1: ".....oooooo.....", 2: "....oaawwaao....", 3: "...oaaaaaaaao...", 4: ".oaaaaaaaaaaaao.", 5: ".ooobbbbbbbbooo.", 12: ".owwwwwwwwwwwwo." });
+character("police-officer", ["police", "cop", "law", "security"], J, { a: "#1E3A8A", w: "#FFC531" },
+  { 1: "....oooooooo....", 2: "...oaaaaaaaao...", 3: "...oaaawwaaao...", 4: "..okkkkkkkkkko..", 11: "..oaaaakkaaaao..", 12: ".oaawaakkaaaaao.", 13: ".oaaaaakkaaaaao." });
+character("chef", ["cook", "kitchen", "food", "restaurant"], J, { w: "#FFFFFF", a: "#FF3B5C" },
+  { 0: "....oooooooo....", 1: "...owwwwwwwwo...", 2: "..owwwwwwwwwwo..", 3: "...owwwwwwwwo...", 4: "...oooooooooo...", 11: "..owwwwaawwwwo..", 12: ".owwwkwwwwkwwwo.", 13: ".owwwkwwwwkwwwo." });
+character("teacher", ["school", "education", "class", "professor"], J, { a: "#34D399", w: "#FFFFFF" },
+  { 1: ".......oo.......", 2: "......okko......", 3: "....ookkkkoo....", 4: "...okkkkkkkko...", 5: "...okbbbbbbko...", 12: ".oaaaawwwwaaaao.", 13: ".oaaaawwwwaaaao." });
+character("student", ["school", "learn", "kid", "class"], J, { a: "#FF3B5C", w: "#3B82F6" },
+  { 2: "....oooooooo....", 3: "...oaaaaaaaao...", 4: "...oaaaaaaaaaaao", 5: "...okbbbbbbko...", 11: "..owwkwwwwkwwo..", 12: ".owwwkwwwwkwwwo.", 13: ".owwwwwwwwwwwwo." });
+character("engineer", ["engineering", "build", "hard hat", "tech"], J, { w: "#FFFFFF", a: "#3B82F6" },
+  { 1: ".....oooooo.....", 2: "....owwwwwwo....", 3: "...owwwwwwwwo...", 4: "..owwwwwwwwwwo..", 5: "..oobbbbbbbboo..", 11: "..oaaaakkaaaao..", 12: ".oaaaaakkaaaaao." });
+character("construction-worker", ["builder", "construction", "worker", "site"], J, { a: "#FF7A1F", w: "#B6F24A" },
+  { 1: ".....oooooo.....", 2: "....oaaaaaao....", 3: "...oaaaaaaaao...", 4: "..oaaaaaaaaaao..", 5: "..oobbbbbbbboo..", 11: "..owwwwwwwwwwo..", 12: ".ohhhhhhhhhhhho.", 13: ".owwwwwwwwwwwwo." });
+character("farmer", ["farm", "agriculture", "harvest", "rural"], J, { a: "#C98A4B", w: "#3B82F6" },
+  { 2: ".....oooooo.....", 3: "....oaaaaaao....", 4: ".ooaaaaaaaaaaoo.", 5: ".oooobbbbbbbooo.".slice(0, 16), 11: "..okkwwwwwwkko..", 12: ".okkwwwwwwwwkko.", 13: ".owwwwwwwwwwwwo." });
+character("scientist", ["science", "lab", "research", "chemist"], J, { w: "#FFFFFF", a: "#3B82F6" },
+  { 2: "...o.o.oo.o.o...", 3: "...owowwwwowo...", 4: "...owwwwwwwwo...", 5: "...oaaaaaaaao...", 11: "..owwwwaawwwwo..", 12: ".owwwwwaawwwwwo.", 13: ".owwwwwwwwwwwwo." });
+character("pilot", ["aviation", "captain", "flight", "airline"], J, { a: "#1E3A8A", w: "#FFC531" },
+  { 1: "....oooooooo....", 2: "...oaaaaaaaao...", 3: "...oaaawwaaao...", 4: "..okkkkkkkkkko..", 6: "...obkkkkkkkbo..".slice(0, 16), 7: "...obkkbbkkbbo..".slice(0, 16), 11: "..owaaaaaaaawo..", 12: ".oaaaaaaaaaaaao." }, { eyes: [] });
+character("artist", ["art", "painter", "creative", "design"], J, { a: "#FF3B5C", w: "#FFFFFF" },
+  { 1: "........o.......", 2: ".....oooooo.....", 3: "....oaaaaaaoo...", 4: "...oaaaaaaaaao..", 5: "...okbbbbbbko...", 11: "..owwwwwwwwwwo..", 12: ".owwawwwwwkwwwo.", 13: ".owwwwwawwwwwwo." });
+character("developer", ["programmer", "coder", "engineer", "tech"], J, { a: "#8C73F0", w: "#FFFFFF" },
+  { 2: "....oooooooo....", 3: "...okkkkkkkko...", 4: "..okkkkkkkkkko..", 5: "..okkbbbbbbkko..", 6: ".owwobkbbkbowwo.", 7: ".owwobkbbkbowwo.", 11: "..oaaaaaaaaaao..", 12: ".oaaawaaaawaaao.", 13: ".oaaaaaaaaaaaao." });
+character("mail-carrier", ["postman", "delivery", "mail", "courier"], J, { a: "#3B82F6", w: "#FFFFFF" },
+  { 1: "....oooooooo....", 2: "...oaaaaaaaao...", 3: "...oaaaaaaaaaao.", 4: "...okkkkkkkko...", 5: "...okbbbbbbko...", 11: "..okaaaaaaaaao..", 12: ".oaakaaaaawwwao.", 13: ".oaaaakaaawwwao." });
+character("mechanic", ["repair", "garage", "car", "fix"], J, { a: "#FF3B5C", w: "#3B82F6" },
+  { 2: "....oooooooo....", 3: "...oaaaaaaaao...", 4: ".oaaaaaaaaaao...", 5: "...okbbbbbbko...", 11: "..owwwwwwwwwwo..", 12: ".owkwwwwwwwwkwo.", 13: ".owwwwwwwwwwwwo." });
+character("detective", ["investigate", "spy", "mystery", "search"], J, { a: "#7C889C", w: "#E0A96D" },
+  { 1: ".....oooooo.....", 2: "....oaaaaaao....", 3: "....okkkkkko....", 4: ".ooaaaaaaaaaaoo.", 5: ".ooobbbbbbbbooo.", 11: "..oaawwwwwwaao..", 12: ".owwwwwwwwwwkkk.", 13: ".owwwwwwwwwwkok." });
+character("gardener", ["garden", "plants", "landscaping", "green"], J, { a: "#34D399", w: "#C77D45" },
+  { 2: ".....oooooo.....", 3: "....oaaaaaao....", 4: ".ooaaaaaaaaaaoo.", 5: ".ooobbbbbbbbooo.", 11: "..oaaaaaaaaaao..", 12: ".oaawwwwwwwwaao.", 13: ".oaawwwwwwwwaao." });
+character("barista", ["coffee", "cafe", "drinks", "service"], J, { a: "#8F5226", w: "#FFFFFF" },
+  { 2: "....oooooooo....", 3: "...okkkkkkkko...", 4: "...okkkkkkkko...", 5: "...okbbbbbbko...", 10: "...oooooooooooo.", 11: "..owaaaaaaaowwo.", 12: ".owwaaaaaaaowwo.", 13: ".owwaaaaaaaoooo." });
+
+// astronaut: hand-drawn helmet (a painted ring came out dotted)
+character("astronaut", ["space", "nasa", "explore", "moon"], J, { w: "#FFFFFF", a: "#FF3B5C" }, {
+  0: "....oooooooo....",
+  1: "...owwwwwwwwo...",
+  2: "..owwwwwwwwwwo..",
+  3: ".owwoooooooowwo.",
+  4: ".owobbbbbbbbowo.",
+  5: ".owobbbbbbbbowo.",
+  6: ".owobbkbbkbbowo.",
+  7: ".owobbkbbkbbowo.",
+  8: ".owobbbbbbbbowo.",
+  9: "..owoooooooowo..",
+  10: "...owwwwwwwwo...",
+  11: "..owwwwwwwwwwo..",
+  12: ".owwwwwwaawwwwo.",
+  13: ".owwwwwwwwwwwwo.",
+});

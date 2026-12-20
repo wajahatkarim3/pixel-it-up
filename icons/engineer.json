@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "engineer",
+  "tags": [
+    "engineering",
+    "build",
+    "hard hat",
+    "tech"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#3B2410",
+    "o": "#1F2937",
+    "w": "#FFFFFF",
+    "a": "#3B82F6"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....owwwwwwo....",
+    "...owwwwwwwwo...",
+    "..owwwwwwwwwwo..",
+    "..oohbbbbbbsoo..",
+    "...ohbkbbkbso...",
+    "...ohbkbbkbso...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..oaaaakkaaaao..",
+    ".oaaaaakkaaaaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "mechanic",
+  "tags": [
+    "repair",
+    "garage",
+    "car",
+    "fix"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#3B2410",
+    "o": "#1F2937",
+    "a": "#FF3B5C",
+    "w": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "................",
+    "....oooooooo....",
+    "...oaaaaaaaao...",
+    ".oaaaaaaaaaao...",
+    "...okbbbbbbko...",
+    "...ohbkbbkbso...",
+    "...ohbkbbkbso...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..owwwwwwwwwwo..",
+    ".owkwwwwwwwwkwo.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

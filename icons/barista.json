@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "barista",
+  "tags": [
+    "coffee",
+    "cafe",
+    "drinks",
+    "service"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#3B2410",
+    "o": "#1F2937",
+    "a": "#8F5226",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    "....oooooooo....",
+    "...okkkkkkkko...",
+    "...okkkkkkkko...",
+    "...okbbbbbbko...",
+    "...ohbkbbkbso...",
+    "...ohbkbbkbso...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooooo.",
+    "..owaaaaaaaowwo.",
+    ".owwaaaaaaaowwo.",
+    ".owwaaaaaaaoooo.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}
