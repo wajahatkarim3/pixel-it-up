@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "dragon",
+  "tags": [
+    "fantasy",
+    "fire",
+    "monster",
+    "myth"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "a": "#FFC531",
+    "w": "#B9A6F7",
+    "k": "#2B1F52"
+  },
+  "base": [
+    "...o........o...",
+    "..oao......oao..",
+    "o.oaao....oaao.o",
+    "wo.oaaooooaao.ow",
+    "wwooaohhhboaooww",
+    "wwwoohbbbbboowww",
+    "owwohbbbbbbbowwo",
+    "owohbbbbbbbbbowo",
+    "owohbkbbbbkbsowo",
+    "owohbkbbbbkbsowo",
+    "owohbbbbbbbbsowo",
+    ".oobbbkbbkbbsoo.",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obssso.....",
+    "......oooo......"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": "owohbbbbbbbbsowo"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3050],
+        ["blink", 120]
+      ]
+    }
+  }
+}

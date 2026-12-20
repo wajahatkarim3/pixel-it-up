@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "butterfly",
+  "tags": [
+    "insect",
+    "spring",
+    "wings",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "a": "#FF6FA8",
+    "w": "#FFFFFF",
+    "k": "#1F2937"
+  },
+  "base": [
+    ".....k....k.....",
+    "...oook..kooo...",
+    "..ohhbo..ohhbo..",
+    ".ohbbbhkkhbbbbo.",
+    "ohbbwbbkkbbwbbbo",
+    "ohbbbbbkkbbbbbso",
+    "obbbbbbkkbbbbbso",
+    ".obbbbskksbbbso.",
+    "..obssokkobsso..",
+    "...ooookkoooo...",
+    "..oaaaakkaaaao..",
+    "..oaaaakkaaaao..",
+    "..oaaaakkaaaao..",
+    "..oaaaakkaaaao..",
+    "...oooo..oooo...",
+    "................"
+  ]
+}

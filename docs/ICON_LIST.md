@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **372** (bold). Left: 155.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **392** (bold). Left: 135.
 
 | Group | Icons |
 |---|---|
@@ -124,7 +124,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Animals (20)
 
-cat, dog, fish, bird, rabbit, bear, fox, panda, frog, duck, penguin, owl, bee, butterfly, snail, turtle, whale, unicorn, dragon, dinosaur
+**cat**, **dog**, **fish**, **bird**, **rabbit**, **bear**, **fox**, **panda**, **frog**, **duck**, **penguin**, **owl**, **bee**, **butterfly**, **snail**, **turtle**, **whale**, **unicorn**, **dragon**, **dinosaur**
 
 ### Health (10)
 

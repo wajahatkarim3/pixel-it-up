@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "turtle",
+  "tags": [
+    "slow",
+    "shell",
+    "sea",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "a": "#10B981",
+    "w": "#B6F2A8",
+    "b": "#B6DB98",
+    "h": "#E6F7CF",
+    "s": "#8FBF6A",
+    "k": "#0F3A2E"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "................",
+    ".....ooooo......",
+    "....oaaawao.....",
+    "...oawaaaaaoooo.",
+    "..oaaaaaaaaahkbo",
+    "..oaaawaawaabbso",
+    ".oaaaaaaaaaabsso",
+    "ohwwwwwwwwwwwoo.",
+    ".oooboooobooo...",
+    "...oso..oso.....",
+    "....o....o......",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..oaaaaaaaaahbbo"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3050],
+        ["blink", 120]
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bear",
+  "tags": [
+    "teddy",
+    "grizzly",
+    "wild",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#2E1608",
+    "b": "#B5651D",
+    "h": "#D9924F",
+    "s": "#8A4A14",
+    "a": "#8A4A14",
+    "w": "#E0A96D",
+    "k": "#2E1608"
+  },
+  "base": [
+    "................",
+    "..ooo......ooo..",
+    ".ohhbo....ohhbo.",
+    "ohbabboooohbabbo",
+    "ohaaabhhhhbaaaso",
+    "obbabbbbbbbbabso",
+    ".obbbbbbbbbbbso.",
+    "..ohbkbbbbkbso..",
+    ".ohbbkbbbbkbbbo.",
+    ".ohbbbbbbbbbbso.",
+    ".obbbbwkkwbbbso.",
+    "..ohbwwwwwwbso..",
+    "..obbbwwwwbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo....."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3500],
+        ["blink", 120]
+      ]
+    }
+  }
+}

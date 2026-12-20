@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "fish",
+  "tags": [
+    "sea",
+    "ocean",
+    "seafood",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00",
+    "a": "#E07B00",
+    "w": "#FFFFFF",
+    "k": "#1F2937"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "o......ooo......",
+    "ao...oohhaoo....",
+    "aao.ohhbbbhbo...",
+    "aaaohbwbbbbbbo..",
+    "aaaabbbbbbbkbbo.",
+    "aaaabbbbbbbbbso.",
+    "aaasbbwbbbbbbso.",
+    "aaoobbbbbbbbso..",
+    "ao..obsbbbsso...",
+    "o....oobssoo....",
+    ".......ooo......",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "aaaabbbbbbbbbbo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3500],
+        ["blink", 120]
+      ]
+    }
+  }
+}

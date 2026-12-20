@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "fox",
+  "tags": [
+    "clever",
+    "wild",
+    "orange",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FF7A1F",
+    "h": "#FFB07A",
+    "s": "#D9541A",
+    "w": "#FFFFFF",
+    "a": "#3B1D14",
+    "k": "#2E1608"
+  },
+  "base": [
+    "..o..........o..",
+    ".oho........oho.",
+    ".oabo......ohao.",
+    ".oabboooooohbao.",
+    ".oabbhhhhhhbbao.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbkbbbbkbbso.",
+    ".obbbkbbbbkbbso.",
+    "..owwwbbbbwwwo..",
+    "...owwbbbbwwo...",
+    "....owbbbbwo....",
+    ".....obkkso.....",
+    "......obso......",
+    ".......oo.......",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3350],
+        ["blink", 120]
+      ]
+    }
+  }
+}

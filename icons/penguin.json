@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "penguin",
+  "tags": [
+    "bird",
+    "cold",
+    "arctic",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#111827",
+    "b": "#2B3A55",
+    "h": "#4B5F80",
+    "s": "#1B263A",
+    "w": "#FFFFFF",
+    "k": "#111827",
+    "a": "#FF9F1C"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "...ohbbwwbbso...",
+    "..ohbwkwwkwbbo..",
+    "..ohbwkwwkwbso..",
+    "..ohbwwwwwwbso..",
+    "..ohbwwaawwbso..",
+    "..ohbwwwwwwbso..",
+    "..obbwwwwwwbso..",
+    "...ohwwwwwwso...",
+    "...obbwwwwbso...",
+    "....ohbssbso....",
+    "....oaaooaao...."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "..ohbwwwwwwbbo.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

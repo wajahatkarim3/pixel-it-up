@@ -2802,3 +2802,76 @@ food("popcorn", ["movie", "snack", "cinema", "corn"], { a: "#FF3B5C", w: "#FFFFF
     for (let i = 0; i < t.length - 1; i++) d = Math.min(d, seg(x, y, t[i][0], t[i][1], t[i + 1][0], t[i + 1][1]));
     if ((x === 2 && y <= 2) || (x === 14 && y === 9)) return d <= 0.6 ? "k" : null; return d <= 1.7 ? "b" : null; }));
   food("banana", ["fruit", "yellow", "snack", "potassium"], { ...YELLOW, k: "#6B3A1E" }, ban, [[6, 10], [6, 11], [9, 11], [9, 12]], []); }
+
+// ======================= batch 20: animals (2026-12-21) =======================
+// Eyes are part of the drawing (k) and blink on idle, like the characters.
+const creature = (name, tags, colors, g, eyes = [], lid = "b") => {
+  const base = shade(g);
+  if (!eyes.length) return save({ name, tags, category: "animals", size: 16, colors, base });
+  const blink = setCells(base, eyes, lid);
+  save({ name, tags, category: "animals", size: 16, colors, base, frames: { blink: { rows: diffRows(base, blink) } }, animations: { idle: { seq: [["base", 2900 + (name.length % 5) * 150], BLINK] } } });
+};
+const ell = (x, y, cx, cy, rx, ry) => ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 <= 1;
+const E2 = (x1, x2, y) => [[x1, y], [x1, y + 1], [x2, y], [x2, y + 1]];
+
+creature("cat", ["kitten", "pet", "meow", "animal"], { o: "#4A2A00", b: "#FF9F1C", h: "#FFD59A", s: "#E07B00", a: "#FF9FB5", k: "#3B1D14" },
+  setCells(setCells(outline(paint((x, y) => { if (inPoly([[1.5, 1.5], [1.5, 7], [6.5, 5.5]], x + 0.5, y + 0.5) || inPoly([[14.5, 1.5], [14.5, 7], [9.5, 5.5]], x + 0.5, y + 0.5)) return (x === 2 || x === 13) && y >= 3 && y <= 5 ? "a" : "b";
+    return ell(x, y, 7.5, 9.5, 6.2, 4.8) ? "b" : null; })), E2(5, 10, 8), "k"), [[7, 10], [8, 10]], "a"), [[5, 8], [10, 8]]);
+creature("dog", ["puppy", "pet", "woof", "animal"], { o: "#3B1D14", b: "#E0A96D", h: "#F5D3A8", s: "#B97A3F", a: "#8F5226", w: "#FFF6E5", k: "#2E1608" },
+  setCells(setCells(over(outline(paint((x, y) => (ell(x, y, 2.5, 7.5, 1.9, 3.8) || ell(x, y, 12.5, 7.5, 1.9, 3.8) ? "a" : null))),
+    outline(paint((x, y) => (ell(x, y, 7.5, 11, 2.8, 2) ? "w" : ell(x, y, 7.5, 8.5, 5, 5.2) ? "b" : null)))), E2(5, 10, 7), "k"), [[7, 10], [8, 10]], "k"), [[5, 7], [10, 7]]);
+creature("bear", ["teddy", "grizzly", "wild", "animal"], { o: "#2E1608", b: "#B5651D", h: "#D9924F", s: "#8A4A14", a: "#8A4A14", w: "#E0A96D", k: "#2E1608" },
+  setCells(setCells(outline(paint((x, y) => { for (const cx of [3, 12]) { const d = Math.hypot(x - cx, y - 4); if (d <= 2.3) return d <= 1 ? "a" : "b"; }
+    if (ell(x, y, 7.5, 11, 2.6, 1.8)) return "w"; return Math.hypot(x - 7.5, y - 9) <= 5.6 ? "b" : null; })), E2(5, 10, 7), "k"), [[7, 10], [8, 10]], "k"), [[5, 7], [10, 7]]);
+creature("panda", ["bamboo", "cute", "bear", "animal"], { o: "#1F2937", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", k: "#1F2937", w: "#FFFFFF" },
+  setCells(setCells(outline(paint((x, y) => { if (Math.hypot(x - 3, y - 4) <= 2.1 || Math.hypot(x - 12, y - 4) <= 2.1) return "k"; if (ell(x, y, 5, 8.5, 1.4, 1.8) || ell(x, y, 10, 8.5, 1.4, 1.8)) return "k";
+    return Math.hypot(x - 7.5, y - 9) <= 5.8 ? "b" : null; })), [[5, 8], [10, 8]], "w"), [[7, 11], [8, 11]], "k"), [[5, 8], [10, 8]], "k");
+creature("fox", ["clever", "wild", "orange", "animal"], { o: "#3B1D14", b: "#FF7A1F", h: "#FFB07A", s: "#D9541A", w: "#FFFFFF", a: "#3B1D14", k: "#2E1608" },
+  setCells(setCells(outline(paint((x, y) => { if (inPoly([[1.5, 0.5], [2, 6], [6.5, 4.5]], x + 0.5, y + 0.5) || inPoly([[14.5, 0.5], [14, 6], [9.5, 4.5]], x + 0.5, y + 0.5)) return (x === 2 || x === 13) && y >= 2 && y <= 4 ? "a" : "b";
+    if (y < 4 || y > 13 || Math.abs(x - 7.5) > 6.3 - Math.max(0, y - 8) * 1.15) return null; return y >= 9 && Math.abs(x - 7.5) >= 2 ? "w" : "b"; })), E2(5, 10, 7), "k"), [[7, 12], [8, 12]], "k"), [[5, 7], [10, 7]]);
+creature("rabbit", ["bunny", "easter", "pet", "animal"], { o: "#1F2937", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", a: "#FF9FB5", k: "#1F2937" },
+  setCells(setCells(outline(paint((x, y) => { if (ell(x, y, 5, 4, 1.4, 3.7) || ell(x, y, 10, 4, 1.4, 3.7)) return (x === 5 || x === 10) && y >= 2 && y <= 6 ? "a" : "b";
+    return Math.hypot(x - 7.5, y - 10.5) <= 4.6 ? "b" : null; })), E2(5, 10, 9), "k"), [[7, 11], [8, 11]], "a"), [[5, 9], [10, 9]]);
+creature("frog", ["toad", "pond", "green", "animal"], { o: "#0F3A2E", b: "#7DDB6B", h: "#B6F2A8", s: "#4CAF50", w: "#FFFFFF", k: "#0F3A2E", a: "#FF9FB5" },
+  setCells(setCells(setCells(outline(paint((x, y) => { for (const cx of [4, 11]) { const d = Math.hypot(x - cx, y - 5); if (d <= 2.5) return d <= 1.5 ? "w" : "b"; } return ell(x, y, 7.5, 10, 6.6, 4) ? "b" : null; })),
+    [[4, 5], [11, 5]], "k"), [[4, 11], [5, 12], [6, 12], [7, 12], [8, 12], [9, 12], [10, 12], [11, 11]], "k"), [[3, 10], [12, 10]], "a"));
+creature("duck", ["duckling", "bird", "pond", "animal"], { ...YELLOW, a: "#FF7A1F", k: "#3A2200" },
+  setCells(setCells(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 6) <= 4.3 || ell(x, y, 7.5, 11.5, 5.6, 3.2) ? "b" : null))), cellsOf([[range(6, 9), [7, 8]]]), "a"), E2(5, 10, 4), "k"), [[5, 4], [10, 4]]);
+creature("penguin", ["bird", "cold", "arctic", "animal"], { o: "#111827", b: "#2B3A55", h: "#4B5F80", s: "#1B263A", w: "#FFFFFF", k: "#111827", a: "#FF9F1C" },
+  setCells(setCells(setCells(outline(paint((x, y) => { if ((x === 5 || x === 6 || x === 9 || x === 10) && y === 15) return "a"; if (!ell(x, y, 7.5, 8.5, 5.2, 6.4)) return null; return ell(x, y, 7.5, 7.5, 3.4, 2.6) || ell(x, y, 7.5, 11, 3, 2.8) ? "w" : "b"; })),
+    E2(6, 9, 6), "k"), [[7, 9], [8, 9]], "a"), [], "a"), [[6, 6], [9, 6]], "w");
+creature("owl", ["bird", "night", "wise", "animal"], { o: "#2E1608", b: "#B5651D", h: "#D9924F", s: "#8A4A14", w: "#FFF6E5", k: "#2E1608", a: "#FF9F1C" },
+  setCells(setCells(outline(paint((x, y) => { if (inPoly([[2, 1], [2.5, 5], [5.5, 3.5]], x + 0.5, y + 0.5) || inPoly([[14, 1], [13.5, 5], [10.5, 3.5]], x + 0.5, y + 0.5)) return "b";
+    if (Math.hypot(x - 5, y - 7) <= 2.1 || Math.hypot(x - 10, y - 7) <= 2.1) return "w"; return ell(x, y, 7.5, 9, 5.6, 5.8) ? "b" : null; })), [[5, 7], [10, 7]], "k"), [[7, 9], [8, 9], [7, 10], [8, 10]], "a"), [[5, 7], [10, 7]], "w");
+creature("bird", ["tweet", "fly", "blue", "animal"], { o: "#13233F", b: "#3B82F6", h: "#9CC3FF", s: "#1D5FD1", a: "#1D5FD1", w: "#FF9F1C", k: "#13233F" },
+  setCells(setCells(outline(paint((x, y) => { if (inPoly([[12.5, 6.5], [15, 8], [12.5, 9]], x + 0.5, y + 0.5)) return "w"; if (inPoly([[0.5, 4.5], [4, 8], [0.5, 9]], x + 0.5, y + 0.5)) return "b";
+    if (ell(x, y, 6.5, 9.5, 3, 2)) return "a"; return ell(x, y, 7.5, 8.5, 5.2, 4.2) ? "b" : null; })), [[10, 7]], "k"), [[6, 13], [8, 13]], "k"), [[10, 7]]);
+creature("fish", ["sea", "ocean", "seafood", "animal"], { o: "#4A2A00", b: "#FF9F1C", h: "#FFD59A", s: "#E07B00", a: "#E07B00", w: "#FFFFFF", k: "#1F2937" },
+  setCells(setCells(outline(paint((x, y) => { if (inPoly([[0.5, 3.5], [4, 8], [0.5, 12.5]], x + 0.5, y + 0.5)) return "a"; if (y >= 2 && y <= 4 && x >= 6 && x <= 9 && y >= 6 - (x - 5) * 0.6) return "a";
+    return ell(x, y, 8, 8, 5.6, 4.2) ? "b" : null; })), [[11, 7]], "k"), [[6, 6], [6, 9]], "w"), [[11, 7]]);
+creature("bee", ["honey", "insect", "buzz", "animal"], { ...YELLOW, k: "#1F2937", w: "#CFE8FF", o: "#3A2200" },
+  setCells(over(outline(paint((x, y) => (Math.hypot(x - 2.8, y - 5) <= 2.3 || Math.hypot(x - 12.2, y - 5) <= 2.3 ? "w" : null))),
+    outline(setCells(paint((x, y) => (Math.hypot(x - 7.5, y - 9) <= 5 ? ((y === 11 || y === 13) ? "k" : "b") : null)), [[5, 2], [6, 3], [10, 2], [9, 3]], "k"))), E2(6, 9, 7), "k"), [[6, 7], [9, 7]]);
+creature("butterfly", ["insect", "spring", "wings", "animal"], { o: "#2B1F52", b: "#8C73F0", h: "#C9B8FF", s: "#6A4FD8", a: "#FF6FA8", w: "#FFFFFF", k: "#1F2937" },
+  setCells(setCells(over(over(outline(paint((x, y) => (Math.hypot(x - 4.5, y - 11.5) <= 2.4 || Math.hypot(x - 10.5, y - 11.5) <= 2.4 ? "a" : null))),
+    outline(paint((x, y) => (Math.hypot(x - 4, y - 5) <= 3.3 || Math.hypot(x - 11, y - 5) <= 3.3 ? "b" : null)))), paint((x, y) => ((x === 7 || x === 8) && y >= 3 && y <= 13 ? "k" : null))),
+    [[6, 1], [5, 0], [9, 1], [10, 0]], "k"), [[4, 4], [11, 4]], "w"));
+creature("snail", ["slow", "garden", "shell", "animal"], { o: "#3B1D14", b: "#C5E99B", h: "#E6F7CF", s: "#8FBF6A", a: "#C98A4B", k: "#3B1D14" },
+  setCells(outline(paint((x, y) => { if (Math.hypot(x - 6, y - 7.5) <= 4.6) return Math.abs(Math.hypot(x - 6.5, y - 7.5) - 2.2) <= 0.55 || (x === 6 && y === 7) ? "k" : "a";
+    if (y >= 11 && y <= 13 && x >= 1 && x <= 14) return "b"; if (x >= 12 && x <= 14 && y >= 8 && y <= 12) return "b"; if ((x === 12 || x === 14) && (y === 6 || y === 7)) return "k"; return null; })), [[12, 5], [14, 5]], "k"), []);
+creature("turtle", ["slow", "shell", "sea", "animal"], { o: "#0F3A2E", a: "#10B981", w: "#B6F2A8", b: "#B6DB98", h: "#E6F7CF", s: "#8FBF6A", k: "#0F3A2E" },
+  setCells(outline(paint((x, y) => { if (Math.hypot(x - 13, y - 8) <= 1.9) return "b"; if (y <= 9 && Math.hypot(x - 7, y - 9.5) <= 5.2) return [[5, 6], [8, 5], [6, 8], [9, 8]].some(([a, c]) => a === x && c === y) ? "w" : "a";
+    if (y === 10 && x >= 2 && x <= 12) return "w"; if ((x === 4 || x === 9) && (y === 11 || y === 12)) return "b"; if (x === 1 && y === 10) return "b"; return null; })), [[13, 7]], "k"), [[13, 7]]);
+creature("whale", ["ocean", "sea", "big", "animal"], { o: "#13233F", b: "#3B82F6", h: "#9CC3FF", s: "#1D5FD1", w: "#CFE8FF", a: "#7CC4FA", k: "#13233F" },
+  setCells(setCells(outline(paint((x, y) => { if (inPoly([[0.5, 3.5], [4.5, 8.5], [0.5, 10]], x + 0.5, y + 0.5)) return "b"; if (!ell(x, y, 8.5, 9.5, 6.4, 4.2)) return null; return y >= 11 ? "w" : "b"; })),
+    [[10, 3], [11, 2], [12, 3], [11, 1], [9, 2], [13, 2]], "a"), [[12, 8]], "k"), [[12, 8]]);
+creature("unicorn", ["magic", "fantasy", "horse", "rainbow"], { o: "#2B1F52", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", a: "#FFC531", w: "#FF6FA8", k: "#1F2937" },
+  setCells(outline(paint((x, y) => { if (seg(x, y, 8.5, 5, 11, 1) <= 0.8) return "a"; if (ell(x, y, 4, 8, 2.2, 4.8)) return "w"; if (ell(x, y, 7, 9, 4.5, 4.2) || (x >= 10 && x <= 13 && y >= 9 && y <= 12 && !(x === 13 && (y === 9 || y === 12)))) return "b"; return null; })),
+    [[9, 8], [12, 11]], "k"), [[9, 8]]);
+creature("dragon", ["fantasy", "fire", "monster", "myth"], { o: "#2B1F52", b: "#8C73F0", h: "#C9B8FF", s: "#6A4FD8", a: "#FFC531", w: "#B9A6F7", k: "#2B1F52" },
+  setCells(setCells(over(outline(paint((x, y) => (inPoly([[0, 3], [4.5, 7], [1.5, 11]], x + 0.5, y + 0.5) || inPoly([[16, 3], [11.5, 7], [14.5, 11]], x + 0.5, y + 0.5) ? "w" : null))),
+    outline(paint((x, y) => { if (inPoly([[3, 0.5], [4, 5], [6, 3.5]], x + 0.5, y + 0.5) || inPoly([[13, 0.5], [12, 5], [10, 3.5]], x + 0.5, y + 0.5)) return "a"; return Math.hypot(x - 7.5, y - 9) <= 5.3 ? "b" : null; }))),
+    E2(5, 10, 8), "k"), [[6, 11], [9, 11]], "k"), [[5, 8], [10, 8]]);
+creature("dinosaur", ["dino", "t-rex", "prehistoric", "jurassic"], { o: "#0F3A2E", b: "#34D399", h: "#A7F3D0", s: "#10B981", a: "#10B981", w: "#FFFFFF", k: "#0F3A2E" },
+  setCells(setCells(outline(paint((x, y) => { if (x >= 7 && x <= 13 && y >= 2 && y <= 6 && !(x === 13 && y === 2)) return "b"; if (ell(x, y, 6, 9.5, 4.2, 3.4)) return "b"; if (seg(x, y, 4, 10.5, 0, 13) <= 1.1) return "b";
+    if ((x === 5 || x === 6 || x === 8 || x === 9) && y >= 12 && y <= 14) return "b"; if (x === 10 && y === 9) return "b"; return null; })), [[10, 3]], "k"), cellsOf([[range(9, 13), 6]]), "k"), [[10, 3]]);

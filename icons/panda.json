@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "panda",
+  "tags": [
+    "bamboo",
+    "cute",
+    "bear",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "k": "#1F2937",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "...o........o...",
+    "..oko......oko..",
+    ".okkkooooookkko.",
+    "okkkkkhhhhkkkkko",
+    ".okkkbbbbbbkkko.",
+    "..okbbbbbbbbko..",
+    "..ohbkbbbbkbso..",
+    ".ohbkwkbbkwkbbo.",
+    ".ohbkkkbbkkkbso.",
+    ".obbbkbbbbkbbso.",
+    "..ohbbbkkbbbso..",
+    "..obbbbbbbbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo....."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": ".ohbkkkbbkkkbbo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 2900],
+        ["blink", 120]
+      ]
+    }
+  }
+}

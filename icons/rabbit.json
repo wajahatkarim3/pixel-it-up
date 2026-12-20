@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "rabbit",
+  "tags": [
+    "bunny",
+    "easter",
+    "pet",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "a": "#FF9FB5",
+    "k": "#1F2937"
+  },
+  "base": [
+    ".....o....o.....",
+    "....oho..oho....",
+    "...ohaboohabo...",
+    "...ohasoohaso...",
+    "...ohasoohaso...",
+    "...ohasoohaso...",
+    "...obabhhbaso...",
+    "....ohbbbbso....",
+    "...ohbbbbbbbo...",
+    "...ohkbbbbkso...",
+    "..ohbkbbbbkbbo..",
+    "..obbbbaabbbso..",
+    "...ohbbbbbbso...",
+    "...obbbbbbbso...",
+    "....obsbbsso....",
+    ".....oobsoo....."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3050],
+        ["blink", 120]
+      ]
+    }
+  }
+}

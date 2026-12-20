@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bee",
+  "tags": [
+    "honey",
+    "insect",
+    "buzz",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#3A2200",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "k": "#1F2937",
+    "w": "#CFE8FF"
+  },
+  "base": [
+    "................",
+    ".....o....o.....",
+    "..oooko..okooo..",
+    ".owwookookoowwo.",
+    "owwwwoooooowwwwo",
+    "owwwohhhhhbowwwo",
+    "owwohbbbbbbbowwo",
+    ".oohbbkbbkbbboo.",
+    "..ohbbkbbkbbso..",
+    "..ohbbbbbbbbso..",
+    "..ohbbbbbbbbso..",
+    "..okkkkkkkkkko..",
+    "...obbbbbbbso...",
+    "....okkkkkko....",
+    ".....oooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".oohbbbbbbbbboo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3350],
+        ["blink", 120]
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "whale",
+  "tags": [
+    "ocean",
+    "sea",
+    "big",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "w": "#CFE8FF",
+    "a": "#7CC4FA",
+    "k": "#13233F"
+  },
+  "base": [
+    "................",
+    "...........a....",
+    ".........a.a.a..",
+    "o.........a.a...",
+    "ho..............",
+    "hbo..oooooooo...",
+    "hbboohhhhhhhbo..",
+    "hbbhhbbbbbbbbbo.",
+    "hbsbbbbbbbbbkbbo",
+    "bsohbbbbbbbbbbso",
+    "ooohbbbbbbbbbbso",
+    "..owwwwwwwwwwwwo",
+    "...owwwwwwwwwwo.",
+    "....owwwwwwwwo..",
+    ".....oooooooo...",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": "hbsbbbbbbbbbbbbo"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 2900],
+        ["blink", 120]
+      ]
+    }
+  }
+}

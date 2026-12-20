@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "owl",
+  "tags": [
+    "bird",
+    "night",
+    "wise",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#2E1608",
+    "b": "#B5651D",
+    "h": "#D9924F",
+    "s": "#8A4A14",
+    "w": "#FFF6E5",
+    "k": "#2E1608",
+    "a": "#FF9F1C"
+  },
+  "base": [
+    "..o..........o..",
+    ".oho........oho.",
+    ".ohbo.....oohso.",
+    ".ohssooooohbbso.",
+    ".osoohhhhhsobso.",
+    "..oohwbbbbwboo..",
+    "..ohwwwbbwwwbo..",
+    "..owwkwwwwkwwo..",
+    ".ohbwwwbbwwwbbo.",
+    ".ohbbwbaabwbbso.",
+    ".obbbbbaabbbbso.",
+    "..ohbbbbbbbbso..",
+    "..obbbbbbbbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo....."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..owwwwwwwwwwo.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3350],
+        ["blink", 120]
+      ]
+    }
+  }
+}

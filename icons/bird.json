@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bird",
+  "tags": [
+    "tweet",
+    "fly",
+    "blue",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "a": "#1D5FD1",
+    "w": "#FF9F1C",
+    "k": "#13233F"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "................",
+    "o....oooooo.....",
+    "ho..ohhhhhbo....",
+    "hboohbbbbbbboo..",
+    "hbbhbbbbbbkbwwo.",
+    "bsohbaaaabbbwwo.",
+    "ooohaaaaaabbso..",
+    "..obaaaaaabbso..",
+    "...obaaaabbso...",
+    "....obbsbsso....",
+    ".....okokoo.....",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "hbbhbbbbbbbbwwo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3500],
+        ["blink", 120]
+      ]
+    }
+  }
+}

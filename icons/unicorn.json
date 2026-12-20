@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "unicorn",
+  "tags": [
+    "magic",
+    "fantasy",
+    "horse",
+    "rainbow"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "a": "#FFC531",
+    "w": "#FF6FA8",
+    "k": "#1F2937"
+  },
+  "base": [
+    "...........o....",
+    "..........oao...",
+    ".........oaao...",
+    "...ooo..oaao....",
+    "..owwwoooaao....",
+    "..owwwhhaao.....",
+    "..owwwbbbbbo....",
+    ".owwwwwbbbso....",
+    ".owwwwwbbkbbo...",
+    ".owwwwwbbbbbbo..",
+    "..owwwbbbbbbbbo.",
+    "..owwwbbbbbbkso.",
+    "..owwwbbbsssso..",
+    "...ooobssoooo...",
+    "......ooo.......",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": ".owwwwwbbbbbo..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

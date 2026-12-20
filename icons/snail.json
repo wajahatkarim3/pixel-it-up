@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "snail",
+  "tags": [
+    "slow",
+    "garden",
+    "shell",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#C5E99B",
+    "h": "#E6F7CF",
+    "s": "#8FBF6A",
+    "a": "#C98A4B",
+    "k": "#3B1D14"
+  },
+  "base": [
+    "................",
+    "................",
+    "......o.........",
+    "....ooaoo.......",
+    "...oaaaaao......",
+    "..oaaakkaao.k.k.",
+    ".oaaakaakaaokoko",
+    ".oaakakaakaokoko",
+    ".oaakaaaakaohhso",
+    ".oaaakaakaaohbso",
+    ".ooaaakkaaoohbso",
+    "ohhbaaaaabhhbbso",
+    "ohbbbbabbbbbbbso",
+    "obssssssssssssso",
+    ".oooooooooooooo.",
+    "................"
+  ]
+}

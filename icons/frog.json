@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "frog",
+  "tags": [
+    "toad",
+    "pond",
+    "green",
+    "animal"
+  ],
+  "category": "animals",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#7DDB6B",
+    "h": "#B6F2A8",
+    "s": "#4CAF50",
+    "w": "#FFFFFF",
+    "k": "#0F3A2E",
+    "a": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "...ooo....ooo...",
+    "..ohhbo..ohhbo..",
+    ".ohwwwboohwwwbo.",
+    ".ohwkwsoohwkwso.",
+    ".obwwwsoohwwwso.",
+    "..ohbbbhhbbbso..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbbbbbbbbbso.",
+    "ohbabbbbbbbbabso",
+    ".ohbkbbbbbbkbso.",
+    ".obsbkkkkkkbsso.",
+    "..oobsssssssoo..",
+    "....oooooooo....",
+    "................"
+  ]
+}
