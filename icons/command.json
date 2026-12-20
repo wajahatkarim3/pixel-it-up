@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "command",
+  "tags": [
+    "cmd",
+    "mac",
+    "shortcut",
+    "keyboard"
+  ],
+  "category": "development",
+  "size": 16,
+  "colors": {
+    "a": "#6A4FD8"
+  },
+  "base": [
+    "................",
+    "................",
+    "..aaaa....aaaa..",
+    "..a..a....a..a..",
+    "..a..a....a..a..",
+    "..aaaaaaaaaaaa..",
+    ".....a....a.....",
+    ".....a....a.....",
+    ".....a....a.....",
+    ".....a....a.....",
+    "..aaaaaaaaaaaa..",
+    "..a..a....a..a..",
+    "..a..a....a..a..",
+    "..aaaa....aaaa..",
+    "................",
+    "................"
+  ]
+}

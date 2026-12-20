@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **194** (bold). Left: 333.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **214** (bold). Left: 313.
 
 | Group | Icons |
 |---|---|
@@ -37,23 +37,23 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Interface (21)
 
-**home**, **settings**, **menu**, **more-horizontal**, **more-vertical**, **grid**, **list**, list-ordered, sidebar, layout, **table**, **sliders**, **toggle**, **checkbox**, picture-in-picture, **loader**, slash, asterisk, infinity, copyright, question-mark
+**home**, **settings**, **menu**, **more-horizontal**, **more-vertical**, **grid**, **list**, list-ordered, sidebar, layout, **table**, **sliders**, **toggle**, **checkbox**, picture-in-picture, **loader**, slash, **asterisk**, infinity, copyright, question-mark
 
 ### Devices (20)
 
-**smartphone**, **tablet**, laptop, monitor, keyboard, mouse, **cpu**, hard-drive, **server**, **database**, **wifi**, **wifi-off**, **bluetooth**, **battery**, battery-low, battery-charging, plug, **power**, **usb**, watch
+**smartphone**, **tablet**, laptop, monitor, **keyboard**, **mouse**, **cpu**, **hard-drive**, **server**, **database**, **wifi**, **wifi-off**, **bluetooth**, **battery**, battery-low, battery-charging, **plug**, **power**, **usb**, watch
 
 ### Commerce (18)
 
-**cart**, **bag**, handbag, **credit-card**, **wallet**, **dollar**, coin, **money**, bank, **receipt**, **store**, **gift**, **tag**, ticket, barcode, **qr-code**, **box**, **briefcase**
+**cart**, **bag**, handbag, **credit-card**, **wallet**, **dollar**, **coin**, **money**, bank, **receipt**, **store**, **gift**, **tag**, **ticket**, **barcode**, **qr-code**, **box**, **briefcase**
 
 ### Weather & nature (19)
 
-**sun**, **moon**, **cloud**, rain, **snowflake**, storm, tornado, **wind**, **droplet**, **leaf**, tree, **thermometer**, **umbrella**, **flame**, **bolt**, contrast, egg, feather, paw
+**sun**, **moon**, **cloud**, rain, **snowflake**, **storm**, tornado, **wind**, **droplet**, **leaf**, tree, **thermometer**, **umbrella**, **flame**, **bolt**, contrast, egg, feather, paw
 
 ### Status & feedback (16)
 
-**bell**, **bell-off**, **info**, **warning**, **help**, **flag**, **heart**, **star**, star-half, **thumbs-up**, **thumbs-down**, **smile**, award, **trophy**, **crown**, sparkles
+**bell**, **bell-off**, **info**, **warning**, **help**, **flag**, **heart**, **star**, star-half, **thumbs-up**, **thumbs-down**, **smile**, **award**, **trophy**, **crown**, sparkles
 
 ### Files (14)
 
@@ -61,23 +61,23 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Design & text (12)
 
-**brush**, **palette**, **crop**, **layers**, eraser, **text**, **bold**, **italic**, **underline**, **align-left**, **align-center**, **align-right**
+**brush**, **palette**, **crop**, **layers**, **eraser**, **text**, **bold**, **italic**, **underline**, **align-left**, **align-center**, **align-right**
 
 ### Fun & objects (12)
 
-**lightbulb**, **puzzle**, **coffee**, **cake**, cookie, dice, gamepad, skull, diamond, hammer, **wrench**, tools
+**lightbulb**, **puzzle**, **coffee**, **cake**, **cookie**, **dice**, gamepad, skull, diamond, hammer, **wrench**, tools
 
 ### Communication (11)
 
-**mail**, **mail-open**, **chat**, **send**, **phone**, **at**, **inbox**, **rss**, megaphone, contacts, **news**
+**mail**, **mail-open**, **chat**, **send**, **phone**, **at**, **inbox**, **rss**, **megaphone**, contacts, **news**
 
 ### Maps & places (10)
 
-**map**, **map-pin**, **globe**, **compass**, navigation, anchor, **building**, bed, hospital, backpack
+**map**, **map-pin**, **globe**, **compass**, navigation, **anchor**, **building**, bed, hospital, backpack
 
 ### Development (9)
 
-**code**, **terminal**, **bug**, command, **hash**, git-branch, git-commit, git-merge, git-pull-request
+**code**, **terminal**, **bug**, **command**, **hash**, **git-branch**, **git-commit**, **git-merge**, **git-pull-request**
 
 ### Charts & math (8)
 

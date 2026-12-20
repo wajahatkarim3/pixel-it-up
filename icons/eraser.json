@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "eraser",
+  "tags": [
+    "clear",
+    "erase",
+    "delete",
+    "rubber"
+  ],
+  "category": "design",
+  "size": 16,
+  "colors": {
+    "o": "#4A0F2A",
+    "b": "#FF9FB5",
+    "h": "#FFD1DC",
+    "s": "#F0789A",
+    "a": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "................",
+    ".........oo.....",
+    "........oaao....",
+    ".......oaaaao...",
+    "......oaaaaaao..",
+    ".....ohbaaaaao..",
+    "....ohbbbaaao...",
+    "...ohbbbbbao....",
+    "..ohbbbbbso.....",
+    "..obbbbbso......",
+    "...obbbso.......",
+    "....obso........",
+    ".....oo.........",
+    "................",
+    "................"
+  ]
+}

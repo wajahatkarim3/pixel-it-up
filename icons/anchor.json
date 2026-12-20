@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "anchor",
+  "tags": [
+    "marine",
+    "harbor",
+    "link",
+    "stable"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "......oooo......",
+    ".....ohbbbo.....",
+    ".....oboobo.....",
+    ".....oboobo.....",
+    ".....obhhso.....",
+    "....ooohsooo....",
+    "...ohbbbbbbso...",
+    "....ooohsooo....",
+    "..o...ohso...o..",
+    ".obo..ohso..obo.",
+    "..oho.ohso.oho..",
+    "..oso.ohso.oso..",
+    "...oboohsoobo...",
+    "....ohbssbso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

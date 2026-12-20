@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "keyboard",
+  "tags": [
+    "type",
+    "input",
+    "keys",
+    "shortcut"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#111827",
+    "b": "#5B6B82",
+    "a": "#E3E9F2"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obabababababbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbabababababo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbaaaaaabbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................"
+  ]
+}

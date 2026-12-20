@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "megaphone",
+  "tags": [
+    "announce",
+    "marketing",
+    "broadcast",
+    "shout"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#FFC531"
+  },
+  "base": [
+    "................",
+    "...........oo...",
+    ".........oohbo..",
+    ".......oohhbso..",
+    ".ooo.oohhbbbso..",
+    "oaaaohhbbbbbso..",
+    "oaaahbbbbbbbso..",
+    "oaaabbbbbbbbso..",
+    "oaaasbbbbbbbso..",
+    "oaaaohbbbbbbso..",
+    ".ooooaassbbbso..",
+    "....oaaoobsbso..",
+    "....oaao.oobso..",
+    "....oaao...oo...",
+    ".....oo.........",
+    "................"
+  ]
+}

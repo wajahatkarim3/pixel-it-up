@@ -1946,3 +1946,102 @@ save({ name: "book-open", tags: ["read", "docs", "guide", "learn"], category: "f
     "................",
     "................",
   ] });
+
+// ======================= batch 10 (2026-12-20) =======================
+const GIT = { o: "#3B1206", b: "#F05133", h: "#FFB199", s: "#C2361C", k: "#3B1206" };
+const nodeAt = (pts, r = 1.5) => outline(paint((x, y) => (pts.some(([cx, cy]) => Math.hypot(x - cx, y - cy) <= r) ? "b" : null)));
+const lineCells = (segs, w = 0.5) => paint((x, y) => (segs.some(([a, b, c, d]) => seg(x, y, a, b, c, d) <= w) ? "k" : null));
+
+// ---------- asterisk: 2px strokes, no outline ----------
+save({ name: "asterisk", tags: ["star", "required", "wildcard", "footnote"], category: "interface", size: 16, colors: { a: "#8C73F0", k: "#5B3FC4" },
+  base: paint((x, y) => (seg(x, y, 7.5, 2, 7.5, 13) <= 0.8 || seg(x, y, 2.7, 4.7, 12.3, 10.3) <= 0.8 || seg(x, y, 2.7, 10.3, 12.3, 4.7) <= 0.8 ? (x + y > 16 ? "k" : "a") : null)) });
+
+// ---------- keyboard: keys in accent so mono keeps them ----------
+save({ name: "keyboard", tags: ["type", "input", "keys", "shortcut"], category: "devices", size: 16, colors: { o: "#111827", b: "#5B6B82", a: "#E3E9F2" },
+  base: ["................", "................", "................", "................",
+    ".oooooooooooooo.", ".obbbbbbbbbbbbo.", ".obabababababbo.", ".obbbbbbbbbbbbo.", ".obbabababababo.", ".obbbbbbbbbbbbo.", ".obbbaaaaaabbbo.", ".obbbbbbbbbbbbo.", ".oooooooooooooo.",
+    "................", "................", "................"] });
+
+// ---------- mouse (face): oval body (a superellipse read as a trash can) ----------
+faced({ name: "mouse", tags: ["click", "pointer", "computer", "cursor"], category: "devices", size: 16,
+  colors: { o: "#1E2A44", b: "#E6ECF5", h: "#FFFFFF", s: "#B9C6DE", k: "#3B82F6", e: "#1E2A44", p: "#FF9FB5" },
+  base: shade(setCells(setCells(setCells(setCells(setCells(outline(paint((x, y) => (((x - 7.5) / 4.7) ** 2 + ((y - 8.5) / 6.0) ** 2 <= 1 ? "b" : null))),
+    cellsOf([[range(4, 11), 7]]), "o"), cellsOf([[[7, 8], [4, 5]]]), "k"), [[7, 1], [7, 0]], "o"), FACE_EYES(6, 9, 9), "e"), [[5, 11], [10, 11]], "p")) }, 3200);
+
+// ---------- hard-drive ----------
+save({ name: "hard-drive", tags: ["storage", "disk", "hdd", "drive"], category: "devices", size: 16, colors: { ...SILVER, k: "#1F2937", a: "#34D399" },
+  base: shade(["................", "................", "................", "................",
+    ".oooooooooooooo.", ".obbbbbbbbbbbbo.", ".obbbbbbbbbbbbo.", ".obbbbbbbbbbbbo.", ".oooooooooooooo.", ".obkbkbkbbbbabo.", ".obbbbbbbbbbbbo.", ".oooooooooooooo.",
+    "................", "................", "................", "................"]) });
+
+// ---------- plug (face): square head, two prongs, cable (a tapered head read as a radish) ----------
+{ const pl = outline(paint((x, y) => { if ((x === 5 || x === 10) && y >= 1 && y <= 3) return "a";
+    if (x >= 3 && x <= 12 && y >= 4 && y <= 10 && !((x === 3 || x === 12) && y === 10)) return "b"; if (y === 11 && x >= 5 && x <= 10) return "b"; if ((x === 7 || x === 8) && y >= 12 && y <= 14) return "b"; return null; }));
+  // no face: with eyes the two prongs read as cat ears
+  save({ name: "plug", tags: ["power", "electric", "connect", "integration"], category: "devices", size: 16, colors: { ...VIOLET, a: "#A9B4C6" }, base: shade(pl) }); }
+
+// ---------- coin (face) ----------
+faced({ name: "coin", tags: ["money", "token", "credits", "currency"], category: "commerce", size: 16, colors: { ...YELLOW, a: "#E09A00" },
+  base: shade(setCells(setCells(outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5); return d > 6.3 ? null : Math.abs(d - 4.9) <= 0.5 ? "a" : "b"; })),
+    FACE_EYES(6, 9, 6), "e"), [[5, 8], [10, 8]], "p")) }, 3000);
+
+// ---------- ticket (face) ----------
+faced({ name: "ticket", tags: ["event", "pass", "admission", "coupon"], category: "commerce", size: 16,
+  colors: { o: "#4A0F2A", b: "#FF6FA8", h: "#FFC2DA", s: "#E0478A", w: "#FFFFFF", e: "#4A0F2A", p: "#FFD1E3" },
+  base: shade(setCells(setCells(setCells(outline(paint((x, y) => (x >= 1 && x <= 14 && y >= 3 && y <= 12 && Math.hypot(x - 0.5, y - 7.5) > 1.5 && Math.hypot(x - 14.5, y - 7.5) > 1.5 ? "b" : null))),
+    [[10, 4], [10, 6], [10, 9], [10, 11]], "w"), FACE_EYES(4, 7, 6), "e"), [[3, 8], [8, 8]], "p")) }, 3300);
+
+// ---------- barcode ----------
+save({ name: "barcode", tags: ["scan", "product", "sku", "retail"], category: "commerce", size: 16, colors: { o: "#1F2937" },
+  base: paint((x, y) => ([1, 2, 4, 6, 7, 9, 10, 12, 14].includes(x) && y >= 3 && y <= 12 ? "o" : null)) });
+
+// ---------- storm (face): the cloud lifted, a bolt underneath ----------
+{ const c = readIcon("cloud");
+  faced({ name: "storm", tags: ["thunder", "lightning", "weather", "rain"], category: "nature", size: 16,
+    colors: { o: "#1F2937", b: "#A9B4C6", h: "#E3E9F2", s: "#7C889C", a: "#FFC531", e: "#1F2937", p: "#FF9FB5" },
+    base: setCells(shift(c.base, 0, -2), [[8, 10], [9, 10], [7, 11], [8, 11], [6, 12], [7, 12], [8, 12], [9, 12], [8, 13], [7, 14]], "a") }, 3300); }
+
+// ---------- award (face): ribbon V above the medal (tails below read as a person in a dress) ----------
+{ const ribbon = outline(paint((x, y) => (y <= 7 && (seg(x, y, 3, 0, 6, 6) <= 1.1 || seg(x, y, 12, 0, 9, 6) <= 1.1) ? "a" : null)));
+  const medal = outline(paint((x, y) => (Math.hypot(x - 7.5, y - 9.5) <= 4.6 ? "b" : null)));
+  faced({ name: "award", tags: ["medal", "badge", "achievement", "prize"], category: "status", size: 16, colors: { ...YELLOW, a: "#FF3B5C" },
+    base: shade(setCells(setCells(over(ribbon, medal), FACE_EYES(6, 9, 8), "e"), [[5, 10], [10, 10]], "p")) }, 3100); }
+
+// ---------- eraser ----------
+save({ name: "eraser", tags: ["clear", "erase", "delete", "rubber"], category: "design", size: 16,
+  colors: { o: "#4A0F2A", b: "#FF9FB5", h: "#FFD1DC", s: "#F0789A", a: "#3B82F6" },
+  base: shade(outline(paint((x, y) => { const u = (x - y) / Math.SQRT2, v = (x + y - 15) / Math.SQRT2; if (Math.abs(u) > 5.4 || Math.abs(v) > 2.7) return null; return u > 1.2 ? "a" : "b"; }))) });
+
+// ---------- cookie (face) ----------
+faced({ name: "cookie", tags: ["biscuit", "snack", "consent", "tracking"], category: "objects", size: 16,
+  colors: { o: "#3B1D14", b: "#D9924F", h: "#F2C38B", s: "#B5651D", k: "#5A2E0E", e: "#3B1D14", p: "#FF9FB5" },
+  base: shade(setCells(setCells(setCells(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 && Math.hypot(x - 13.5, y - 2.5) > 2.3 ? "b" : null))),
+    [[4, 4], [10, 3], [12, 5], [3, 10], [12, 11], [8, 12]], "k"), FACE_EYES(6, 9, 7), "e"), [[5, 9], [10, 9]], "p")) }, 3000);
+
+// ---------- dice ----------
+save({ name: "dice", tags: ["random", "game", "chance", "roll"], category: "objects", size: 16, colors: { o: "#1F2937", w: "#FFFFFF", k: "#FF3B5C" },
+  base: setCells(outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 2 && y <= 13 && !([2, 13].includes(x) && [2, 13].includes(y)) ? "w" : null))),
+    cellsOf([[[4, 5], [4, 5]], [[10, 11], [4, 5]], [[7, 8], [7, 8]], [[4, 5], [10, 11]], [[10, 11], [10, 11]]]), "k") });
+
+// ---------- megaphone ----------
+save({ name: "megaphone", tags: ["announce", "marketing", "broadcast", "shout"], category: "communication", size: 16, colors: { ...RED, a: "#FFC531" },
+  base: shade(outline(paint((x, y) => { if (x >= 4 && x <= 12 && Math.abs(y - 7) <= 1.5 + (x - 4) * 0.55) return "b"; if (x >= 1 && x <= 3 && y >= 5 && y <= 9) return "a"; if ((x === 5 || x === 6) && y >= 10 && y <= 13) return "a"; return null; }))) });
+
+// ---------- anchor ----------
+save({ name: "anchor", tags: ["marine", "harbor", "link", "stable"], category: "maps", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => { if (Math.abs(Math.hypot(x - 7.5, y - 2.5) - 1.6) <= 0.6) return "b"; if ((x === 7 || x === 8) && y >= 4 && y <= 13) return "b";
+    if (y === 6 && x >= 4 && x <= 11) return "b"; if (y >= 9 && Math.abs(Math.hypot(x - 7.5, y - 8) - 5.3) <= 0.55) return "b"; return null; }))) });
+
+// ---------- command (⌘): 1px strokes, no outline ----------
+save({ name: "command", tags: ["cmd", "mac", "shortcut", "keyboard"], category: "development", size: 16, colors: { a: "#6A4FD8" },
+  base: stroke(cellsOf([[[5, 10], range(2, 13)], [range(2, 13), [5, 10]], [range(2, 5), 2], [2, range(2, 5)], [range(10, 13), 2], [13, range(2, 5)], [range(2, 5), 13], [2, range(10, 13)], [range(10, 13), 13], [13, range(10, 13)]]), "a") });
+
+// ---------- git-branch / git-commit / git-merge / git-pull-request ----------
+save({ name: "git-branch", tags: ["git", "branch", "version control", "fork"], category: "development", size: 16, colors: GIT,
+  base: shade(over(lineCells([[4, 3, 4, 12], [4, 9, 8, 6], [8, 6, 11, 5]]), nodeAt([[4, 3], [4, 12], [11, 4]]))) });
+save({ name: "git-commit", tags: ["git", "commit", "version control", "history"], category: "development", size: 16, colors: GIT,
+  base: shade(over(lineCells([[0, 7.5, 15, 7.5]], 0.6), nodeAt([[7.5, 7.5]], 3.2))) });
+save({ name: "git-merge", tags: ["git", "merge", "version control", "join"], category: "development", size: 16, colors: GIT,
+  base: shade(over(lineCells([[4, 3, 4, 12], [4, 5, 8, 9], [8, 9, 11, 9.5]]), nodeAt([[4, 3], [4, 12], [11, 9]]))) });
+save({ name: "git-pull-request", tags: ["git", "pull request", "pr", "review"], category: "development", size: 16, colors: GIT,
+  base: shade(over(setCells(lineCells([[4, 3, 4, 12], [11, 11, 11, 4], [11, 4, 8, 4]]), [[7, 4], [8, 3], [8, 5], [9, 2], [9, 6]], "k"), nodeAt([[4, 3], [4, 12], [11, 12]]))) });

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "ticket",
+  "tags": [
+    "event",
+    "pass",
+    "admission",
+    "coupon"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#4A0F2A",
+    "b": "#FF6FA8",
+    "h": "#FFC2DA",
+    "s": "#E0478A",
+    "w": "#FFFFFF",
+    "e": "#4A0F2A",
+    "p": "#FFD1E3"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    "ohhhhhhhhhhhhhbo",
+    "ohbbbbbbbbwbbbso",
+    "ohbbbbbbbbbbbbso",
+    "obbbebbebbwbbbso",
+    ".ohbebbebbbbbso.",
+    ".ohpbbbbpbbbbso.",
+    "ohbbbbbbbbwbbbbo",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbwbbbso",
+    "obssssssssssssso",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "obbbbbbbbbwbbbso"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

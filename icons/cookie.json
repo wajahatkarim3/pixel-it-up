@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cookie",
+  "tags": [
+    "biscuit",
+    "snack",
+    "consent",
+    "tracking"
+  ],
+  "category": "objects",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#D9924F",
+    "h": "#F2C38B",
+    "s": "#B5651D",
+    "k": "#5A2E0E",
+    "e": "#3B1D14",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbkbo...",
+    "..ohkbbbbbbsoo..",
+    ".ohbbbbbbbbbkbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbebbebbbso.",
+    ".ohbbbebbebbbso.",
+    ".ohbbpbbbbpbbso.",
+    ".obkbbbbbbbbbso.",
+    "..obbbbbbbbbko..",
+    "...obbbbkbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

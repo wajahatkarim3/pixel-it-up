@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "git-branch",
+  "tags": [
+    "git",
+    "branch",
+    "version control",
+    "fork"
+  ],
+  "category": "development",
+  "size": 16,
+  "colors": {
+    "o": "#3B1206",
+    "b": "#F05133",
+    "h": "#FFB199",
+    "s": "#C2361C",
+    "k": "#3B1206"
+  },
+  "base": [
+    "................",
+    "...ooo..........",
+    "..ohhbo...ooo...",
+    "..ohbso..ohhbo..",
+    "..obsso..ohbso..",
+    "...ooo...obsso..",
+    "....k...kkooo...",
+    "....k.kk........",
+    "....kkk.........",
+    "....k...........",
+    "...ooo..........",
+    "..ohhbo.........",
+    "..ohbso.........",
+    "..obsso.........",
+    "...ooo..........",
+    "................"
+  ]
+}

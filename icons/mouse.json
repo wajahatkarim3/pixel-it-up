@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "mouse",
+  "tags": [
+    "click",
+    "pointer",
+    "computer",
+    "cursor"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "b": "#E6ECF5",
+    "h": "#FFFFFF",
+    "s": "#B9C6DE",
+    "k": "#3B82F6",
+    "e": "#1E2A44",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    ".......o........",
+    ".......o........",
+    "......oooo......",
+    ".....ohhhbo.....",
+    "....ohbkkbbo....",
+    "...ohbbkkbbbo...",
+    "...obssssssso...",
+    "..ohooooooooho..",
+    "..ohhhhhhhhhso..",
+    "..ohbbebbebbso..",
+    "..obbbebbebbso..",
+    "...ohpbbbbpso...",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obssso.....",
+    "......oooo......"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

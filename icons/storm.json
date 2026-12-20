@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "storm",
+  "tags": [
+    "thunder",
+    "lightning",
+    "weather",
+    "rain"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C",
+    "a": "#FFC531",
+    "e": "#1F2937",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    ".....ohhhbo.....",
+    "...oohbbbbbooo..",
+    "..ohhbbbbbbhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".obbpbbbbbbpbso.",
+    "..obssssssssso..",
+    "...oooooaaooo...",
+    ".......aa.......",
+    "......aaaa......",
+    "........a.......",
+    ".......a........",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "award",
+  "tags": [
+    "medal",
+    "badge",
+    "achievement",
+    "prize"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    ".oaaao....oaaao.",
+    "..oaao....oaao..",
+    "..oaaao..oaaao..",
+    "...oaao..oaao...",
+    "...oaaaooaaao...",
+    "....ooohbooo....",
+    "....ohhbbhbo....",
+    "...ohbbbbbbbo...",
+    "...ohbebbebso...",
+    "..ohbbebbebbbo..",
+    "..obbpbbbbpbso..",
+    "...ohbbbbbbso...",
+    "...obbbbbbbso...",
+    "....obsbbsso....",
+    ".....oobsoo.....",
+    ".......oo......."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

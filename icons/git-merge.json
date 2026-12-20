@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "git-merge",
+  "tags": [
+    "git",
+    "merge",
+    "version control",
+    "join"
+  ],
+  "category": "development",
+  "size": 16,
+  "colors": {
+    "o": "#3B1206",
+    "b": "#F05133",
+    "h": "#FFB199",
+    "s": "#C2361C",
+    "k": "#3B1206"
+  },
+  "base": [
+    "................",
+    "...ooo..........",
+    "..ohhbo.........",
+    "..ohbso.........",
+    "..obsso.........",
+    "...ooo..........",
+    "....kk..........",
+    "....k.k...ooo...",
+    "....k..k.ohhbo..",
+    "....k...kohbso..",
+    "...ooo...obsso..",
+    "..ohhbo...ooo...",
+    "..ohbso.........",
+    "..obsso.........",
+    "...ooo..........",
+    "................"
+  ]
+}

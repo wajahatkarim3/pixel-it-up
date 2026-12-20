@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "git-pull-request",
+  "tags": [
+    "git",
+    "pull request",
+    "pr",
+    "review"
+  ],
+  "category": "development",
+  "size": 16,
+  "colors": {
+    "o": "#3B1206",
+    "b": "#F05133",
+    "h": "#FFB199",
+    "s": "#C2361C",
+    "k": "#3B1206"
+  },
+  "base": [
+    "................",
+    "...ooo..........",
+    "..ohhbo..k......",
+    "..ohbso.k.......",
+    "..obssokkkkk....",
+    "...ooo..k..k....",
+    "....k....k.k....",
+    "....k......k....",
+    "....k......k....",
+    "....k......k....",
+    "...ooo....ooo...",
+    "..ohhbo..ohhbo..",
+    "..ohbso..ohbso..",
+    "..obsso..obsso..",
+    "...ooo....ooo...",
+    "................"
+  ]
+}

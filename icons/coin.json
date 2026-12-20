@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "coin",
+  "tags": [
+    "money",
+    "token",
+    "credits",
+    "currency"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#E09A00"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohaaaaaabo...",
+    "..ohabbbbbbabo..",
+    ".ohabbbbbbbbabo.",
+    ".ohabbebbebbaso.",
+    ".ohabbebbebbaso.",
+    ".ohabpbbbbpbaso.",
+    ".ohabbbbbbbbaso.",
+    ".obabbbbbbbbaso.",
+    "..obabbbbbbaso..",
+    "...obaaaaaaso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".ohabbbbbbbbaso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

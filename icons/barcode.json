@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "barcode",
+  "tags": [
+    "scan",
+    "product",
+    "sku",
+    "retail"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    ".oo.o.oo.oo.o.o.",
+    "................",
+    "................",
+    "................"
+  ]
+}
