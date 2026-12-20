@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **333** (bold). Left: 194.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **347** (bold). Left: 180.
 
 | Group | Icons |
 |---|---|
@@ -112,7 +112,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Characters: heroes & fantasy (14)
 
-caped-hero, masked-hero, speedster, ninja, wizard, knight, princess, pirate, viking, alien, vampire, zombie, robot, ghost
+**caped-hero**, **masked-hero**, **speedster**, **ninja**, **wizard**, **knight**, **princess**, **pirate**, **viking**, **alien**, **vampire**, **zombie**, **robot**, **ghost**
 
 ### Emoji (12)
 

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "alien",
+  "tags": [
+    "space",
+    "extraterrestrial",
+    "ufo",
+    "martian"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#7DDB6B",
+    "h": "#B6F2A8",
+    "s": "#4CAF50",
+    "k": "#0F3A2E",
+    "o": "#1F2937",
+    "w": "#C9D2DF",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    ".....a....a.....",
+    ".....o....o.....",
+    ".....o....o.....",
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "...ohbbbbbbso...",
+    "...ohkkbbkkso...",
+    "...ohkkbbkkso...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..owwwwwwwwwwo..",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3500],
+        ["blink", 120]
+      ]
+    }
+  }
+}

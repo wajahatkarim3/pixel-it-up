@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "viking",
+  "tags": [
+    "norse",
+    "warrior",
+    "helmet",
+    "horns"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#3B2410",
+    "o": "#1F2937",
+    "w": "#C9D2DF",
+    "a": "#FF7A1F"
+  },
+  "base": [
+    "................",
+    ".oo..........oo.",
+    ".oho..oooo..oho.",
+    ".oho.owwwwo.oho.",
+    "..ooowwwwwwooo..",
+    "...owwwwwwwwo...",
+    "...obbkbbkbbo...",
+    "...obbkbbkbbo...",
+    "...oaabbbbaao...",
+    "....oaaaaaao....",
+    "...ooaaaaaaoo...",
+    "..owwwwwwwwwwo..",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...obbbbbbbbo..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3600],
+        ["blink", 120]
+      ]
+    }
+  }
+}

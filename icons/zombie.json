@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "zombie",
+  "tags": [
+    "undead",
+    "halloween",
+    "horror",
+    "monster"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#8FBF6A",
+    "h": "#B6DB98",
+    "s": "#5E8F3E",
+    "k": "#1F2937",
+    "o": "#1F2937",
+    "w": "#7CC4FA"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "....o.oooo.o....",
+    "...okkkkkkkko...",
+    "...okbbbbkbko...",
+    "...ohbkbbkbso...",
+    "...ohbkbbkbso...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..owwwwwwwwwwo..",
+    ".owwwwwwwwwwwwo.",
+    ".owwwowwwwowwwo.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3600],
+        ["blink", 120]
+      ]
+    }
+  }
+}

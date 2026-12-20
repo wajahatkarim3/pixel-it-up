@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "wizard",
+  "tags": [
+    "magic",
+    "mage",
+    "sorcerer",
+    "fantasy"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#3B2410",
+    "o": "#1F2937",
+    "a": "#6A4FD8",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "......oaao......",
+    ".....oaawao.....",
+    "....oaaaaaao....",
+    "...oaawaaaaao...",
+    ".oaaaaaaaaaaaao.",
+    "...ohbkbbkbso...",
+    "...ohbkbbkbso...",
+    "...obwwwwwwso...",
+    "....owwwwwwo....",
+    "...oowwwwwwoo...",
+    "..oaawwwwwwaao..",
+    ".oaaaawwwwaaaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3600],
+        ["blink", 120]
+      ]
+    }
+  }
+}

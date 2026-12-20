@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "vampire",
+  "tags": [
+    "dracula",
+    "halloween",
+    "night",
+    "fangs"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#C9C3E8",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#1F2937",
+    "o": "#1F2937",
+    "a": "#FF3B5C",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "....oooooooo....",
+    "...okkkkkkkko...",
+    "...okbbkkbbko...",
+    "...obbkbbkbbo...",
+    "...obbkbbkbbo...",
+    "...obkwkkwkbo...",
+    "....obbbbbbo....",
+    ".oaooooooooooao.",
+    ".oaokkkwwkkkoao.",
+    ".oakkkkwwkkkkao.",
+    ".oakkkkkkkkkkao.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...obbbbbbbbo..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

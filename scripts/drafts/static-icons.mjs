@@ -2681,3 +2681,41 @@ character("astronaut", ["space", "nasa", "explore", "moon"], J, { w: "#FFFFFF", 
   12: ".owwwwwwaawwwwo.",
   13: ".owwwwwwwwwwwwo.",
 });
+
+// ======================= batch 17: heroes & fantasy (2026-12-20), all original designs =======================
+character("caped-hero", ["superhero", "hero", "cape", "power"], J, { a: "#FF3B5C", w: "#3B82F6" },
+  { ...HAIR, 10: "..oooooooooooo..", 11: ".oaowwwwwwwwoao.", 12: "oaaowwwbbwwwoaao", 13: "oaaowwwwwwwwoaao", 14: "oooooooooooooooo" });
+character("masked-hero", ["superhero", "mask", "vigilante", "secret"], J, { a: "#10B981", w: "#FFC531", k: "#1F2937" },
+  { ...HAIR, 6: "...oaakaakaao...", 7: "...oaakaakaao...", 13: ".owwwwwwwwwwwwo." }, { eyes: [] });
+character("speedster", ["fast", "speed", "superhero", "lightning"], J, { a: "#FF3B5C", w: "#FFC531" },
+  { 4: "..woaaaaaaaaow..", 5: "...oabbbbbbao...", 11: "..oaaaaawaaaao..", 12: ".oaaaaawwaaaaao.", 13: ".oaaaaaawaaaaao." });
+character("ninja", ["stealth", "martial arts", "shadow", "warrior"], J, { k: "#1F2937", a: "#FF3B5C" },
+  { 4: "...oaaaaaaaaoaa.", 5: "...okkkkkkkko.a.", 8: "...okkkkkkkko...", 9: "....okkkkkko....", 11: "..okkkkkkkkkko..", 12: ".okkkkaaaakkkko.", 13: ".okkkkkkkkkkkko." });
+character("wizard", ["magic", "mage", "sorcerer", "fantasy"], J, { a: "#6A4FD8", w: "#FFFFFF" },
+  { 0: ".......oo.......", 1: "......oaao......", 2: ".....oaawao.....", 3: "....oaaaaaao....", 4: "...oaawaaaaao...", 5: ".oaaaaaaaaaaaao.", 8: "...obwwwwwwbo...", 9: "....owwwwwwo....", 10: "...oowwwwwwoo...", 11: "..oaawwwwwwaao..", 12: ".oaaaawwwwaaaao." });
+character("knight", ["armor", "medieval", "warrior", "shield"], J, { w: "#C9D2DF", a: "#FF3B5C", k: "#1F2937" },
+  { 0: ".......oo.......", 1: "......oaao......", 2: ".....oaaaao.....", 3: "....oooooooo....", 4: "...owwwwwwwwo...", 5: "...owwwwwwwwo...", 6: "...owkbkkbkwo...", 7: "...owwwwwwwwo...", 8: "...owwwwwwwwo...", 9: "....owwwwwwo....",
+    11: "..owwwwaawwwwo..", 12: ".owwwaaaaaawwwo.", 13: ".owwwwwaawwwwwo." }, { eyes: [] });
+character("princess", ["royal", "crown", "fairy tale", "queen"], J, { a: "#FF7A1F", k: "#5A2E0E", w: "#FF9FB5" },
+  { 1: "....o.o..o.o....", 2: "....oaoaaoao....", 3: "....oaaaaaao....", 4: "...okkkkkkkko...", 5: "..okbbbbbbbbko..", 6: "..okbbkbbkbbko..", 7: "..okbbkbbkbbko..", 8: "..okbbbbbbbbko..", 9: "..okkbbbbbbkko..",
+    11: "..owwwwwwwwwwo..", 12: ".owwwwwwwwwwwwo.", 13: ".owwwwwwwwwwwwo." });
+character("pirate", ["sea", "treasure", "captain", "adventure"], J, { a: "#FF3B5C", w: "#FFFFFF" },
+  { 4: "...oaaaaaaaaoa..", 5: "...okbbbbbbaoaa.", 6: "...obkkbbkbbo...", 7: "...obkkbbkbbo...", 11: "..owwwwwwwwwwo..", 12: ".oaaaaaaaaaaaao.", 13: ".owwwwwwwwwwwwo." }, { eyes: [[9, 6]] });
+character("viking", ["norse", "warrior", "helmet", "horns"], J, { w: "#C9D2DF", h: "#FFF0A8", a: "#FF7A1F" },
+  { 1: ".oo..........oo.", 2: ".oho..oooo..oho.", 3: ".oho.owwwwo.oho.", 4: "..ooowwwwwwooo..", 5: "...owwwwwwwwo...", 8: "...oaabbbbaao...", 9: "....oaaaaaao....", 10: "...ooaaaaaaoo...",
+    11: "..owwwwwwwwwwo..", 12: ".owwwwwwwwwwwwo.", 13: ".owwwwwwwwwwwwo." }, { shadeSkin: false });
+character("alien", ["space", "extraterrestrial", "ufo", "martian"], J, { b: "#7DDB6B", h: "#B6F2A8", s: "#4CAF50", w: "#C9D2DF", a: "#FF3B5C", k: "#0F3A2E" },
+  { 0: ".....a....a.....", 1: ".....o....o.....", 2: ".....o....o.....", 6: "...obkkbbkkbo...", 7: "...obkkbbkkbo...", 11: "..owwwwwwwwwwo..", 12: ".owwwwwwwwwwwwo.", 13: ".owwwwwwwwwwwwo." },
+  { eyes: [[5, 6], [6, 6], [9, 6], [10, 6]] });
+character("vampire", ["dracula", "halloween", "night", "fangs"], J, { b: "#C9C3E8", k: "#1F2937", a: "#FF3B5C", w: "#FFFFFF" },
+  { 4: "...okkkkkkkko...", 5: "...okbbkkbbko...", 8: "...obkwkkwkbo...", 10: ".oaooooooooooao.", 11: ".oaokkkwwkkkoao.", 12: ".oakkkkwwkkkkao.", 13: ".oakkkkkkkkkkao." }, { shadeSkin: false });
+character("zombie", ["undead", "halloween", "horror", "monster"], J, { b: "#8FBF6A", h: "#B6DB98", s: "#5E8F3E", k: "#1F2937", w: "#7CC4FA" },
+  { 3: "....o.oooo.o....", 4: "...okkkkkkkko...", 5: "...okbbbbkbko...", 11: "..owwwwwwwwwwo..", 12: ".owwwwwwwwwwwwo.", 13: ".owwwowwwwowwwo." });
+character("robot", ["bot", "ai", "machine", "android"], J, { w: "#C9D2DF", a: "#22D3EE", k: "#1F2937" },
+  { 0: ".......aa.......", 1: ".......oo.......", 2: ".......oo.......", 3: "...oooooooooo...", 4: "...owwwwwwwwo...", 5: "...owaawwaawo...", 6: "..kowaawwaawok..", 7: "...owwwwwwwwo...", 8: "...owkkkkkkwo...", 9: "...oooooooooo...",
+    11: "..owwwwwwwwwwo..", 12: ".owwwaawwwwwwwo.", 13: ".owwwwwwwwwwwwo." }, { eyes: [], shadeSkin: false });
+{ const g = setCells(setCells(outline(paint((x, y) => { if (y < 2 || y > 13) return null; if (y <= 7) return Math.hypot(x - 7.5, y - 7.5) <= 5.6 ? "b" : null; if (x < 2 || x > 13) return null; if (y === 13) return x % 3 !== 1 ? "b" : null; return "b"; })),
+    [[5, 6], [5, 7], [10, 6], [10, 7], [7, 9], [8, 9]], "k"), [], "k");
+  const base = shade(g); const blink = setCells(base, [[5, 6], [10, 6]], "b");
+  save({ name: "ghost", tags: ["boo", "halloween", "spooky", "spirit"], category: J, size: 16, colors: { o: "#1F2937", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", k: "#1F2937" }, base,
+    frames: { blink: { rows: diffRows(base, blink) } }, animations: { idle: { seq: [["base", 3200], BLINK] } } }); }

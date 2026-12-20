@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "masked-hero",
+  "tags": [
+    "superhero",
+    "mask",
+    "vigilante",
+    "secret"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "k": "#1F2937",
+    "o": "#1F2937",
+    "a": "#10B981",
+    "w": "#FFC531"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "....oooooooo....",
+    "...okkkkkkkko...",
+    "...okbbbbbbko...",
+    "...oaakaakaao...",
+    "...oaakaakaao...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..oaaaaaaaaaao..",
+    ".oaaaaaaaaaaaao.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {}
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3400],
+        ["blink", 120]
+      ]
+    }
+  }
+}

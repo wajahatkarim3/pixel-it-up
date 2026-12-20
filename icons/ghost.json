@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "ghost",
+  "tags": [
+    "boo",
+    "halloween",
+    "spooky",
+    "spirit"
+  ],
+  "category": "characters",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "k": "#1F2937"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    ".....oohboo.....",
+    "....ohhbbhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    "..ohbkbbbbkbso..",
+    ".ohbbkbbbbkbbbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbsbbsbbsbbso.",
+    ".obsobsobsobso..",
+    "..oo.oo.oo.oo...",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}
