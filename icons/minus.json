@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "minus",
+  "tags": [
+    "remove",
+    "subtract",
+    "less",
+    "collapse"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "................",
+    "................",
+    "..oooooooooooo..",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obssssssssssso.",
+    "..oooooooooooo..",
+    "................",
+    "................",
+    "................",
+    "................",
+    "................"
+  ]
+}

@@ -1152,3 +1152,156 @@ save({ name: "compass", tags: ["direction", "explore", "navigate", "north"], cat
   colors: { o: "#4A2A00", b: "#FFC531", h: "#FFF0A8", s: "#E09A00", w: "#FFFFFF", a: "#FF3B5C", k: "#7C889C" },
   base: shade(outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5); if (d > 6.3) return null; if (d > 5.0) return "b";
     const t = x - y, w = x + y - 15; if (Math.abs(w) <= 1.3 * (1 - Math.abs(t) / 9)) return t > 0 ? "a" : "k"; return "w"; }))) });
+
+// ======================= batch 5 (2026-12-20) =======================
+const cellsOf = (spec) => spec.flatMap(([xs, ys]) => [].concat(xs).flatMap((x) => [].concat(ys).map((y) => [x, y])));
+const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+const stroke = (cells, role = "b") => setCells(rows(blank()), cells, role);
+
+// ---------- crop ----------
+save({ name: "crop", tags: ["cut", "trim", "resize", "frame"], category: "design", size: 16, colors: VIOLET,
+  base: shade(outline(stroke(cellsOf([[4, range(1, 11)], [range(4, 14), 11], [range(1, 11), 4], [11, range(4, 14)]])))) });
+
+// ---------- help: circle with a white question mark ----------
+save({ name: "help", tags: ["question", "support", "faq", "info"], category: "status", size: 16, colors: { ...BLUE, k: "#FFFFFF" },
+  base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))),
+    cellsOf([[range(6, 9), 3], [[5, 6, 9, 10], 4], [[9, 10], 5], [[8, 9], 6], [[7, 8], [7, 8]], [[7, 8], [10, 11]]]), "k") });
+
+// ---------- lightbulb (face) ----------
+faced({ name: "lightbulb", tags: ["idea", "light", "tip", "hint"], category: "objects", size: 16, colors: { ...YELLOW, a: "#A9B4C6" },
+  base: shade(setCells(setCells(outline(paint((x, y) => { if (Math.hypot(x - 7.5, y - 6) <= 4.8 || (y >= 10 && y <= 11 && x >= 5 && x <= 10)) return "b";
+    if (y >= 12 && y <= 13 && x >= 5 && x <= 10) return "a"; if (y === 14 && x >= 6 && x <= 9) return "a"; return null; })),
+    [[6, 5], [6, 6], [9, 5], [9, 6]], "e"), [[5, 7], [10, 7]], "p")) }, 3000);
+
+// ---------- maximize: four outward corners ----------
+save({ name: "maximize", tags: ["fullscreen", "expand", "enlarge"], category: "arrows", size: 16, colors: BLUE,
+  base: shade(outline(stroke(cellsOf([[range(2, 5), 2], [2, range(2, 5)], [range(10, 13), 2], [13, range(2, 5)], [range(2, 5), 13], [2, range(10, 13)], [range(10, 13), 13], [13, range(10, 13)]])))) });
+
+// ---------- music (two beamed notes) ----------
+save({ name: "music", tags: ["song", "audio", "note", "sound"], category: "media", size: 16, colors: VIOLET,
+  base: shade(outline(paint((x, y) => { if (((x - 4.5) / 2) ** 2 + ((y - 12) / 1.5) ** 2 <= 1 || ((x - 11.5) / 2) ** 2 + ((y - 10.5) / 1.5) ** 2 <= 1) return "b";
+    if ((x === 6 && y >= 3 && y <= 11) || (x === 13 && y >= 2 && y <= 10)) return "b";
+    if (x >= 6 && x <= 13 && y >= 3 - (x - 6) / 7 - 0.5 && y <= 4.5 - (x - 6) / 7) return "b"; return null; }))) });
+
+// ---------- paperclip ----------
+save({ name: "paperclip", tags: ["attach", "attachment", "file", "clip"], category: "files", size: 16, colors: SILVER,
+  base: shade(outline(stroke(cellsOf([[3, range(3, 12)], [range(4, 10), 13], [11, range(2, 12)], [range(8, 10), 1], [7, range(2, 10)]])))) });
+
+// ---------- plus-circle ----------
+save({ name: "plus-circle", tags: ["add", "new", "create"], category: "actions", size: 16, colors: { ...BLUE, k: "#FFFFFF" },
+  base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), cellsOf([[[7, 8], range(4, 11)], [range(4, 11), [7, 8]]]), "k") });
+
+// ---------- qr-code ----------
+save({ name: "qr-code", tags: ["scan", "code", "barcode", "link"], category: "commerce", size: 16, colors: { o: "#1F1A3D", a: "#8C73F0" },
+  base: [
+    "................",
+    ".ooooo.o..ooooo.",
+    ".o...o..o.o...o.",
+    ".o.a.o.oo.o.a.o.",
+    ".o...o.o..o...o.",
+    ".ooooo.o..ooooo.",
+    ".......oo.......",
+    ".o.oo.o.oo.o.oo.",
+    "..o..o.o..oo.o..",
+    "........o.o.....",
+    ".ooooo.oo..o.oo.",
+    ".o...o..o.oo..o.",
+    ".o.a.o.o.o..oo..",
+    ".o...o.oo..o..o.",
+    ".ooooo...oo.oo..",
+    "................",
+  ] });
+
+// ---------- repeat ----------
+save({ name: "repeat", tags: ["loop", "again", "cycle", "replay"], category: "arrows", size: 16, colors: GREEN,
+  base: shade(outline(stroke(cellsOf([[range(3, 11), 4], [3, range(4, 7)], [12, range(2, 6)], [13, range(3, 5)], [14, 4], [range(4, 12), 11], [12, range(8, 11)], [3, range(9, 13)], [2, range(10, 12)], [1, 11]])))) });
+
+// ---------- shield (face) ----------
+faced({ name: "shield", tags: ["security", "protect", "safe", "guard"], category: "security", size: 16, colors: { ...BLUE, e: "#0B1730", p: "#FF9FB5" },
+  base: shade(setCells(setCells(outline(paint((x, y) => { if (y < 2 || y > 14) return null; if (y === 2 && (x === 2 || x === 13)) return null;
+    const hw = y <= 8 ? 5.5 : 5.5 - (y - 8) * 0.95; return Math.abs(x - 7.5) <= hw ? "b" : null; })),
+    [[5, 6], [5, 7], [10, 6], [10, 7]], "e"), [[4, 8], [11, 8]], "p")) }, 3100);
+
+// ---------- snowflake: 1px strokes, no outline ----------
+save({ name: "snowflake", tags: ["snow", "winter", "cold", "freeze"], category: "nature", size: 16, colors: { a: "#7CC4FA", k: "#2563EB" },
+  base: shift(stroke([...cellsOf([[7, range(1, 13)], [range(1, 13), 7]]), ...range(1, 4).flatMap((k) => [[7 - k, 7 - k], [7 + k, 7 - k], [7 - k, 7 + k], [7 + k, 7 + k]]),
+    [6, 2], [8, 2], [6, 12], [8, 12], [2, 6], [2, 8], [12, 6], [12, 8], [6, 1], [8, 1]].filter(([x, y]) => !(y === 1 && x !== 7)), "a").map((r, y) => (y === 7 ? r.slice(0, 7) + "k" + r.slice(8) : r)), 1, 1) });
+
+// ---------- terminal ----------
+save({ name: "terminal", tags: ["console", "command line", "shell", "cli"], category: "development", size: 16,
+  colors: { o: "#111827", w: "#A9B4C6", b: "#1F2937", a: "#34D399" },
+  base: setCells([
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+  ], [[3, 6], [4, 6], [4, 7], [5, 7], [5, 8], [6, 8], [4, 9], [5, 9], [3, 10], [4, 10], [8, 10], [9, 10], [10, 10], [11, 10]], "a") });
+
+// ---------- trophy (face) ----------
+faced({ name: "trophy", tags: ["award", "winner", "prize", "cup", "champion"], category: "status", size: 16, colors: { ...YELLOW, a: "#8F5226" },
+  base: shade([
+    "................",
+    "..oooooooooooo..",
+    ".ooobbbbbbbbooo.",
+    ".o.obbbbbbbbo.o.",
+    ".o.obebbbbebo.o.",
+    ".o.obebbbbebo.o.",
+    "..oopbbbbbbpoo..",
+    "....obbbbbbo....",
+    ".....obbbbo.....",
+    "......obbo......",
+    "......obbo......",
+    ".....oooooo.....",
+    "....oaaaaaao....",
+    "....oaaaaaao....",
+    "....oooooooo....",
+    "................",
+  ]) }, 3000);
+
+// ---------- wallet (face) ----------
+faced({ name: "wallet", tags: ["money", "payment", "cash", "purse"], category: "commerce", size: 16, colors: { ...VIOLET, a: "#C9B8FF", k: "#2B1F52" },
+  base: shade([
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbooooooo",
+    ".obbbbbbboaaaaao",
+    ".obbebbeboaakaao",
+    ".obbebbeboaaaaao",
+    ".obpbbbbpoaaaaao",
+    ".obbbbbbbooooooo",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+  ]) }, 3200);
+
+// ---------- wrench ----------
+save({ name: "wrench", tags: ["tool", "fix", "settings", "repair"], category: "objects", size: 16, colors: SILVER,
+  base: shade(outline(paint((x, y) => { if (Math.hypot(x - 12.8, y - 2.7) <= 2.2 || (y === 9 && (x === 10 || x === 11))) return null;
+    if (Math.hypot(x - 10.2, y - 5.3) <= 3.8 || seg(x, y, 3, 12.5, 9, 6.5) <= 1.2) return "b"; return null; }))) });
+
+// ---------- chevrons ----------
+{ const right = shade(outline(paint((x, y) => (y >= 3 && y <= 12 && Math.abs(x - (5 + (4.5 - Math.abs(y - 7.5)))) <= 1 ? "b" : null))));
+  const chev = { "chevron-right": right, "chevron-left": flipX(right), "chevron-down": rot90(right), "chevron-up": rot90(rot90(rot90(right))) };
+  const tags = { "chevron-right": ["next", "forward", "expand"], "chevron-left": ["back", "previous", "collapse"], "chevron-down": ["expand", "dropdown", "more"], "chevron-up": ["collapse", "less", "top"] };
+  for (const [name, base] of Object.entries(chev)) save({ name, tags: tags[name], category: "arrows", size: 16, colors: GREEN, base: shade(base) }); }
+
+// ---------- minus ----------
+save({ name: "minus", tags: ["remove", "subtract", "less", "collapse"], category: "actions", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 6 && y <= 9 ? "b" : null)))) });

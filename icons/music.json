@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "music",
+  "tags": [
+    "song",
+    "audio",
+    "note",
+    "sound"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "..........oooo..",
+    "......oooohhhbo.",
+    ".....ohhhhsssso.",
+    ".....ohsssooobo.",
+    ".....obooo..obo.",
+    ".....obo....obo.",
+    ".....obo....obo.",
+    ".....obo....obo.",
+    ".....obo..ooobo.",
+    "....oobo.ohhhso.",
+    "...ohhso.obssso.",
+    "..ohbbso..oooo..",
+    "...obso.........",
+    "....oo..........",
+    "................"
+  ]
+}

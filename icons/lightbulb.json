@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "lightbulb",
+  "tags": [
+    "idea",
+    "light",
+    "tip",
+    "hint"
+  ],
+  "category": "objects",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#A9B4C6"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "...ohbbbbbbso...",
+    "..ohbbebbebbbo..",
+    "..ohbbebbebbso..",
+    "..obbpbbbbpbso..",
+    "...ohbbbbbbso...",
+    "...obbbbbbbso...",
+    "....ohbbbbso....",
+    "....ohbbbbso....",
+    "....oaaaaaao....",
+    "....oaaaaaao....",
+    ".....oaaaao.....",
+    "......oooo......"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "..ohbbbbbbbbbo.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

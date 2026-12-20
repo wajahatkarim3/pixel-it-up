@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "paperclip",
+  "tags": [
+    "attach",
+    "attachment",
+    "file",
+    "clip"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C"
+  },
+  "base": [
+    "........ooo.....",
+    ".......ohbso....",
+    "...o..ohoooho...",
+    "..oho.obo.obo...",
+    "..obo.obo.obo...",
+    "..obo.obo.obo...",
+    "..obo.obo.obo...",
+    "..obo.obo.obo...",
+    "..obo.obo.obo...",
+    "..obo.obo.obo...",
+    "..obo.oso.obo...",
+    "..obo..o..obo...",
+    "..osoooooooso...",
+    "...ohbbbbbso....",
+    "....ooooooo.....",
+    "................"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "shield",
+  "tags": [
+    "security",
+    "protect",
+    "safe",
+    "guard"
+  ],
+  "category": "security",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "e": "#0B1730",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".obbpbbbbbbpbso.",
+    "..obbbbbbbbbso..",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obbbso.....",
+    "......obso......",
+    ".......oo.......",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

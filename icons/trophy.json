@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "trophy",
+  "tags": [
+    "award",
+    "winner",
+    "prize",
+    "cup",
+    "champion"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#8F5226"
+  },
+  "base": [
+    "................",
+    "..oooooooooooo..",
+    ".ooohhhhhhhbooo.",
+    ".o.ohbbbbbbso.o.",
+    ".o.ohebbbbeso.o.",
+    ".o.ohebbbbeso.o.",
+    "..oopbbbbbbpoo..",
+    "....obbbbbso....",
+    ".....obbbso.....",
+    "......ohso......",
+    "......obso......",
+    ".....oooooo.....",
+    "....oaaaaaao....",
+    "....oaaaaaao....",
+    "....oooooooo....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "4": ".o.ohhbbbbbso.o."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

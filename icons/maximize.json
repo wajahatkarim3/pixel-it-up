@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "maximize",
+  "tags": [
+    "fullscreen",
+    "expand",
+    "enlarge"
+  ],
+  "category": "arrows",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "..oooo....oooo..",
+    ".ohbbso..ohbbbo.",
+    ".obooo....ooobo.",
+    ".obo........obo.",
+    ".oso........oso.",
+    "..o..........o..",
+    "................",
+    "................",
+    "..o..........o..",
+    ".oho........oho.",
+    ".obo........obo.",
+    ".obooo....ooobo.",
+    ".obbbso..ohbbso.",
+    "..oooo....oooo..",
+    "................"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "wallet",
+  "tags": [
+    "money",
+    "payment",
+    "cash",
+    "purse"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5",
+    "a": "#C9B8FF",
+    "k": "#2B1F52"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".ohhhhhhhbbbbso.",
+    ".ohbbbbbsooooooo",
+    ".ohbbbbbsoaaaaao",
+    ".ohbebbesoaakaao",
+    ".ohbebbesoaaaaao",
+    ".ohpbbbbpoaaaaao",
+    ".ohbbbbbsooooooo",
+    ".ohbbbbbbhhhhbo.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".ohbbbbbsoaakaao"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

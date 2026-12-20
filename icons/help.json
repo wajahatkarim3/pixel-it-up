@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "help",
+  "tags": [
+    "question",
+    "support",
+    "faq",
+    "info"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbkkkkbbo...",
+    "..ohbkkbbkkbbo..",
+    ".ohbbbbbbkkbbbo.",
+    ".ohbbbbbkkbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obbbbbkkbbbbso.",
+    "..obbbbkkbbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

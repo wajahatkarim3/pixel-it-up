@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **94** (bold). Left: 433.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **114** (bold). Left: 413.
 
 | Group | Icons |
 |---|---|
@@ -25,15 +25,15 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Actions (29)
 
-**plus**, minus, **close**, **check**, plus-circle, minus-circle, check-circle, close-circle, **edit**, **trash**, **copy**, **scissors**, save, **search**, **zoom-in**, **zoom-out**, **filter**, **share**, **download**, **upload**, **cloud-download**, **cloud-upload**, **link**, **print**, **refresh**, **eye**, **eye-off**, **bookmark**, recycle
+**plus**, **minus**, **close**, **check**, **plus-circle**, minus-circle, check-circle, close-circle, **edit**, **trash**, **copy**, **scissors**, save, **search**, **zoom-in**, **zoom-out**, **filter**, **share**, **download**, **upload**, **cloud-download**, **cloud-upload**, **link**, **print**, **refresh**, **eye**, **eye-off**, **bookmark**, recycle
 
 ### Arrows (27)
 
-**arrow-up**, **arrow-down**, **arrow-left**, **arrow-right**, chevron-up, chevron-down, chevron-left, chevron-right, arrow-up-left, arrow-up-right, arrow-down-left, arrow-down-right, arrow-up-circle, arrow-down-circle, arrow-left-circle, arrow-right-circle, external-link, login, logout, undo, redo, forward, repeat, shuffle, sort, maximize, minimize
+**arrow-up**, **arrow-down**, **arrow-left**, **arrow-right**, **chevron-up**, **chevron-down**, **chevron-left**, **chevron-right**, arrow-up-left, arrow-up-right, arrow-down-left, arrow-down-right, arrow-up-circle, arrow-down-circle, arrow-left-circle, arrow-right-circle, external-link, login, logout, undo, redo, forward, **repeat**, shuffle, sort, **maximize**, minimize
 
 ### Media (27)
 
-**play**, **pause**, stop, play-circle, pause-circle, stop-circle, skip-back, skip-forward, eject, music, album, disc, film, **video**, video-off, **camera**, **image**, images, **mic**, mic-off, **volume**, volume-low, **volume-off**, headphones, radio, **cast**, **tv**
+**play**, **pause**, stop, play-circle, pause-circle, stop-circle, skip-back, skip-forward, eject, **music**, album, disc, film, **video**, video-off, **camera**, **image**, images, **mic**, mic-off, **volume**, volume-low, **volume-off**, headphones, radio, **cast**, **tv**
 
 ### Interface (21)
 
@@ -45,27 +45,27 @@ smartphone, **tablet**, laptop, monitor, keyboard, mouse, **cpu**, hard-drive, s
 
 ### Commerce (18)
 
-**cart**, **bag**, handbag, **credit-card**, wallet, **dollar**, coin, money, bank, receipt, store, **gift**, **tag**, ticket, barcode, qr-code, **box**, **briefcase**
+**cart**, **bag**, handbag, **credit-card**, **wallet**, **dollar**, coin, money, bank, receipt, store, **gift**, **tag**, ticket, barcode, **qr-code**, **box**, **briefcase**
 
 ### Weather & nature (19)
 
-**sun**, **moon**, **cloud**, rain, snowflake, storm, tornado, wind, droplet, leaf, tree, thermometer, umbrella, **flame**, **bolt**, contrast, egg, feather, paw
+**sun**, **moon**, **cloud**, rain, **snowflake**, storm, tornado, wind, droplet, leaf, tree, thermometer, umbrella, **flame**, **bolt**, contrast, egg, feather, paw
 
 ### Status & feedback (16)
 
-**bell**, **bell-off**, info, warning, help, **flag**, **heart**, **star**, star-half, **thumbs-up**, **thumbs-down**, smile, award, trophy, crown, sparkles
+**bell**, **bell-off**, info, warning, **help**, **flag**, **heart**, **star**, star-half, **thumbs-up**, **thumbs-down**, smile, award, **trophy**, crown, sparkles
 
 ### Files (14)
 
-**file**, **file-text**, files, **folder**, folder-open, folder-plus, folder-minus, **archive**, clipboard, paperclip, book, book-open, note, presentation
+**file**, **file-text**, files, **folder**, folder-open, folder-plus, folder-minus, **archive**, clipboard, **paperclip**, book, book-open, note, presentation
 
 ### Design & text (12)
 
-brush, palette, crop, layers, eraser, text, bold, italic, underline, align-left, align-center, align-right
+brush, palette, **crop**, layers, eraser, text, bold, italic, underline, align-left, align-center, align-right
 
 ### Fun & objects (12)
 
-lightbulb, puzzle, coffee, cake, cookie, dice, gamepad, skull, diamond, hammer, wrench, tools
+**lightbulb**, puzzle, coffee, cake, cookie, dice, gamepad, skull, diamond, hammer, **wrench**, tools
 
 ### Communication (11)
 
@@ -77,7 +77,7 @@ lightbulb, puzzle, coffee, cake, cookie, dice, gamepad, skull, diamond, hammer, 
 
 ### Development (9)
 
-**code**, terminal, **bug**, command, **hash**, git-branch, git-commit, git-merge, git-pull-request
+**code**, **terminal**, **bug**, command, **hash**, git-branch, git-commit, git-merge, git-pull-request
 
 ### Charts & math (8)
 
@@ -89,7 +89,7 @@ bar-chart, pie-chart, trending-up, activity, target, **calculator**, percent, di
 
 ### Security (6)
 
-**lock**, unlock, **key**, shield, shield-check, fingerprint
+**lock**, unlock, **key**, **shield**, shield-check, fingerprint
 
 ### People (5)
 
