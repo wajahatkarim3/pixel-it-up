@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "arrow-down-left",
+  "tags": [
+    "diagonal",
+    "direction",
+    "arrow"
+  ],
+  "category": "arrows",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981"
+  },
+  "base": [
+    "................",
+    "................",
+    "...........oo...",
+    "..........ohbo..",
+    ".........ohbso..",
+    "...o....ohbso...",
+    "..oho..ohbso....",
+    "..ohboohbso.....",
+    "..ohbhhbso......",
+    "..ohbbbso.......",
+    "..ohbbbso.......",
+    "..ohbbbbbo......",
+    "..obsssssso.....",
+    "...ooooooo......",
+    "................",
+    "................"
+  ]
+}

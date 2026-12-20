@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "shield-check",
+  "tags": [
+    "security",
+    "verified",
+    "safe",
+    "protected"
+  ],
+  "category": "security",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbkkbso.",
+    ".ohbbbbbbkkbbso.",
+    ".obbkbbbkkbbbso.",
+    "..obkkbkkbbbso..",
+    "...obkkkbbbso...",
+    "....obkbbbso....",
+    ".....obbbso.....",
+    "......obso......",
+    ".......oo.......",
+    "................"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "toggle",
+  "tags": [
+    "switch",
+    "on off",
+    "setting",
+    "enable"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "a": "#34D399",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "..oooooooooooo..",
+    ".oaaaaaaaaooaao.",
+    "oaaaaaaaaowwoaao",
+    "oaaaaaaaowwwwoao",
+    "oaaaaaaowwwwwwoo",
+    "oaaaaaaowwwwwwoo",
+    "oaaaaaaaowwwwoao",
+    "oaaaaaaaaowwoaao",
+    ".oaaaaaaaaooaao.",
+    "..oooooooooooo..",
+    "................",
+    "................",
+    "................"
+  ]
+}

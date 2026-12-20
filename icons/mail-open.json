@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "mail-open",
+  "tags": [
+    "email",
+    "read",
+    "envelope",
+    "opened"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "b": "#E8EEF9",
+    "h": "#FFFFFF",
+    "s": "#B9C6DE",
+    "a": "#FF6B4A",
+    "e": "#1E2A44",
+    "p": "#FF9FB5",
+    "w": "#FFFFFF",
+    "k": "#A9B4C6"
+  },
+  "base": [
+    ".......oo.......",
+    "......oaao......",
+    "....oooooooo....",
+    "...owwwwwwwwo...",
+    "..oowwwwwwwwoo..",
+    ".oaowwkkkkwwoao.",
+    "oaaowwwwwwwwoaao",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbpbbbbbbpbso.",
+    ".obssssssssssso.",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

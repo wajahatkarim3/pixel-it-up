@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **174** (bold). Left: 353.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **194** (bold). Left: 333.
 
 | Group | Icons |
 |---|---|
@@ -29,15 +29,15 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Arrows (27)
 
-**arrow-up**, **arrow-down**, **arrow-left**, **arrow-right**, **chevron-up**, **chevron-down**, **chevron-left**, **chevron-right**, arrow-up-left, arrow-up-right, arrow-down-left, arrow-down-right, **arrow-up-circle**, **arrow-down-circle**, **arrow-left-circle**, **arrow-right-circle**, **external-link**, **login**, **logout**, undo, redo, forward, **repeat**, **shuffle**, sort, **maximize**, **minimize**
+**arrow-up**, **arrow-down**, **arrow-left**, **arrow-right**, **chevron-up**, **chevron-down**, **chevron-left**, **chevron-right**, **arrow-up-left**, **arrow-up-right**, **arrow-down-left**, **arrow-down-right**, **arrow-up-circle**, **arrow-down-circle**, **arrow-left-circle**, **arrow-right-circle**, **external-link**, **login**, **logout**, undo, redo, forward, **repeat**, **shuffle**, **sort**, **maximize**, **minimize**
 
 ### Media (27)
 
-**play**, **pause**, stop, **play-circle**, **pause-circle**, **stop-circle**, skip-back, skip-forward, eject, **music**, album, disc, **film**, **video**, video-off, **camera**, **image**, images, **mic**, mic-off, **volume**, volume-low, **volume-off**, **headphones**, **radio**, **cast**, **tv**
+**play**, **pause**, stop, **play-circle**, **pause-circle**, **stop-circle**, **skip-back**, **skip-forward**, eject, **music**, album, disc, **film**, **video**, **video-off**, **camera**, **image**, images, **mic**, mic-off, **volume**, **volume-low**, **volume-off**, **headphones**, **radio**, **cast**, **tv**
 
 ### Interface (21)
 
-**home**, **settings**, **menu**, **more-horizontal**, **more-vertical**, **grid**, **list**, list-ordered, sidebar, layout, **table**, **sliders**, toggle, **checkbox**, picture-in-picture, **loader**, slash, asterisk, infinity, copyright, question-mark
+**home**, **settings**, **menu**, **more-horizontal**, **more-vertical**, **grid**, **list**, list-ordered, sidebar, layout, **table**, **sliders**, **toggle**, **checkbox**, picture-in-picture, **loader**, slash, asterisk, infinity, copyright, question-mark
 
 ### Devices (20)
 
@@ -57,11 +57,11 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Files (14)
 
-**file**, **file-text**, files, **folder**, folder-open, **folder-plus**, **folder-minus**, **archive**, **clipboard**, **paperclip**, **book**, book-open, note, presentation
+**file**, **file-text**, files, **folder**, folder-open, **folder-plus**, **folder-minus**, **archive**, **clipboard**, **paperclip**, **book**, **book-open**, note, presentation
 
 ### Design & text (12)
 
-**brush**, **palette**, **crop**, **layers**, eraser, **text**, bold, **italic**, underline, **align-left**, **align-center**, **align-right**
+**brush**, **palette**, **crop**, **layers**, eraser, **text**, **bold**, **italic**, **underline**, **align-left**, **align-center**, **align-right**
 
 ### Fun & objects (12)
 
@@ -69,7 +69,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Communication (11)
 
-**mail**, mail-open, **chat**, **send**, **phone**, **at**, **inbox**, **rss**, megaphone, contacts, news
+**mail**, **mail-open**, **chat**, **send**, **phone**, **at**, **inbox**, **rss**, megaphone, contacts, **news**
 
 ### Maps & places (10)
 
@@ -81,7 +81,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Charts & math (8)
 
-**bar-chart**, pie-chart, **trending-up**, activity, target, **calculator**, percent, divide
+**bar-chart**, **pie-chart**, **trending-up**, **activity**, **target**, **calculator**, percent, divide
 
 ### Time (6)
 
@@ -89,11 +89,11 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Security (6)
 
-**lock**, **unlock**, **key**, **shield**, shield-check, fingerprint
+**lock**, **unlock**, **key**, **shield**, **shield-check**, fingerprint
 
 ### People (5)
 
-**user**, **users**, **user-plus**, user-minus, user-circle
+**user**, **users**, **user-plus**, **user-minus**, user-circle
 
 ### More UI (20)
 

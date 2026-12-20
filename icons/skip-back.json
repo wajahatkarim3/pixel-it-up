@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "skip-back",
+  "tags": [
+    "previous",
+    "track",
+    "media",
+    "back"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "................",
+    "..oo.......oo...",
+    ".ohbo.....ohbo..",
+    ".ohso....ohbso..",
+    ".ohso..oohbbso..",
+    ".ohso.ohhbbbso..",
+    ".ohsoohbbbbbso..",
+    ".ohsoobbbbbbso..",
+    ".ohso.obsbbbso..",
+    ".ohso..oobbbso..",
+    ".ohso....obbso..",
+    ".obso.....obso..",
+    "..oo.......oo...",
+    "................",
+    "................"
+  ]
+}

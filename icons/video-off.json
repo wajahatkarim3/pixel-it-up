@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "video-off",
+  "tags": [
+    "camera off",
+    "no video",
+    "mute video"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45"
+  },
+  "base": [
+    ".o..............",
+    ".oo.............",
+    "..oo............",
+    "...oo...........",
+    "..oooo.ooo...o..",
+    ".ohhhoo.hbo.oho.",
+    ".ohbbboo.soohso.",
+    ".ohbbbboo.hhbso.",
+    ".ohbbbbboo.sbso.",
+    ".ohbbbbbboo.bso.",
+    ".obsssssssoo.so.",
+    "..oooooooo.oo...",
+    "............oo..",
+    ".............oo.",
+    "..............o.",
+    "................"
+  ]
+}

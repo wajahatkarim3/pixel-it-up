@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "target",
+  "tags": [
+    "goal",
+    "aim",
+    "bullseye",
+    "focus"
+  ],
+  "category": "charts",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "a": "#FF3B5C",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....oaaaaaao....",
+    "...oaawwwwaao...",
+    "..oawwwaawwwao..",
+    ".oaawaaaaaawaao.",
+    ".oawwawwwwawwao.",
+    ".oawaawaawaawao.",
+    ".oawaawaawaawao.",
+    ".oawwawwwwawwao.",
+    ".oaawaaaaaawaao.",
+    "..oawwwaawwwao..",
+    "...oaawwwwaao...",
+    "....oaaaaaao....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

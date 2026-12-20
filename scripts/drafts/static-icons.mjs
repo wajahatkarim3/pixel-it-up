@@ -1842,3 +1842,107 @@ save({ name: "text", tags: ["type", "font", "typography", "letter"], category: "
   base: shade(outline(paint((x, y) => ((x >= 2 && x <= 13 && y >= 2 && y <= 4) || (x >= 6 && x <= 9 && y >= 5 && y <= 13) ? "b" : null)))) });
 save({ name: "italic", tags: ["slant", "font", "format", "text"], category: "design", size: 16, colors: BLUE,
   base: shade(outline(paint((x, y) => ((y === 2 && x >= 6 && x <= 12) || (y === 13 && x >= 3 && x <= 9) || seg(x, y, 9.5, 2, 5.5, 13) <= 0.6 ? "b" : null)))) });
+
+// ======================= batch 9 (2026-12-20) =======================
+// ---------- mail-open (face): flap up, a letter sticking out, face on the front (seams under the eyes read as a frown) ----------
+{ const flap = outline(paint((x, y) => (y >= 1 && y <= 6 && Math.abs(x - 7.5) <= (y - 0.5) * 1.3 ? "a" : null)));
+  const letter = outline(setCells(paint((x, y) => (x >= 4 && x <= 11 && y >= 3 && y <= 8 ? "w" : null)), cellsOf([[range(6, 9), 5]]), "k"));
+  const front = outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 8 && y <= 12 ? "b" : null)));
+  faced({ name: "mail-open", tags: ["email", "read", "envelope", "opened"], category: "communication", size: 16, colors: { ...readIcon("mail").colors, w: "#FFFFFF", k: "#A9B4C6" },
+    base: shade(setCells(setCells(over(over(flap, letter), front), FACE_EYES(5, 10, 9), "e"), [[4, 11], [11, 11]], "p")) }, 3200); }
+
+// ---------- news ----------
+save({ name: "news", tags: ["newspaper", "article", "blog", "press"], category: "communication", size: 16, colors: { o: "#1E2A44", w: "#FFFFFF", k: "#7C889C", a: "#3B82F6" },
+  base: [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".owwwwwwwwwwwwo.",
+    ".owkkkkkkkkkkwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owaaaawkkkkkwo.",
+    ".owaaaawwwwwwwo.",
+    ".owaaaawkkkkkwo.",
+    ".owaaaawwwwwwwo.",
+    ".owwwwwwkkkkkwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owkkkkkkkkkkwo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+  ] });
+
+// ---------- pie-chart: the top-right slice pulled out ----------
+{ const inDisc = (x, y) => Math.hypot(x - 7.5, y - 7.5) <= 6;
+  const main = outline(paint((x, y) => (inDisc(x, y) && !(x >= 8 && y <= 7) ? "b" : null)));
+  const slice = outline(paint((x, y) => (inDisc(x - 1, y + 1) && x - 1 >= 8 && y + 1 <= 7 ? "a" : null)));
+  save({ name: "pie-chart", tags: ["chart", "stats", "share", "analytics"], category: "charts", size: 16, colors: { ...BLUE, a: "#FFC531" }, base: shade(over(main, slice)) }); }
+
+// ---------- activity (pulse): 1px line, no outline (an outlined zigzag reads as a lightning bolt) ----------
+save({ name: "activity", tags: ["pulse", "heartbeat", "health", "monitor"], category: "charts", size: 16, colors: { k: "#FF3B5C" },
+  base: paint((x, y) => (seg(x, y, 0, 8, 4, 8) <= 0.5 || seg(x, y, 4, 8, 6, 2) <= 0.5 || seg(x, y, 6, 2, 9, 13) <= 0.5 || seg(x, y, 9, 13, 11, 8) <= 0.5 || seg(x, y, 11, 8, 15, 8) <= 0.5 ? "k" : null)) });
+
+// ---------- target: rings in accent and white so mono keeps them ----------
+save({ name: "target", tags: ["goal", "aim", "bullseye", "focus"], category: "charts", size: 16, colors: { o: "#5A0F1E", a: "#FF3B5C", w: "#FFFFFF" },
+  base: outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5); if (d > 6.3) return null; return d > 5.0 ? "a" : d > 3.7 ? "w" : d > 2.3 ? "a" : d > 1.0 ? "w" : "a"; })) });
+
+// ---------- shield-check ----------
+{ const sh = readIcon("shield");
+  save({ name: "shield-check", tags: ["security", "verified", "safe", "protected"], category: "security", size: 16, colors: { ...GREEN, k: "#FFFFFF" },
+    base: setCells(noFace(sh.base), CHECK2.map(([x, y]) => [x, y + 1]), "k") }); }
+
+// ---------- user-minus (face) ----------
+{ const badge = outline(setCells(rows(blank()), [[10, 11], [11, 11], [12, 11], [13, 11], [14, 11]], "k"));
+  faced({ name: "user-minus", tags: ["remove user", "unfollow", "delete account"], category: "people", size: 16, colors: { ...USER, k: "#FF3B5C" }, base: over(readIcon("user").base, badge) }, 3000); }
+
+// ---------- diagonal arrows ----------
+{ const ur = shade(outline(paint((x, y) => (seg(x, y, 3, 12, 9, 6) <= 0.9 || (x <= 12 && y >= 3 && x - y >= 3 && x >= 6 && y <= 9) ? "b" : null))));
+  const set = { "arrow-up-right": ur, "arrow-up-left": flipX(ur), "arrow-down-right": flipY(ur), "arrow-down-left": flipY(flipX(ur)) };
+  for (const [name, base] of Object.entries(set)) save({ name, tags: ["diagonal", "direction", "arrow"], category: "arrows", size: 16, colors: GREEN, base: shade(base) }); }
+
+// ---------- sort ----------
+save({ name: "sort", tags: ["order", "arrange", "up down", "reorder"], category: "arrows", size: 16, colors: VIOLET,
+  base: shade(outline(stroke(cellsOf([[[4, 5], 2], [range(3, 6), 3], [range(2, 7), 4], [[4, 5], range(5, 13)], [[10, 11], range(2, 10)], [range(8, 13), 11], [range(9, 12), 12], [[10, 11], 13]])))) });
+
+// ---------- skip-forward / skip-back ----------
+{ const sf = shade(over(outline(paint((x, y) => (x >= 3 && x <= 9 && Math.abs(y - 7.5) <= (10 - x) * 0.75 ? "b" : null))), outline(paint((x, y) => (x >= 12 && x <= 13 && y >= 3 && y <= 12 ? "b" : null)))));
+  save({ name: "skip-forward", tags: ["next", "track", "media", "forward"], category: "media", size: 16, colors: BLUE, base: sf });
+  save({ name: "skip-back", tags: ["previous", "track", "media", "back"], category: "media", size: 16, colors: BLUE, base: shade(flipX(sf)) }); }
+
+// ---------- video-off / volume-low ----------
+{ const v = readIcon("video"); save({ name: "video-off", tags: ["camera off", "no video", "mute video"], category: "media", size: 16, colors: v.colors, base: slashed(v.base) }); }
+save({ name: "volume-low", tags: ["sound", "quiet", "speaker", "audio"], category: "media", size: 16, colors: { ...BLUE, k: "#1D5FD1" },
+  base: over(shade(outline(paint(speaker))), paint((x, y) => (x >= 10 && Math.abs(Math.hypot(x - 7, y - 7.5) - 3.6) <= 0.5 ? "k" : null))) });
+
+// ---------- toggle (on) ----------
+{ const track = outline(paint((x, y) => (x >= 1 && x <= 14 && y >= 4 && y <= 11 && !([1, 14].includes(x) && [4, 11].includes(y)) ? "a" : null)));
+  const knob = outline(paint((x, y) => (Math.hypot(x - 10.5, y - 7.5) <= 2.6 ? "w" : null)));
+  save({ name: "toggle", tags: ["switch", "on off", "setting", "enable"], category: "interface", size: 16, colors: { o: "#0F3A2E", a: "#34D399", w: "#FFFFFF" }, base: over(track, knob) }); }
+
+// ---------- bold / underline ----------
+save({ name: "bold", tags: ["strong", "font", "format", "text"], category: "design", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => { if (y < 2 || y > 13 || x < 3) return null; if ((x >= 6 && x <= 8 && y >= 4 && y <= 5) || (x >= 6 && x <= 9 && y >= 10 && y <= 11)) return null;
+    if ([[10, 2], [10, 7], [11, 8], [11, 13]].some(([a, c]) => a === x && c === y)) return null; return (y <= 7 ? x <= 10 : x <= 11) ? "b" : null; }))) });
+save({ name: "underline", tags: ["font", "format", "text", "style"], category: "design", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => { if ((x === 3 || x === 4 || x === 11 || x === 12) && y >= 1 && y <= 7) return "b"; if (y >= 7 && y <= 8 && x >= 3 && x <= 12 && !((x === 3 || x === 12) && y === 8)) return "b"; if (y === 12 && x >= 2 && x <= 13) return "b"; return null; }))) });
+
+// ---------- book-open ----------
+save({ name: "book-open", tags: ["read", "docs", "guide", "learn"], category: "files", size: 16, colors: { o: "#13233F", w: "#FFFFFF", k: "#A9B4C6", a: "#3B82F6" },
+  base: [
+    "................",
+    "................",
+    "................",
+    ".oooooo..oooooo.",
+    ".owwwwwoowwwwwo.",
+    ".owkkkwoowkkkwo.",
+    ".owwwwwoowwwwwo.",
+    ".owkkkwoowkkkwo.",
+    ".owwwwwoowwwwwo.",
+    ".owkkkwoowkkkwo.",
+    ".owwwwwoowwwwwo.",
+    ".owwwwwoowwwwwo.",
+    ".oaaaaaooaaaaao.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+  ] });

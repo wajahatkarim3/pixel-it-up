@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "book-open",
+  "tags": [
+    "read",
+    "docs",
+    "guide",
+    "learn"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "w": "#FFFFFF",
+    "k": "#A9B4C6",
+    "a": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".oooooo..oooooo.",
+    ".owwwwwoowwwwwo.",
+    ".owkkkwoowkkkwo.",
+    ".owwwwwoowwwwwo.",
+    ".owkkkwoowkkkwo.",
+    ".owwwwwoowwwwwo.",
+    ".owkkkwoowkkkwo.",
+    ".owwwwwoowwwwwo.",
+    ".owwwwwoowwwwwo.",
+    ".oaaaaaooaaaaao.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

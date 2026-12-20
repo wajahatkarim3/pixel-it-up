@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "volume-low",
+  "tags": [
+    "sound",
+    "quiet",
+    "speaker",
+    "audio"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "................",
+    ".......o........",
+    "......oho.......",
+    ".....ohso.......",
+    "..ooohbso.k.....",
+    ".ohhhbbso.k.....",
+    ".ohbbbbso..k....",
+    ".ohbbbbso..k....",
+    ".obssbbso.k.....",
+    "..ooobbso.k.....",
+    ".....obso.......",
+    "......oso.......",
+    ".......o........",
+    "................",
+    "................"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "user-minus",
+  "tags": [
+    "remove user",
+    "unfollow",
+    "delete account"
+  ],
+  "category": "people",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "a": "#3B82F6",
+    "e": "#1E2A44",
+    "p": "#FF9A7A",
+    "k": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "...ohbebbebso...",
+    "...ohbebbebso...",
+    "...obpbbbbpso...",
+    "....obssssso....",
+    "...oooooooooo...",
+    "..oaaaaaaaooooo.",
+    ".oaaaaaaaokkkkko",
+    ".oaaaaaaaaooooo.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}
