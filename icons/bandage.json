@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bandage",
+  "tags": [
+    "band-aid",
+    "plaster",
+    "wound",
+    "heal"
+  ],
+  "category": "health",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#F2C38B",
+    "h": "#FFE3B8",
+    "s": "#D9A066",
+    "w": "#FFF6E5",
+    "k": "#D9A066"
+  },
+  "base": [
+    "................",
+    "..........oo....",
+    ".........ohbo...",
+    "........ohkbbo..",
+    ".......ohbbbbbo.",
+    "......owbbbbkso.",
+    ".....owwwbbbso..",
+    "....owwwwwbso...",
+    "...ohbwwwwwo....",
+    "..ohbbbwwwo.....",
+    ".ohkbbbbwo......",
+    ".obbbbbso.......",
+    "..obbkso........",
+    "...obso.........",
+    "....oo..........",
+    "................"
+  ]
+}

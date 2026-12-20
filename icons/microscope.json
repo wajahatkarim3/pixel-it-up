@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "microscope",
+  "tags": [
+    "science",
+    "lab",
+    "biology",
+    "research"
+  ],
+  "category": "science",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C",
+    "a": "#3B82F6",
+    "k": "#1F2937"
+  },
+  "base": [
+    "....ooo.........",
+    "...ohhbo........",
+    "...ohbsoooo.....",
+    "...ohbbhhhbo....",
+    "...ohbbssbso....",
+    "...ohbsoohso....",
+    "...ohbsoohso....",
+    "...ohbsoohso....",
+    "...obssoohso....",
+    "..oookooohso....",
+    ".oaaaaaaabso....",
+    "..ooooooohsoo...",
+    ".ohhhhhhhbbhbo..",
+    ".obsssssssssso..",
+    "..ooooooooooo...",
+    "................"
+  ]
+}

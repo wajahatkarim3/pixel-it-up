@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "binoculars",
+  "tags": [
+    "search",
+    "watch",
+    "explore",
+    "zoom"
+  ],
+  "category": "science",
+  "size": 16,
+  "colors": {
+    "o": "#111827",
+    "b": "#3F4A5C",
+    "h": "#5B6B82",
+    "s": "#2B3440",
+    "w": "#7CC4FA"
+  },
+  "base": [
+    "................",
+    "................",
+    "..oooo....oooo..",
+    ".ohhhbo..ohhhbo.",
+    ".ohbbsoooohbbso.",
+    ".ohbbbhhhhbbbso.",
+    ".ohbbbssssbbbso.",
+    ".ohbbsoooohbbso.",
+    ".ohbbbboohbbbso.",
+    ".ohwwwsoohwwwso.",
+    "ohbwwwbbbbwwwbso",
+    ".ohwwwsoohwwwso.",
+    ".obsbssoobsbsso.",
+    "..oosoo..oosoo..",
+    "....o......o....",
+    "................"
+  ]
+}

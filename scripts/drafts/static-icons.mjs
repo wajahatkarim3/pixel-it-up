@@ -2875,3 +2875,61 @@ creature("dragon", ["fantasy", "fire", "monster", "myth"], { o: "#2B1F52", b: "#
 creature("dinosaur", ["dino", "t-rex", "prehistoric", "jurassic"], { o: "#0F3A2E", b: "#34D399", h: "#A7F3D0", s: "#10B981", a: "#10B981", w: "#FFFFFF", k: "#0F3A2E" },
   setCells(setCells(outline(paint((x, y) => { if (x >= 7 && x <= 13 && y >= 2 && y <= 6 && !(x === 13 && y === 2)) return "b"; if (ell(x, y, 6, 9.5, 4.2, 3.4)) return "b"; if (seg(x, y, 4, 10.5, 0, 13) <= 1.1) return "b";
     if ((x === 5 || x === 6 || x === 8 || x === 9) && y >= 12 && y <= 14) return "b"; if (x === 10 && y === 9) return "b"; return null; })), [[10, 3]], "k"), cellsOf([[range(9, 13), 6]]), "k"), [[10, 3]]);
+
+// ======================= batch 21: health, science & school (2026-12-21) =======================
+const obj = (name, tags, category, colors, g, face) => face ? faced({ name, tags, category, size: 16, colors: { e: "#1F2937", p: "#FF9FB5", ...colors }, base: shade(setCells(setCells(g, face[0], "e"), face[1] ?? [], "p")) }, 3100)
+  : save({ name, tags, category, size: 16, colors, base: shade(g) });
+const uv = (x, y) => [(x - y) / Math.SQRT2, (x + y - 15) / Math.SQRT2];
+
+obj("pill", ["medicine", "capsule", "drug", "pharmacy"], "health", { o: "#5A0F1E", a: "#FF3B5C", w: "#FFFFFF" },
+  outline(paint((x, y) => (Math.hypot(Math.max(Math.abs(x - 7.5) - 3, 0), y - 7.5) <= 2.9 ? (x <= 7 ? "a" : "w") : null))), [FACE_EYES(6, 9, 7), [[5, 9], [10, 9]]]);
+obj("first-aid", ["medical", "kit", "emergency", "health"], "health", { ...RED, k: "#FFFFFF" },
+  setCells(outline(paint((x, y) => ((x >= 1 && x <= 14 && y >= 4 && y <= 13) || ((y === 2 || y === 3) && (x === 5 || x === 10)) || (y === 2 && x >= 5 && x <= 10) ? "b" : null))), cellsOf([[[7, 8], range(6, 11)], [range(5, 10), [8, 9]]]), "k"));
+save({ name: "stethoscope", tags: ["doctor", "medical", "health", "checkup"], category: "health", size: 16, colors: { o: "#1F2937", k: "#1F2937", a: "#A9B4C6" },
+  base: over(paint((x, y) => (seg(x, y, 4, 1, 4, 6) <= 0.5 || seg(x, y, 11, 1, 11, 6) <= 0.5 || seg(x, y, 4, 6, 7.5, 10) <= 0.5 || seg(x, y, 11, 6, 7.5, 10) <= 0.5 || seg(x, y, 7.5, 10, 7.5, 12) <= 0.5 || seg(x, y, 7.5, 12, 9, 13) <= 0.5 ? "k" : null)),
+    outline(paint((x, y) => (Math.hypot(x - 11, y - 12.5) <= 1.6 ? "a" : null)))) });
+obj("syringe", ["injection", "vaccine", "needle", "shot"], "health", { o: "#13233F", w: "#E6F4FF", a: "#FF3B5C", k: "#13233F", b: "#A9B4C6", h: "#E3E9F2", s: "#7C889C" },
+  outline(paint((x, y) => { const [u, v] = uv(x, y); if (Math.abs(v) <= 1.6 && u >= -3 && u <= 3) return Math.abs(v) <= 0.8 && u >= -2 && u <= 2.5 ? "a" : "w"; if (Math.abs(v) <= 0.5 && u > 3 && u <= 6.8) return "k";
+    if (Math.abs(v) <= 0.5 && u < -3 && u >= -6) return "b"; if (u >= -6.8 && u < -5.6 && Math.abs(v) <= 2) return "b"; return null; })));
+{ const h = readIcon("heart"); obj("heart-pulse", ["health", "heartbeat", "cardio", "fitness"], "health", { ...h.colors, k: "#FFFFFF" },
+  setCells(h.base.map((r) => r.replace(/[ep]/g, "b")), [[2, 8], [3, 8], [4, 8], [5, 7], [6, 6], [7, 9], [8, 10], [9, 8], [10, 8], [11, 8], [12, 8]], "k")); }
+obj("tooth", ["dental", "dentist", "teeth", "health"], "health", { o: "#1E2A44", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF" },
+  outline(paint((x, y) => { if (y >= 2 && y <= 8 && x >= 2 && x <= 13 && !((x === 2 || x === 13) && y === 2)) return "b"; if (y >= 9 && y <= 13 && ((x >= 3 && x <= 6 - Math.floor((y - 9) / 2)) || (x <= 12 && x >= 9 + Math.floor((y - 9) / 2)))) return "b"; return null; })),
+  [FACE_EYES(5, 10, 4), [[4, 6], [11, 6]]]);
+obj("bandage", ["band-aid", "plaster", "wound", "heal"], "health", { o: "#4A2A00", b: "#F2C38B", h: "#FFE3B8", s: "#D9A066", w: "#FFF6E5", k: "#D9A066" },
+  setCells(outline(paint((x, y) => { const [u, v] = uv(x, y); if (Math.abs(v) > 2.3 || Math.abs(u) > 6.4) return null; return Math.abs(u) <= 1.9 ? "w" : "b"; })), [[3, 10], [5, 12], [12, 5], [10, 3]], "k"));
+save({ name: "dna", tags: ["genetics", "biology", "science", "helix"], category: "health", size: 16, colors: { a: "#3B82F6", w: "#FF3B5C", k: "#A9B4C6" },
+  base: paint((x, y) => { if (y < 1 || y > 14) return null; const s = Math.sin((y - 1) * 0.55) * 3.6, x1 = 7.5 + s, x2 = 7.5 - s;
+    if (Math.abs(x - x1) <= 0.7) return "a"; if (Math.abs(x - x2) <= 0.7) return "w"; return y % 3 === 0 && x > Math.min(x1, x2) && x < Math.max(x1, x2) ? "k" : null; }) });
+obj("virus", ["germ", "bacteria", "infection", "sick"], "health", { o: "#0F3A2E", b: "#34D399", h: "#A7F3D0", s: "#10B981", a: "#10B981" },
+  outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5); if (d <= 4.3) return "b"; for (let i = 0; i < 8; i++) { const t = (i * Math.PI) / 4, ex = 7.5 + Math.cos(t) * 6.3, ey = 7.5 + Math.sin(t) * 6.3;
+      if (Math.hypot(x - ex, y - ey) <= 0.9) return "a"; if (seg(x, y, 7.5 + Math.cos(t) * 4, 7.5 + Math.sin(t) * 4, ex, ey) <= 0.5) return "b"; } return null; })), [FACE_EYES(6, 9, 6), [[5, 8], [10, 8]]]);
+obj("brain", ["mind", "think", "smart", "ai"], "health", { o: "#4A0F2A", b: "#FF9FB5", h: "#FFD1DC", s: "#F0789A", a: "#D9547A" },
+  setCells(outline(paint((x, y) => (ell(x, y, 7.5, 8, 6.4, 5.4) ? "b" : null))), [[7, 3], [7, 4], [8, 5], [8, 6], [4, 4], [5, 5], [11, 4], [10, 5], [3, 7], [12, 7], [4, 12], [11, 12]], "a"), [E2(5, 10, 8), [[4, 10], [11, 10]]]);
+
+const SC = "science";
+save({ name: "atom", tags: ["science", "physics", "nuclear", "react"], category: SC, size: 16, colors: { a: "#3B82F6", k: "#FF3B5C" },
+  base: paint((x, y) => { if (Math.hypot(x - 7.5, y - 7.5) <= 1.2) return "k"; for (const deg of [0, 60, 120]) { const t = (deg * Math.PI) / 180, u = (x - 7.5) * Math.cos(t) + (y - 7.5) * Math.sin(t), v = -(x - 7.5) * Math.sin(t) + (y - 7.5) * Math.cos(t);
+      if (Math.abs(Math.hypot(u / 7, v / 2.6) - 1) <= 0.085) return "a"; } return null; }) });
+obj("flask", ["chemistry", "lab", "experiment", "science"], SC, { o: "#13233F", w: "#E6F4FF", a: "#34D399" },
+  outline(paint((x, y) => { if (y >= 1 && y <= 5 && x >= 6 && x <= 9) return "w"; if (y >= 6 && y <= 13 && Math.abs(x - 7.5) <= 1.5 + (y - 5) * 0.72) return y >= 9 ? "a" : "w"; return null; })), [FACE_EYES(6, 9, 10), [[5, 12], [10, 12]]]);
+save({ name: "microscope", tags: ["science", "lab", "biology", "research"], category: SC, size: 16, colors: { ...SILVER, a: "#3B82F6", k: "#1F2937" },
+  base: setCells(shade(outline(paint((x, y) => { if (x >= 4 && x <= 6 && y >= 1 && y <= 8) return "b"; if (y >= 3 && y <= 4 && x >= 7 && x <= 9) return "b"; if ((x === 9 || x === 10) && y >= 3 && y <= 11) return "b";
+    if (y === 10 && x >= 2 && x <= 8) return "a"; if (y >= 12 && y <= 13 && x >= 2 && x <= 12) return "b"; return null; }))), [[5, 9]], "k") });
+save({ name: "test-tube", tags: ["chemistry", "lab", "sample", "science"], category: SC, size: 16, colors: { o: "#13233F", w: "#E6F4FF", a: "#8C73F0" },
+  base: outline(paint((x, y) => { if (y >= 1 && y <= 2 && x >= 5 && x <= 10) return "w"; if ((x >= 6 && x <= 9 && y >= 3 && y <= 11) || Math.hypot(x - 7.5, y - 11.5) <= 2) return y >= 7 ? "a" : "w"; return null; })) });
+save({ name: "magnet", tags: ["attract", "physics", "pull", "magnetic"], category: SC, size: 16, colors: { ...RED, w: "#E3E9F2" },
+  base: shade(outline(paint((x, y) => { if (y <= 7 && Math.abs(Math.hypot(x - 7.5, y - 7) - 4.2) <= 1.6) return "b"; if (y >= 7 && y <= 13 && ((x >= 2 && x <= 4) || (x >= 11 && x <= 13))) return y >= 11 ? "w" : "b"; return null; }))) });
+save({ name: "ruler", tags: ["measure", "length", "school", "design"], category: SC, size: 16, colors: { ...YELLOW, k: "#3A2200" },
+  base: setCells(shade(outline(paint((x, y) => (x >= 1 && x <= 14 && y >= 5 && y <= 10 ? "b" : null)))), [...cellsOf([[[3, 6, 9, 12], [5, 6, 7]], [[2, 4, 5, 7, 8, 10, 11, 13], [5]]])], "k") });
+save({ name: "graduation-cap", tags: ["education", "graduate", "school", "degree"], category: SC, size: 16, colors: { o: "#111827", b: "#2B3A55", h: "#4B5F80", s: "#1B263A", a: "#FFC531" },
+  base: setCells(shade(outline(paint((x, y) => (Math.abs(x - 7.5) / 7 + Math.abs(y - 5) / 3.2 <= 1 || (x >= 4 && x <= 11 && y >= 7 && y <= 10 && !((x === 4 || x === 11) && y === 10)) ? "b" : null)))),
+    [[8, 5], [9, 5], [10, 5], [11, 5], [12, 5], [13, 6], [13, 7], [13, 8], [13, 9], [12, 10], [13, 10], [12, 11], [13, 11]], "a") });
+save({ name: "chalkboard", tags: ["blackboard", "school", "teach", "class"], category: SC, size: 16, colors: { o: "#2E1608", b: "#C77D45", h: "#E8B07D", s: "#8F5226", a: "#1F5F45", w: "#FFFFFF" },
+  base: setCells(setCells(shade(outline(paint((x, y) => (x >= 1 && x <= 14 && y >= 1 && y <= 11 ? (x >= 2 && x <= 13 && y >= 2 && y <= 10 ? "a" : "b") : null)))), [...cellsOf([[range(3, 7), 4], [range(3, 10), 6], [range(3, 6), 8]])], "w"),
+    [[3, 12], [2, 13], [12, 12], [13, 13]], "o") });
+{ const planet = outline(paint((x, y) => { const t = -0.35, u = (x - 7.5) * Math.cos(t) + (y - 7.5) * Math.sin(t), v = -(x - 7.5) * Math.sin(t) + (y - 7.5) * Math.cos(t), r = Math.hypot(u / 7.4, v / 2.1), d = Math.hypot(x - 7.5, y - 7.5);
+    if (r >= 0.82 && r <= 1.12 && (v > 0 || d > 4.6)) return "a"; return d <= 4.6 ? "b" : null; }));
+  obj("planet", ["saturn", "space", "astronomy", "orbit"], SC, { o: "#4A2A00", b: "#FF9F1C", h: "#FFD59A", s: "#E07B00", a: "#8C73F0" }, planet, [FACE_EYES(6, 9, 5), [[5, 7], [10, 7]]]); }
+save({ name: "binoculars", tags: ["search", "watch", "explore", "zoom"], category: SC, size: 16, colors: { o: "#111827", b: "#3F4A5C", h: "#5B6B82", s: "#2B3440", w: "#7CC4FA" },
+  base: shade(outline(paint((x, y) => { for (const cx of [4, 11]) { const d = Math.hypot(x - cx, y - 10); if (d <= 3.1) return d <= 1.6 ? "w" : "b"; } if ((x >= 2 && x <= 5 || x >= 10 && x <= 13) && y >= 3 && y <= 8) return "b"; if (x >= 6 && x <= 9 && y >= 5 && y <= 6) return "b"; return null; }))) });

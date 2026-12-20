@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "pill",
+  "tags": [
+    "medicine",
+    "capsule",
+    "drug",
+    "pharmacy"
+  ],
+  "category": "health",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FF9FB5",
+    "o": "#5A0F1E",
+    "a": "#FF3B5C",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "................",
+    "....oooooooo....",
+    "...oaaaawwwwo...",
+    "..oaaaaawwwwwo..",
+    ".oaaaaeawewwwwo.",
+    ".oaaaaeawewwwwo.",
+    "..oaapaawwpwwo..",
+    "...oaaaawwwwo...",
+    "....oooooooo....",
+    "................",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".oaaaaaawwwwwwo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

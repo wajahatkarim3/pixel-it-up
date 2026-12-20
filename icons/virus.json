@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "virus",
+  "tags": [
+    "germ",
+    "bacteria",
+    "infection",
+    "sick"
+  ],
+  "category": "health",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FF9FB5",
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "a": "#10B981"
+  },
+  "base": [
+    ".......oo.......",
+    "......oaao......",
+    "...o..obo...o...",
+    "..oao.oboo.oao..",
+    "...obohbhbobo...",
+    "....ohbbbbbo....",
+    ".o.ohbebbebbooo.",
+    "oaoohbebbebbhhao",
+    "oabbbpbbbbpbssao",
+    ".ooobbbbbbbsooo.",
+    "....obbbbbso....",
+    "...obobbbsobo...",
+    "..oao.ohso.oao..",
+    "...o..ohso..o...",
+    "......oaao......",
+    ".......oo......."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".o.ohbbbbbbbooo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

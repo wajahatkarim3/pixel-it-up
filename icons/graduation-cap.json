@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "graduation-cap",
+  "tags": [
+    "education",
+    "graduate",
+    "school",
+    "degree"
+  ],
+  "category": "science",
+  "size": 16,
+  "colors": {
+    "o": "#111827",
+    "b": "#2B3A55",
+    "h": "#4B5F80",
+    "s": "#1B263A",
+    "a": "#FFC531"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    "...oohhhhhboo...",
+    ".oohhbbbbbbhboo.",
+    "ohbbbbbbaaaaabso",
+    ".oobbbbbbbbbsao.",
+    "...ohbbbbbbsoa..",
+    "...ohbbbbbbsoa..",
+    "...obbbbbbbsoa..",
+    "....obsssssoaa..",
+    ".....oooooo.aa..",
+    "................",
+    "................",
+    "................",
+    "................"
+  ]
+}

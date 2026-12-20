@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "first-aid",
+  "tags": [
+    "medical",
+    "kit",
+    "emergency",
+    "health"
+  ],
+  "category": "health",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohbbbbbo....",
+    ".oooobooooboooo.",
+    "ohhhhbhhhhbhhhbo",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbkkbbbbbso",
+    "ohbbbbbkkbbbbbso",
+    "ohbbbkkkkkkbbbso",
+    "ohbbbkkkkkkbbbso",
+    "ohbbbbbkkbbbbbso",
+    "ohbbbbbkkbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "obssssssssssssso",
+    ".oooooooooooooo.",
+    "................"
+  ]
+}

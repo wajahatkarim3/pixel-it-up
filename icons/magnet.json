@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "magnet",
+  "tags": [
+    "attract",
+    "physics",
+    "pull",
+    "magnetic"
+  ],
+  "category": "science",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "w": "#E3E9F2"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbssssbbbo..",
+    "..ohbsoooohbso..",
+    ".ohbbso..obbbbo.",
+    ".ohbso....ohbso.",
+    ".ohbso....ohbso.",
+    ".ohbso....ohbso.",
+    ".ohbso....ohbso.",
+    ".owwwo....owwwo.",
+    ".owwwo....owwwo.",
+    ".owwwo....owwwo.",
+    "..ooo......ooo..",
+    "................"
+  ]
+}

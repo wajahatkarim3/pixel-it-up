@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tooth",
+  "tags": [
+    "dental",
+    "dentist",
+    "teeth",
+    "health"
+  ],
+  "category": "health",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FF9FB5",
+    "o": "#1E2A44",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF"
+  },
+  "base": [
+    "................",
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbpbbbbbbpbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obbbbbssbbbbso.",
+    "..ohbbsoohbbso..",
+    "..ohbbsoobbbso..",
+    "..ohbso..ohbso..",
+    "..ohbso..obbso..",
+    "..obso....obso..",
+    "...oo......oo...",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "4": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

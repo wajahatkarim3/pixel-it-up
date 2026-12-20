@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "brain",
+  "tags": [
+    "mind",
+    "think",
+    "smart",
+    "ai"
+  ],
+  "category": "health",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FF9FB5",
+    "o": "#4A0F2A",
+    "b": "#FF9FB5",
+    "h": "#FFD1DC",
+    "s": "#F0789A",
+    "a": "#D9547A"
+  },
+  "base": [
+    "................",
+    "................",
+    "......oooo......",
+    "....oohahboo....",
+    "...oahbabbhao...",
+    "..ohbabbababbo..",
+    ".ohbbbbbabbbbbo.",
+    ".ohabbbbbbbbaso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".obbpbbbbbbpbso.",
+    "..obbbbbbbbbso..",
+    "...oasbbbbsao...",
+    "....oobsssoo....",
+    "......oooo......",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

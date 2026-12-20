@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "planet",
+  "tags": [
+    "saturn",
+    "space",
+    "astronomy",
+    "orbit"
+  ],
+  "category": "science",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FF9FB5",
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00",
+    "a": "#8C73F0"
+  },
+  "base": [
+    "................",
+    "................",
+    ".......oo.......",
+    ".....oohboo.ooo.",
+    "....ohhbbhboaaao",
+    "...ohbebbebboaaa",
+    "...ohbebbebsooao",
+    "..ohbpbbbbpbhao.",
+    ".oasbbbbbbbaao..",
+    "oaoohbbbbaaso...",
+    "aaaobaaabbbso...",
+    "oaaaobsbbsso....",
+    ".ooo.oobsoo.....",
+    ".......oo.......",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "...ohbbbbbbboaaa"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

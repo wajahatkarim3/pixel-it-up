@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "chalkboard",
+  "tags": [
+    "blackboard",
+    "school",
+    "teach",
+    "class"
+  ],
+  "category": "science",
+  "size": 16,
+  "colors": {
+    "o": "#2E1608",
+    "b": "#C77D45",
+    "h": "#E8B07D",
+    "s": "#8F5226",
+    "a": "#1F5F45",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    ".oooooooooooooo.",
+    "ohhhhhhhhhhhhhbo",
+    "ohaaaaaaaaaaaaso",
+    "ohaaaaaaaaaaaaso",
+    "ohawwwwwaaaaaaso",
+    "ohaaaaaaaaaaaaso",
+    "ohawwwwwwwwaaaso",
+    "ohaaaaaaaaaaaaso",
+    "ohawwwwaaaaaaaso",
+    "ohaaaaaaaaaaaaso",
+    "ohaaaaaaaaaaaaso",
+    "obssssssssssssso",
+    ".oooooooooooooo.",
+    "..o..........o..",
+    "................",
+    "................"
+  ]
+}

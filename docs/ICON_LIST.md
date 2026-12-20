@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **392** (bold). Left: 135.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **412** (bold). Left: 115.
 
 | Group | Icons |
 |---|---|
@@ -128,11 +128,11 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Health (10)
 
-pill, first-aid, stethoscope, syringe, heart-pulse, tooth, bandage, dna, virus, brain
+**pill**, **first-aid**, **stethoscope**, **syringe**, **heart-pulse**, **tooth**, **bandage**, **dna**, **virus**, **brain**
 
 ### Science & school (10)
 
-atom, flask, microscope, test-tube, magnet, ruler, graduation-cap, chalkboard, planet, binoculars
+**atom**, **flask**, **microscope**, **test-tube**, **magnet**, **ruler**, **graduation-cap**, **chalkboard**, **planet**, **binoculars**
 
 ### Home & life (10)
 

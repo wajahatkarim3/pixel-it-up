@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "test-tube",
+  "tags": [
+    "chemistry",
+    "lab",
+    "sample",
+    "science"
+  ],
+  "category": "science",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "w": "#E6F4FF",
+    "a": "#8C73F0"
+  },
+  "base": [
+    ".....oooooo.....",
+    "....owwwwwwo....",
+    "....owwwwwwo....",
+    ".....owwwwo.....",
+    ".....owwwwo.....",
+    ".....owwwwo.....",
+    ".....owwwwo.....",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    "......oaao......",
+    ".......oo.......",
+    "................"
+  ]
+}
