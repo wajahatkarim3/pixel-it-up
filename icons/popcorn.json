@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "popcorn",
+  "tags": [
+    "movie",
+    "snack",
+    "cinema",
+    "corn"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FF9FB5",
+    "a": "#FF3B5C",
+    "w": "#FFFFFF",
+    "b": "#FFF6E5",
+    "h": "#FFFFFF",
+    "s": "#F2C38B",
+    "o": "#5A0F1E"
+  },
+  "base": [
+    "................",
+    "......ooo.......",
+    ".....ohhbooo....",
+    "...ooohbbhhbo...",
+    "..ohhhbbbbbsoo..",
+    "..ohbbbbbbbbhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".oawwaawwaawwao.",
+    ".obwwaawwaawwo..",
+    "..owwaewweawwo..",
+    "..owwaewweawwo..",
+    "..owwpawwapwwo..",
+    "...owaawwaawo...",
+    "...owaawwaawo...",
+    "...owaawwaawo...",
+    "....oooooooo...."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "..owwaawwwawwo.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

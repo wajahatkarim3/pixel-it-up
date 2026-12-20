@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "watermelon",
+  "tags": [
+    "fruit",
+    "summer",
+    "slice",
+    "juicy"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FFC2CF",
+    "b": "#FF5A6E",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#10B981",
+    "w": "#B6F2A8",
+    "k": "#1F2937",
+    "o": "#0F3A2E"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    "oawhhhhhhhhhhwao",
+    "oawbbbebbebbbwao",
+    "oawbbbebbebbbwao",
+    ".oawbpbbbbpbwao.",
+    ".oawbbbbbbbbwao.",
+    "..oawwbbbbwwao..",
+    "...oaawwwwaao...",
+    "....oooooooo....",
+    "................",
+    "................",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "4": "oawbbbbbbbbbbwao"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

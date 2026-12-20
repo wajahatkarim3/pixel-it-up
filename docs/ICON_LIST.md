@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **359** (bold). Left: 168.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **372** (bold). Left: 155.
 
 | Group | Icons |
 |---|---|
@@ -120,7 +120,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Food & drink (13)
 
-pizza, burger, fries, taco, donut, ice-cream, apple, banana, strawberry, watermelon, avocado, tea, popcorn
+**pizza**, **burger**, **fries**, **taco**, **donut**, **ice-cream**, **apple**, **banana**, **strawberry**, **watermelon**, **avocado**, **tea**, **popcorn**
 
 ### Animals (20)
 

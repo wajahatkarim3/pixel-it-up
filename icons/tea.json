@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tea",
+  "tags": [
+    "cup",
+    "drink",
+    "hot",
+    "break"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FFD1C2",
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "a": "#C97C2E",
+    "w": "#C9D2DF"
+  },
+  "base": [
+    "................",
+    ".....w..w.......",
+    "....w..w........",
+    ".....w..w.......",
+    "..oooooooooo....",
+    "..oaaaaaaaao....",
+    "..ohbbbbbbsooo..",
+    "..ohebbbbeso.o..",
+    "..ohebbbbeso.o..",
+    "..opbbbbbbpooo..",
+    "..ohbbbbbbso....",
+    "..obbbbbbbso....",
+    "...obssssso.....",
+    "....oooooo......",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..ohhbbbbbso.o.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

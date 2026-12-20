@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "apple",
+  "tags": [
+    "fruit",
+    "healthy",
+    "food",
+    "teacher"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FFC2CF",
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#34D399",
+    "k": "#6B3A1E"
+  },
+  "base": [
+    "................",
+    "..........aa....",
+    "........kaa.....",
+    ".......k........",
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbbebbebbbso.",
+    ".ohbbbebbebbbso.",
+    ".ohbbpbbbbpbbso.",
+    ".obbbbbbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obssssssso...",
+    "....oooooooo....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

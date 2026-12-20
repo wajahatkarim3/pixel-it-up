@@ -2756,3 +2756,49 @@ emoji("thinking", ["hmm", "wonder", "consider", "idea"], { a: "#E09A00" },
   emoji("party", ["celebrate", "birthday", "tada", "fun"], { a: "#8C73F0", w: "#FF3B5C" },
     [["k", [[4, 7], [5, 6], [6, 7], [9, 7], [10, 6], [11, 7], ...SMILE]]],
     { disc: (g) => setCells(setCells(over(g.map((r, y) => r), hat), [[1, 3], [14, 4], [1, 12], [14, 12]], "w"), [[2, 1], [13, 1], [0, 8], [15, 9]], "a") }); }
+
+// ======================= batch 19: food & drink (2026-12-21) =======================
+const food = (name, tags, colors, g, eyes, blush, ms = 3100) => faced({ name, tags, category: "food", size: 16, colors: { e: "#2A0A12", p: "#FF9FB5", ...colors }, base: shade(setCells(setCells(g, eyes, "e"), blush, "p")) }, ms);
+
+food("pizza", ["slice", "food", "italian", "lunch"], { b: "#FFD166", h: "#FFF0A8", s: "#F2B13C", a: "#C77D45", w: "#FF3B5C", o: "#4A2A00" },
+  setCells(outline(paint((x, y) => (y >= 2 && y <= 3 && x >= 1 && x <= 14 ? "a" : y >= 4 && y <= 13 && Math.abs(x - 7.5) <= (14 - y) * 0.6 ? "b" : null))), [[4, 5], [11, 5], [7, 11]], "w"),
+  FACE_EYES(6, 9, 6), [[5, 8], [10, 8]]);
+food("burger", ["hamburger", "fast food", "lunch", "meal"], { a: "#E0A96D", w: "#34D399", k: "#6B3A1E", b: "#FFC531", h: "#FFF0A8", s: "#E09A00", o: "#3B1D14" },
+  outline(paint((x, y) => { const span = { 2: [5, 10], 3: [3, 12], 4: [2, 13], 5: [2, 13], 6: [1, 14], 7: [2, 13], 8: [2, 13], 9: [2, 13], 10: [2, 13], 11: [2, 13], 12: [3, 12] }[y];
+    if (!span || x < span[0] || x > span[1]) return null; return y <= 5 || y >= 10 ? "a" : y === 6 ? "w" : y <= 8 ? "k" : "b"; })),
+  FACE_EYES(6, 9, 3), [[4, 5], [11, 5]]);
+food("fries", ["french fries", "chips", "fast food", "snack"], { a: "#FF3B5C", b: "#FFC531", h: "#FFF0A8", s: "#E09A00", o: "#5A0F1E" },
+  outline(paint((x, y) => { if (y >= 7 && y <= 14 && Math.abs(x - 7.5) <= 5.5 - (y - 7) * 0.25) return "a"; const top = { 3: 3, 5: 1, 7: 2, 9: 1, 11: 3, 4: 4, 6: 4, 8: 4, 10: 4 }[x]; return top !== undefined && y >= top && y <= 6 ? "b" : null; })),
+  FACE_EYES(6, 9, 9), [[5, 11], [10, 11]]);
+food("taco", ["mexican", "food", "lunch", "tuesday"], { b: "#FFD166", h: "#FFF0A8", s: "#F2B13C", w: "#34D399", a: "#FF3B5C", o: "#4A2A00" },
+  outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 5.5); if (y >= 6 && d <= 7) return "b"; if (y >= 3 && y <= 5 && x >= 2 && x <= 13 && d <= 6.6) return x % 3 === 0 ? "a" : "w"; return null; })),
+  FACE_EYES(6, 9, 8), [[5, 10], [10, 10]]);
+save({ name: "donut", tags: ["doughnut", "dessert", "sweet", "snack"], category: "food", size: 16, colors: { b: "#E0A96D", h: "#F5D3A8", s: "#B97A3F", a: "#FF9FB5", w: "#7CC4FA", o: "#3B1D14" },
+  base: shade(setCells(outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5); if (d > 6.3 || d <= 1.8) return null; return d <= 5.6 && y <= 8 + (x % 3 === 0 ? 1 : 0) ? "a" : "b"; })), [[4, 4], [10, 3], [12, 6], [3, 7], [8, 2]], "w")) });
+food("ice-cream", ["dessert", "cone", "sweet", "summer"], { b: "#FF9FB5", h: "#FFD1DC", s: "#F0789A", a: "#E0A96D", w: "#FF3B5C", o: "#4A0F2A", p: "#FF6F8F" },
+  outline(paint((x, y) => { if ((x === 7 || x === 8) && y === 0) return "w"; if (Math.hypot(x - 7.5, y - 5.5) <= 4.6 || ((x === 4 || x === 10) && y === 10)) return "b"; if (y >= 10 && y <= 14 && Math.abs(x - 7.5) <= (14.5 - y) * 1.0) return "a"; return null; })),
+  FACE_EYES(6, 9, 5), [[5, 7], [10, 7]]);
+food("apple", ["fruit", "healthy", "food", "teacher"], { ...RED, a: "#34D399", k: "#6B3A1E", p: "#FFC2CF" },
+  setCells(setCells(outline(paint((x, y) => (Math.hypot(x - 5.5, y - 9) <= 4.4 || Math.hypot(x - 9.5, y - 9) <= 4.4 ? "b" : null))), [[7, 3], [8, 2]], "k"), [[9, 2], [10, 1], [10, 2], [11, 1]], "a"),
+  FACE_EYES(6, 9, 8), [[5, 10], [10, 10]]);
+food("strawberry", ["fruit", "berry", "sweet", "summer"], { ...RED, a: "#34D399", w: "#FFE38A", p: "#FFC2CF" },
+  setCells(outline(paint((x, y) => { if ([[5, 2], [6, 3], [7, 2], [8, 2], [9, 3], [10, 2], [7, 3], [8, 3]].some(([a, c]) => a === x && c === y)) return "a";
+    if (y < 4 || y > 14) return null; if (y === 4 && (x < 4 || x > 11)) return null; return Math.abs(x - 7.5) <= 6 - Math.max(0, y - 7) * 0.8 ? "b" : null; })), [[4, 5], [11, 5], [3, 7], [12, 7], [5, 11], [10, 11], [7, 12]], "w"),
+  FACE_EYES(6, 9, 7), [[5, 9], [10, 9]]);
+food("watermelon", ["fruit", "summer", "slice", "juicy"], { b: "#FF5A6E", h: "#FFB3C1", s: "#D61F45", a: "#10B981", w: "#B6F2A8", k: "#1F2937", o: "#0F3A2E", p: "#FFC2CF" },
+  setCells(outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 3); if (y < 3 || d > 7) return null; return d > 6.2 ? "a" : d > 5.4 ? "w" : "b"; })), [], "k"),
+  FACE_EYES(6, 9, 4), [[5, 6], [10, 6]]);
+food("avocado", ["guacamole", "healthy", "fruit", "green"], { a: "#3E7B27", w: "#C5E99B", b: "#B5651D", h: "#D9924F", s: "#8A4A14", o: "#1F3A0E" },
+  outline(paint((x, y) => { const rx = (s) => (y >= 8 ? 5.5 : 5.5 - (8 - y) * 0.45) * s; const inside = (s) => ((x - 7.5) / rx(s)) ** 2 + ((y - 8) / (6.5 * s)) ** 2 <= 1;
+    if (Math.hypot(x - 7.5, y - 9.5) <= 2.7) return "b"; if (inside(0.75)) return "w"; if (inside(1)) return "a"; return null; })),
+  FACE_EYES(6, 9, 9), []);
+food("tea", ["cup", "drink", "hot", "break"], { o: "#0F3A2E", b: "#34D399", h: "#A7F3D0", s: "#10B981", a: "#C97C2E", w: "#C9D2DF", p: "#FFD1C2" },
+  readIcon("coffee").base.map((r) => r.replace(/[ep]/g, "b")), [[4, 7], [4, 8], [9, 7], [9, 8]], [[3, 9], [10, 9]]);
+food("popcorn", ["movie", "snack", "cinema", "corn"], { a: "#FF3B5C", w: "#FFFFFF", b: "#FFF6E5", h: "#FFFFFF", s: "#F2C38B", o: "#5A0F1E" },
+  outline(paint((x, y) => { if (y >= 7 && y <= 14 && Math.abs(x - 7.5) <= 5.5 - (y - 7) * 0.25) return Math.floor((x + 1) / 2) % 2 ? "a" : "w";
+    return [[4, 5], [7, 3], [10, 4], [12, 6], [6, 6], [9, 6], [3, 7]].some(([cx, cy]) => Math.hypot(x - cx, y - cy) <= 1.6) ? "b" : null; })),
+  FACE_EYES(6, 9, 9), [[5, 11], [10, 11]]);
+{ const ban = outline(paint((x, y) => { const t = [[2, 2], [3, 8], [7, 12], [12, 12], [14, 9]]; let d = 9;
+    for (let i = 0; i < t.length - 1; i++) d = Math.min(d, seg(x, y, t[i][0], t[i][1], t[i + 1][0], t[i + 1][1]));
+    if ((x === 2 && y <= 2) || (x === 14 && y === 9)) return d <= 0.6 ? "k" : null; return d <= 1.7 ? "b" : null; }));
+  food("banana", ["fruit", "yellow", "snack", "potassium"], { ...YELLOW, k: "#6B3A1E" }, ban, [[6, 10], [6, 11], [9, 11], [9, 12]], []); }

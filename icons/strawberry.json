@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "strawberry",
+  "tags": [
+    "fruit",
+    "berry",
+    "sweet",
+    "summer"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FFC2CF",
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#34D399",
+    "w": "#FFE38A"
+  },
+  "base": [
+    "................",
+    ".....o.oo.o.....",
+    "....oaoaaoao....",
+    "....ooaaaaoo....",
+    "..oohhbbbbhboo..",
+    ".ohhwbbbbbbwhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".obwbbebbebbwso.",
+    "..obbbebbebbso..",
+    "...ohpbbbbpso...",
+    "...obbbbbbbso...",
+    "....owbbbbwo....",
+    ".....obwbso.....",
+    "......obso......",
+    ".......oo.......",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".obwbbbbbbbbwso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

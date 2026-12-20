@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "donut",
+  "tags": [
+    "doughnut",
+    "dessert",
+    "sweet",
+    "snack"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "b": "#E0A96D",
+    "h": "#F5D3A8",
+    "s": "#B97A3F",
+    "a": "#FF9FB5",
+    "w": "#7CC4FA",
+    "o": "#3B1D14"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhawhbo....",
+    "...ohaaaaawbo...",
+    "..ohwaaaaaaabo..",
+    ".ohaaaaaaaaaabo.",
+    ".ohaaaaooaaawso.",
+    ".oawaao..oaaaao.",
+    ".oaaaao..oaaaao.",
+    ".ohabbaooabbaso.",
+    ".obbbbbhhbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

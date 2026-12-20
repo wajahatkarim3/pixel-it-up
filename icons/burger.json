@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "burger",
+  "tags": [
+    "hamburger",
+    "fast food",
+    "lunch",
+    "meal"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FF9FB5",
+    "a": "#E0A96D",
+    "w": "#34D399",
+    "k": "#6B3A1E",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "o": "#3B1D14"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "...ooaaaaaaoo...",
+    "..oaaaeaaeaaao..",
+    ".oaaaaeaaeaaaao.",
+    ".oaapaaaaaapaao.",
+    "owwwwwwwwwwwwwwo",
+    ".okkkkkkkkkkkko.",
+    ".okkkkkkkkkkkko.",
+    ".ohbbbbbbbbbbso.",
+    ".oaaaaaaaaaaaao.",
+    ".oaaaaaaaaaaaao.",
+    "..oaaaaaaaaaao..",
+    "...oooooooooo...",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "3": "..oaaaaaaaaaao.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

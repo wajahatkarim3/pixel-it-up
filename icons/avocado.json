@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "avocado",
+  "tags": [
+    "guacamole",
+    "healthy",
+    "fruit",
+    "green"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FF9FB5",
+    "a": "#3E7B27",
+    "w": "#C5E99B",
+    "b": "#B5651D",
+    "h": "#D9924F",
+    "s": "#8A4A14",
+    "o": "#1F3A0E"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    "......oaao......",
+    ".....oaaaao.....",
+    "....oawwwwao....",
+    "...oaawwwwaao...",
+    "...oawwwwwwao...",
+    "..oawwwbbwwwao..",
+    ".oaawwbbbbwwaao.",
+    "..oawbebbebwao..",
+    "..oawbebbebwao..",
+    "..oaawbbbbwaao..",
+    "...oaawbbwaao...",
+    "...oaaaaaaaao...",
+    "....ooaaaaoo....",
+    "......oooo......"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "..oawbbbbbbwao.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

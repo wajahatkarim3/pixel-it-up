@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "fries",
+  "tags": [
+    "french fries",
+    "chips",
+    "fast food",
+    "snack"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FF9FB5",
+    "a": "#FF3B5C",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "o": "#5A0F1E"
+  },
+  "base": [
+    ".....o...o......",
+    "....ohoooho.....",
+    "...oobohoboo....",
+    "..ohoboboboho...",
+    "..ohhbhbhbhso...",
+    "..ohbbbbbbbso...",
+    "..ohbbbbbbbsoo..",
+    ".oaaaaaaaaaaaao.",
+    "..oaaaaaaaaaao..",
+    "..oaaaeaaeaaao..",
+    "..oaaaeaaeaaao..",
+    "..oaapaaaapaao..",
+    "...oaaaaaaaao...",
+    "...oaaaaaaaao...",
+    "...oaaaaaaaao...",
+    "....oooooooo...."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "..oaaaaaaaaaao.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

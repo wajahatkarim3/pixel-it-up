@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "pizza",
+  "tags": [
+    "slice",
+    "food",
+    "italian",
+    "lunch"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FF9FB5",
+    "b": "#FFD166",
+    "h": "#FFF0A8",
+    "s": "#F2B13C",
+    "a": "#C77D45",
+    "w": "#FF3B5C",
+    "o": "#4A2A00"
+  },
+  "base": [
+    "................",
+    ".oooooooooooooo.",
+    "oaaaaaaaaaaaaaao",
+    "oaaaaaaaaaaaaaao",
+    ".obbbbbbbbbbbso.",
+    "..ohwbbbbbbwso..",
+    "..obbbebbebbso..",
+    "...ohbebbebso...",
+    "...obpbbbbpso...",
+    "....obbbbbso....",
+    ".....ohbbso.....",
+    ".....obwbso.....",
+    "......ohso......",
+    "......obso......",
+    ".......oo.......",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "..obbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

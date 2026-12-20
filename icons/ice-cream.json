@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "ice-cream",
+  "tags": [
+    "dessert",
+    "cone",
+    "sweet",
+    "summer"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FF6F8F",
+    "b": "#FF9FB5",
+    "h": "#FFD1DC",
+    "s": "#F0789A",
+    "a": "#E0A96D",
+    "w": "#FF3B5C",
+    "o": "#4A0F2A"
+  },
+  "base": [
+    "......owwo......",
+    ".....oohsoo.....",
+    "....ohhbbhbo....",
+    "...ohbbbbbbbo...",
+    "...ohbbbbbbso...",
+    "..ohbbebbebbbo..",
+    "..obbbebbebbso..",
+    "...ohpbbbbpso...",
+    "...obbbbbbbso...",
+    "...oohbbbbsoo...",
+    "..oahaabbabaao..",
+    "...oaaaaaaaao...",
+    "....oaaaaaao....",
+    ".....oaaaao.....",
+    "......oaao......",
+    ".......oo......."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "..ohbbbbbbbbbo.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

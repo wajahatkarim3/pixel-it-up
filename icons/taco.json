@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "taco",
+  "tags": [
+    "mexican",
+    "food",
+    "lunch",
+    "tuesday"
+  ],
+  "category": "food",
+  "size": 16,
+  "colors": {
+    "e": "#2A0A12",
+    "p": "#FF9FB5",
+    "b": "#FFD166",
+    "h": "#FFF0A8",
+    "s": "#F2B13C",
+    "w": "#34D399",
+    "a": "#FF3B5C",
+    "o": "#4A2A00"
+  },
+  "base": [
+    "................",
+    "................",
+    "..oooooooooooo..",
+    ".owawwawwawwawo.",
+    ".owawwawwawwawo.",
+    ".owawwawwawwawo.",
+    "ohbbbbbbbbbbbbbo",
+    "ohbbbbbbbbbbbbso",
+    "obbbbbebbebbbbso",
+    ".obbbbebbebbbso.",
+    "..obbpbbbbpbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": "obbbbbbbbbbbbbso"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}
