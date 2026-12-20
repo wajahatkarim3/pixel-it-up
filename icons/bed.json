@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bed",
+  "tags": [
+    "sleep",
+    "hotel",
+    "rest",
+    "room"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5",
+    "a": "#8F5226",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oo.............",
+    "oaao............",
+    "oaao............",
+    "oaaooo..........",
+    "oaawwwo......oo.",
+    "oaawwwoooooooaao",
+    "oaabbbhhhhhhhaao",
+    "oaabbbbbbbbbbaao",
+    "oaassssssssssaao",
+    "oaaooooooooooaao",
+    "oaao........oaao",
+    "oaao........oaao",
+    ".oo..........oo.",
+    "................"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "paw",
+  "tags": [
+    "pet",
+    "dog",
+    "cat",
+    "animal"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#4A0F2A",
+    "b": "#FF9FB5",
+    "h": "#FFD1DC",
+    "s": "#F0789A"
+  },
+  "base": [
+    "................",
+    "....oo....oo....",
+    "...ohbo..ohbo...",
+    "...obso..obso...",
+    ".oo.oo....oo.oo.",
+    "ohbo........ohbo",
+    "obso........obso",
+    ".oo..oooooo..oo.",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "...ohbbbbbbso...",
+    "...ohbbbbbbso...",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

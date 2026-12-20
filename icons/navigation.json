@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "navigation",
+  "tags": [
+    "direction",
+    "gps",
+    "location",
+    "arrow"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "...........oo...",
+    ".........oohbo..",
+    "......ooohhbso..",
+    "....oohhhbbso...",
+    ".ooohhbbbbbso...",
+    "ohbbbbbbbbbso...",
+    ".ooobssbbbso....",
+    "....ooohbbso....",
+    "......obbbso....",
+    ".......ohso.....",
+    ".......ohso.....",
+    ".......obso.....",
+    "........oo......",
+    "................",
+    "................"
+  ]
+}

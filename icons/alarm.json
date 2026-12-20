@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "alarm",
+  "tags": [
+    "alarm clock",
+    "wake up",
+    "reminder",
+    "time"
+  ],
+  "category": "time",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "w": "#FFFFFF",
+    "k": "#2A0A12"
+  },
+  "base": [
+    "................",
+    "..ooo......ooo..",
+    ".ohhbo....ohhbo.",
+    ".ohbsoooooohbso.",
+    ".obsbhhhhhhbsso.",
+    "..oohbwwwwbsoo..",
+    "..ohbwwkwwwbbo..",
+    "..ohwwwkwwwwso..",
+    "..ohwwwkkkwwso..",
+    "..ohwwwwwwwwso..",
+    "..ohwwwwwwwwso..",
+    "..obbwwwwwwbso..",
+    "...obbwwwwbso...",
+    "....obssssso....",
+    "....oooooooo....",
+    "................"
+  ]
+}

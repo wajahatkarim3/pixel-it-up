@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **256** (bold). Left: 271.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **273** (bold). Left: 254.
 
 | Group | Icons |
 |---|---|
@@ -41,7 +41,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Devices (20)
 
-**smartphone**, **tablet**, laptop, **monitor**, **keyboard**, **mouse**, **cpu**, **hard-drive**, **server**, **database**, **wifi**, **wifi-off**, **bluetooth**, **battery**, **battery-low**, **battery-charging**, **plug**, **power**, **usb**, **watch**
+**smartphone**, **tablet**, **laptop**, **monitor**, **keyboard**, **mouse**, **cpu**, **hard-drive**, **server**, **database**, **wifi**, **wifi-off**, **bluetooth**, **battery**, **battery-low**, **battery-charging**, **plug**, **power**, **usb**, **watch**
 
 ### Commerce (18)
 
@@ -49,15 +49,15 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Weather & nature (19)
 
-**sun**, **moon**, **cloud**, **rain**, **snowflake**, **storm**, **tornado**, **wind**, **droplet**, **leaf**, **tree**, **thermometer**, **umbrella**, **flame**, **bolt**, **contrast**, **egg**, **feather**, paw
+**sun**, **moon**, **cloud**, **rain**, **snowflake**, **storm**, **tornado**, **wind**, **droplet**, **leaf**, **tree**, **thermometer**, **umbrella**, **flame**, **bolt**, **contrast**, **egg**, **feather**, **paw**
 
 ### Status & feedback (16)
 
-**bell**, **bell-off**, **info**, **warning**, **help**, **flag**, **heart**, **star**, **star-half**, **thumbs-up**, **thumbs-down**, **smile**, **award**, **trophy**, **crown**, sparkles
+**bell**, **bell-off**, **info**, **warning**, **help**, **flag**, **heart**, **star**, **star-half**, **thumbs-up**, **thumbs-down**, **smile**, **award**, **trophy**, **crown**, **sparkles**
 
 ### Files (14)
 
-**file**, **file-text**, **files**, **folder**, **folder-open**, **folder-plus**, **folder-minus**, **archive**, **clipboard**, **paperclip**, **book**, **book-open**, **note**, presentation
+**file**, **file-text**, **files**, **folder**, **folder-open**, **folder-plus**, **folder-minus**, **archive**, **clipboard**, **paperclip**, **book**, **book-open**, **note**, **presentation**
 
 ### Design & text (12)
 
@@ -65,15 +65,15 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Fun & objects (12)
 
-**lightbulb**, **puzzle**, **coffee**, **cake**, **cookie**, **dice**, gamepad, skull, diamond, hammer, **wrench**, tools
+**lightbulb**, **puzzle**, **coffee**, **cake**, **cookie**, **dice**, **gamepad**, **skull**, **diamond**, **hammer**, **wrench**, **tools**
 
 ### Communication (11)
 
-**mail**, **mail-open**, **chat**, **send**, **phone**, **at**, **inbox**, **rss**, **megaphone**, contacts, **news**
+**mail**, **mail-open**, **chat**, **send**, **phone**, **at**, **inbox**, **rss**, **megaphone**, **contacts**, **news**
 
 ### Maps & places (10)
 
-**map**, **map-pin**, **globe**, **compass**, navigation, **anchor**, **building**, bed, hospital, backpack
+**map**, **map-pin**, **globe**, **compass**, **navigation**, **anchor**, **building**, **bed**, **hospital**, **backpack**
 
 ### Development (9)
 
@@ -85,7 +85,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Time (6)
 
-**clock**, **calendar**, **calendar-check**, **hourglass**, **timer**, alarm
+**clock**, **calendar**, **calendar-check**, **hourglass**, **timer**, **alarm**
 
 ### Security (6)
 
@@ -97,7 +97,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### More UI (20)
 
-trending-down, file-plus, file-minus, calendar-plus, user-check, **reply**, history, dashboard, gauge, backspace, columns, cloud-off, translate, network, scan, id-card, piggy-bank, folder-check, braces, voicemail
+**trending-down**, **file-plus**, file-minus, calendar-plus, user-check, **reply**, history, dashboard, gauge, backspace, columns, cloud-off, translate, network, scan, id-card, piggy-bank, folder-check, braces, voicemail
 
 ## Fun sets (152)
 

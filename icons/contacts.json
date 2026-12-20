@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "contacts",
+  "tags": [
+    "address book",
+    "people",
+    "phonebook",
+    "directory"
+  ],
+  "category": "people",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#FFFFFF",
+    "a": "#FFC531"
+  },
+  "base": [
+    "..ooooooooooo...",
+    ".ohhhhhhhhhhbo..",
+    ".ohbbbbbbbbbso..",
+    ".ohbbbbbbbbbbao.",
+    ".ohbbbbkbbbbbao.",
+    ".ohbbbkkkbbbso..",
+    ".ohbbkkkkkbbso..",
+    ".ohbbbkkkbbbbao.",
+    ".ohbbbbkbbbbbao.",
+    ".ohbbbbbbbbbso..",
+    ".ohbbkkkkkbbso..",
+    ".ohbkkkkkkkbbao.",
+    ".ohbkkkkkkkbbao.",
+    ".ohbbbbbbbbbso..",
+    ".obsssssssssso..",
+    "..ooooooooooo..."
+  ]
+}

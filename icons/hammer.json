@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "hammer",
+  "tags": [
+    "build",
+    "tool",
+    "construct",
+    "fix"
+  ],
+  "category": "objects",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C",
+    "a": "#C77D45"
+  },
+  "base": [
+    "................",
+    "....ooooooooo...",
+    "...ohhhhhhhhbo..",
+    "..oohbbbbbbbso..",
+    ".ohhbbbbbbbbso..",
+    ".ohssssbbsssso..",
+    ".osooooaaoooo...",
+    "..o...oaao......",
+    "......oaao......",
+    "......oaao......",
+    "......oaao......",
+    "......oaao......",
+    "......oaao......",
+    "......oaao......",
+    "......oaao......",
+    ".......oo......."
+  ]
+}

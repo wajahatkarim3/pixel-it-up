@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "trending-down",
+  "tags": [
+    "decrease",
+    "loss",
+    "chart",
+    "decline"
+  ],
+  "category": "charts",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45"
+  },
+  "base": [
+    "................",
+    "................",
+    ".o..............",
+    "obo.....o.......",
+    ".obo...obo......",
+    "..obo.oboho.....",
+    "...oboboobbo....",
+    "....obo..obboo..",
+    ".....o....osoho.",
+    "...........ohso.",
+    "..........ohbso.",
+    ".........ohbbso.",
+    "........ohsssso.",
+    ".........ooooo..",
+    "................",
+    "................"
+  ]
+}

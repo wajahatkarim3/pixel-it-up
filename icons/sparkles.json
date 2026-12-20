@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "sparkles",
+  "tags": [
+    "ai",
+    "magic",
+    "new",
+    "shine",
+    "stars"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A"
+  },
+  "base": [
+    "............o...",
+    "...........oho..",
+    "..........ooboo.",
+    ".........ohbbbso",
+    ".....o....ooboo.",
+    "....oho....oso..",
+    "....obo.....o...",
+    "....obo.........",
+    ".ooohbbooo......",
+    "ohbbbbbbbso.....",
+    ".ooobbsooo..o...",
+    "....obo....oho..",
+    "....obo...ohbso.",
+    "....oso....oso..",
+    ".....o......o...",
+    "................"
+  ]
+}

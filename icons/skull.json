@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "skull",
+  "tags": [
+    "danger",
+    "death",
+    "halloween",
+    "pirate"
+  ],
+  "category": "objects",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "k": "#1F2937"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    "..ohbbbbbbbbso..",
+    "..ohkkbbbbkkso..",
+    "..ohkkbbbbkkso..",
+    "..ohbbbbbbbbso..",
+    "..obbbbkkbbbso..",
+    "...ohbbbbbbso...",
+    "...ohbbbbbbso...",
+    "...ohbkbbkbso...",
+    "...obssssssso...",
+    "....oooooooo....",
+    "................"
+  ]
+}

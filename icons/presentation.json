@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "presentation",
+  "tags": [
+    "slides",
+    "board",
+    "chart",
+    "talk"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "w": "#FFFFFF",
+    "a": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "..oooooooooooo..",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwaawo.",
+    ".owwwwwwwwwaawo.",
+    ".owwwwwwaawaawo.",
+    ".owwwaawaawaawo.",
+    ".owwwaawaawaawo.",
+    ".owwwwwwwwwwwwo.",
+    "..oooooooooooo..",
+    ".......oo.......",
+    "......o..o......",
+    ".....o....o.....",
+    "....o......o....",
+    "................",
+    "................"
+  ]
+}

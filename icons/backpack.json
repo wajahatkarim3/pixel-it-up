@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "backpack",
+  "tags": [
+    "school",
+    "travel",
+    "bag",
+    "hiking"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FF6B4A",
+    "h": "#FFC2B0",
+    "s": "#E0472A",
+    "a": "#FFC2B0"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    ".....o....o.....",
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    "..ohbbbbbbbbso..",
+    "..ohbbbbbbbbso..",
+    "..ohbbbbbbbbso..",
+    "..ohssssssssso..",
+    "..oboooooooobo..",
+    "..oboaaaaaaobo..",
+    "..oboaaaaaaobo..",
+    "..osooooooooso..",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ]
+}

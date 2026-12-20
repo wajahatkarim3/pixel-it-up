@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "diamond",
+  "tags": [
+    "gem",
+    "premium",
+    "jewel",
+    "value"
+  ],
+  "category": "objects",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#7CC4FA",
+    "h": "#CFE8FF",
+    "s": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohssssssssso..",
+    ".oooooooooooooo.",
+    "..ohhhhhhhhhso..",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obbbso.....",
+    "......obso......",
+    ".......oo.......",
+    "................",
+    "................",
+    "................"
+  ]
+}

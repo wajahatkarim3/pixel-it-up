@@ -2295,3 +2295,136 @@ save({ name: "feather", tags: ["write", "quill", "light", "author"], category: "
 { const n = outline(paint((x, y) => { if (x < 2 || x > 13 || y < 2 || y > 13) return null; if (x + y > 23) return null; return x + y >= 22 ? "a" : "b"; }));
   faced({ name: "note", tags: ["sticky", "memo", "reminder", "notes"], category: "files", size: 16, colors: { ...YELLOW, a: "#E09A00" },
     base: shade(setCells(setCells(n, FACE_EYES(5, 10, 6), "e"), [[4, 8], [11, 8]], "p")) }, 3200); }
+
+// ======================= batch 13 (2026-12-20) =======================
+const inPoly = (pts, x, y) => { let c = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const [xi, yi] = pts[i], [xj, yj] = pts[j]; if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) c = !c; } return c; };
+
+// ---------- laptop (face on the screen) ----------
+faced({ name: "laptop", tags: ["computer", "notebook", "macbook", "work"], category: "devices", size: 16,
+  colors: { o: "#1F2937", w: "#CFE8FF", b: "#A9B4C6", h: "#E3E9F2", s: "#7C889C", k: "#7C889C", e: "#1F2937", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    "................",
+    "..oooooooooooo..",
+    "..owwwwwwwwwwo..",
+    "..owwwwwwwwwwo..",
+    "..owwewwwwewwo..",
+    "..owwewwwwewwo..",
+    "..owpwwwwwwpwo..",
+    "..owwwwwwwwwwo..",
+    "..oooooooooooo..",
+    ".obbbbbbbbbbbbo.",
+    "obbbbbbkkbbbbbbo",
+    "oooooooooooooooo",
+    "................",
+    "................",
+    "................",
+  ]) }, 3200);
+
+// ---------- paw: 2x2 toes spaced apart (round toes merged into a blob) ----------
+save({ name: "paw", tags: ["pet", "dog", "cat", "animal"], category: "nature", size: 16, colors: { o: "#4A0F2A", b: "#FF9FB5", h: "#FFD1DC", s: "#F0789A" },
+  base: shade(outline(setCells(paint((x, y) => (x >= 4 && x <= 11 && y >= 8 && y <= 13 && !([4, 11].includes(x) && [8, 13].includes(y)) ? "b" : null)),
+    cellsOf([[[4, 5], [2, 3]], [[10, 11], [2, 3]], [[1, 2], [5, 6]], [[13, 14], [5, 6]]]), "b"))) });
+
+// ---------- sparkles: outlined four-point stars with curved sides (thin crosses read as plus signs) ----------
+save({ name: "sparkles", tags: ["ai", "magic", "new", "shine", "stars"], category: "status", size: 16, colors: YELLOW,
+  base: shade(outline(paint((x, y) => { const star = (cx, cy, r) => Math.sqrt(Math.abs(x - cx)) + Math.sqrt(Math.abs(y - cy)) <= Math.sqrt(r) + 0.01;
+    return star(5, 9, 4.5) || star(12, 3, 2.3) || star(12, 12, 1) ? "b" : null; }))) });
+
+// ---------- presentation ----------
+save({ name: "presentation", tags: ["slides", "board", "chart", "talk"], category: "files", size: 16, colors: { o: "#1F2937", w: "#FFFFFF", a: "#3B82F6" },
+  base: setCells(setCells(outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 2 && y <= 8 ? "w" : null))), cellsOf([[[11, 12], range(3, 7)], [[8, 9], range(5, 7)], [[5, 6], [6, 7]]]), "a"),
+    [[7, 10], [8, 10], [6, 11], [9, 11], [5, 12], [10, 12], [4, 13], [11, 13]], "o") });
+
+// ---------- gamepad ----------
+save({ name: "gamepad", tags: ["game", "controller", "play", "console"], category: "objects", size: 16, colors: { ...VIOLET, k: "#2B1F52", a: "#FF3B5C" },
+  base: setCells(setCells(shade(outline(paint((x, y) => ((x >= 2 && x <= 13 && y >= 5 && y <= 10) || Math.hypot(x - 3.5, y - 10) <= 2.4 || Math.hypot(x - 11.5, y - 10) <= 2.4 ? "b" : null)))),
+    [[4, 7], [3, 7], [5, 7], [4, 6], [4, 8]], "k"), [[11, 6], [10, 7], [12, 7], [11, 8]], "a") });
+
+// ---------- skull: the sockets are the drawing, always on ----------
+save({ name: "skull", tags: ["danger", "death", "halloween", "pirate"], category: "objects", size: 16, colors: { o: "#1F2937", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", k: "#1F2937" },
+  base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 6.5) <= 5.5 || (x >= 4 && x <= 11 && y >= 10 && y <= 13) ? "b" : null)))),
+    cellsOf([[[4, 5], [6, 7]], [[10, 11], [6, 7]], [[7, 8], 9], [[6, 9], 12]]), "k") });
+
+// ---------- diamond (gem) ----------
+save({ name: "diamond", tags: ["gem", "premium", "jewel", "value"], category: "objects", size: 16, colors: { o: "#13233F", b: "#7CC4FA", h: "#CFE8FF", s: "#3B82F6" },
+  base: shade([
+    "................",
+    "................",
+    "................",
+    "....oooooooo....",
+    "...ohhbbbbhho...",
+    "..ohhhbbbbhhho..",
+    ".oooooooooooooo.",
+    "..obbbbbbbbbbo..",
+    "...obbbbbbbbo...",
+    "....obbbbbbo....",
+    ".....obbbbo.....",
+    "......obbo......",
+    ".......oo.......",
+    "................",
+    "................",
+    "................",
+  ]).map((r, i) => (i === 4 || i === 5 ? r : r)) });
+
+// ---------- hammer: straight T, metal head with a claw, wood handle (a rotated head read as an axe) ----------
+save({ name: "hammer", tags: ["build", "tool", "construct", "fix"], category: "objects", size: 16, colors: { ...SILVER, a: "#C77D45" },
+  base: shade(outline(paint((x, y) => { if (x >= 4 && x <= 12 && y >= 2 && y <= 5) return "b"; if ((x === 2 || x === 3) && y >= 4 && y <= 5) return "b"; if (x === 2 && y === 6) return "b";
+    if ((x === 7 || x === 8) && y >= 6 && y <= 14) return "a"; return null; }))) });
+
+// ---------- tools: wrench crossed with a screwdriver ----------
+{ const w = readIcon("wrench");
+  const sd = outline(paint((x, y) => (seg(x, y, 12.5, 12.5, 9.5, 9.5) <= 1.2 ? "a" : seg(x, y, 9, 9, 3, 3) <= 0.5 ? "w" : null)));
+  save({ name: "tools", tags: ["settings", "repair", "build", "maintenance"], category: "objects", size: 16, colors: { ...w.colors, a: "#FF3B5C", w: "#E3E9F2" }, base: over(w.base, sd) }); }
+
+// ---------- contacts (address book) ----------
+save({ name: "contacts", tags: ["address book", "people", "phonebook", "directory"], category: "people", size: 16, colors: { ...BLUE, k: "#FFFFFF", a: "#FFC531" },
+  base: setCells(shade(outline(paint((x, y) => { if (x >= 2 && x <= 12 && y >= 1 && y <= 14) { if (Math.hypot(x - 7, y - 6) <= 2) return "k"; if (y >= 10 && y <= 12 && Math.abs(x - 7) <= 3 - (y === 10 ? 1 : 0)) return "k"; return "b"; }
+    if (x === 13 && [3, 4, 7, 8, 11, 12].includes(y)) return "a"; return null; }))), [], "k") });
+
+// ---------- navigation ----------
+save({ name: "navigation", tags: ["direction", "gps", "location", "arrow"], category: "maps", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => (inPoly([[13.5, 1.5], [1.5, 6.5], [7, 8.5], [9, 14]], x + 0.5, y + 0.5) ? "b" : null)))) });
+
+// ---------- bed ----------
+save({ name: "bed", tags: ["sleep", "hotel", "rest", "room"], category: "maps", size: 16, colors: { ...VIOLET, a: "#8F5226", w: "#FFFFFF" },
+  base: shade(outline(paint((x, y) => { if ((x === 1 || x === 2) && y >= 3 && y <= 13) return "a"; if ((x === 13 || x === 14) && y >= 7 && y <= 13) return "a";
+    if (x >= 3 && x <= 5 && y >= 6 && y <= 7) return "w"; if (x >= 3 && x <= 12 && y >= 8 && y <= 10) return "b"; return null; }))) });
+
+// ---------- hospital ----------
+save({ name: "hospital", tags: ["health", "medical", "clinic", "emergency"], category: "maps", size: 16, colors: { o: "#1F2937", w: "#FFFFFF", a: "#FF3B5C", k: "#3B82F6" },
+  base: setCells(setCells(outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 3 && y <= 14 ? "w" : null))), cellsOf([[[7, 8], range(5, 10)], [range(5, 10), [7, 8]]]), "a"), cellsOf([[[7, 8], [12, 13, 14]]]), "k") });
+
+// ---------- backpack: no face (the pocket under a face reads as a screaming mouth) ----------
+save({ name: "backpack", tags: ["school", "travel", "bag", "hiking"], category: "maps", size: 16,
+  colors: { o: "#3B1D14", b: "#FF6B4A", h: "#FFC2B0", s: "#E0472A", a: "#FFC2B0" },
+  base: shade([
+    "................",
+    "......oooo......",
+    ".....o....o.....",
+    "...oooooooooo...",
+    "..obbbbbbbbbbo..",
+    "..obbbbbbbbbbo..",
+    "..obbbbbbbbbbo..",
+    "..obbbbbbbbbbo..",
+    "..obbbbbbbbbbo..",
+    "..oboooooooobo..",
+    "..oboaaaaaaobo..",
+    "..oboaaaaaaobo..",
+    "..oboooooooobo..",
+    "..oooooooooooo..",
+    "................",
+    "................",
+  ]) });
+
+// ---------- alarm: clock hands, no face (two bells plus a face read as bear ears) ----------
+save({ name: "alarm", tags: ["alarm clock", "wake up", "reminder", "time"], category: "time", size: 16, colors: { ...RED, w: "#FFFFFF", k: "#2A0A12" },
+  base: shade(setCells(setCells(outline(paint((x, y) => { if (Math.hypot(x - 3, y - 3) <= 1.8 || Math.hypot(x - 12, y - 3) <= 1.8) return "b"; const d = Math.hypot(x - 7.5, y - 8.5); return d <= 5.3 ? (d > 4.1 ? "b" : "w") : null; })),
+    [[4, 14], [11, 14]], "o"), [[7, 6], [7, 7], [7, 8], [8, 8], [9, 8]], "k")) });
+
+// ---------- trending-down ----------
+save({ name: "trending-down", tags: ["decrease", "loss", "chart", "decline"], category: "charts", size: 16, colors: RED, base: shade(flipY(readIcon("trending-up").base)) });
+
+// ---------- file-plus ----------
+save({ name: "file-plus", tags: ["new file", "add", "create", "document"], category: "files", size: 16, colors: { ...readIcon("file").colors, k: "#10B981" },
+  base: setCells(noFace(readIcon("file").base), cellsOf([[[7, 8], range(6, 11)], [range(5, 10), [8, 9]]]), "k") });
