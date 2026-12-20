@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "share",
+  "tags": [
+    "send",
+    "network",
+    "social",
+    "connect"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "..........oooo..",
+    ".........ohhhbo.",
+    ".........ohbbso.",
+    ".........obssso.",
+    "...ooo..oooooo..",
+    "..ohhboo........",
+    "..ohbso.........",
+    "..ohbso.........",
+    "..obssoo........",
+    "...ooo..oooooo..",
+    ".........ohhhbo.",
+    ".........ohbbso.",
+    ".........obssso.",
+    "..........oooo..",
+    "................"
+  ]
+}

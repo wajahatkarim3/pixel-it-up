@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tv",
+  "tags": [
+    "television",
+    "screen",
+    "watch",
+    "retro"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#2E1608",
+    "b": "#C77D45",
+    "h": "#E8B07D",
+    "s": "#8F5226",
+    "w": "#CFE8FF",
+    "k": "#2E1608",
+    "e": "#1E2A44",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".....o....o.....",
+    "......o..o......",
+    ".......oo.......",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohwwwwwwwwbbso.",
+    ".ohwwewwewwbkso.",
+    ".ohwwewwewwbbso.",
+    ".ohwpwwwwpwbkso.",
+    ".ohwwwwwwwwbbso.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "..oo........oo..",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".ohwwwwwwwwbkso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

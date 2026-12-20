@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "sun",
+  "tags": [
+    "light mode",
+    "day",
+    "weather",
+    "brightness"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#FF9F1C"
+  },
+  "base": [
+    ".......aa.......",
+    ".......aa.......",
+    "..aa........aa..",
+    "..a...oooo...a..",
+    ".....ohhhbo.....",
+    "....ohbbbbbo....",
+    "...ohbebbebbo...",
+    "aa.ohbebbebso.aa",
+    "aa.ohpbbbbpso.aa",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obssso.....",
+    "..a...oooo...a..",
+    "..aa........aa..",
+    ".......aa.......",
+    ".......aa......."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...ohbbbbbbbo..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

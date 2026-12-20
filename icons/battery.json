@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "battery",
+  "tags": [
+    "power",
+    "charge",
+    "energy",
+    "level"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "a": "#34D399",
+    "w": "#E6ECF5",
+    "k": "#7C889C",
+    "e": "#0F3A2E",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".ooooooooooooo..",
+    ".oaaaaaaaawwwo..",
+    ".oaaaaaaaawwwooo",
+    ".oaaeaaeaawwwoko",
+    ".oaaeaaeaawwwoko",
+    ".oapaaaapawwwoko",
+    ".oaaaaaaaawwwoko",
+    ".oaaaaaaaawwwooo",
+    ".oaaaaaaaawwwo..",
+    ".ooooooooooooo..",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".oaaaaaaaawwwoko"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3400],
+        ["blink", 120]
+      ]
+    }
+  }
+}

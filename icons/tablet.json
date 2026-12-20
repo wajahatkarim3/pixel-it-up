@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tablet",
+  "tags": [
+    "ipad",
+    "device",
+    "screen",
+    "mobile"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#5B6B82",
+    "h": "#8796AD",
+    "s": "#3F4A5C",
+    "w": "#CFE8FF",
+    "k": "#1F2937",
+    "e": "#1F2937",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "..oooooooooooo..",
+    "..ohhhhhhhhhbo..",
+    "..ohwwwwwwwwso..",
+    "..ohwwwwwwwwso..",
+    "..ohwwewwewwso..",
+    "..ohwwewwewwso..",
+    "..ohwpwwwwpwso..",
+    "..ohwwwwwwwwso..",
+    "..ohwwwwwwwwso..",
+    "..ohwwwwwwwwso..",
+    "..ohwwwwwwwwso..",
+    "..ohbbbbbbbbso..",
+    "..obssskksssso..",
+    "..oooooooooooo..",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "..ohwwwwwwwwso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

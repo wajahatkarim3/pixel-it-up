@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "compass",
+  "tags": [
+    "direction",
+    "explore",
+    "navigate",
+    "north"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "w": "#FFFFFF",
+    "a": "#FF3B5C",
+    "k": "#7C889C"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbwwwwbbo...",
+    "..ohwwwwwwwabo..",
+    ".ohbwwwwwwawbbo.",
+    ".ohwwwwwaawwwso.",
+    ".ohwwwwkaawwwso.",
+    ".ohwwwkkkwwwwso.",
+    ".ohwwwkkwwwwwso.",
+    ".obbwkwwwwwwbso.",
+    "..obkwwwwwwwso..",
+    "...obbwwwwbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

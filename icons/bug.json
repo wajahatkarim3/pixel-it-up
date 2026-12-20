@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bug",
+  "tags": [
+    "debug",
+    "error",
+    "issue",
+    "insect"
+  ],
+  "category": "development",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "k": "#0F3A2E",
+    "e": "#0F3A2E",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    ".....o....o.....",
+    "......o..o......",
+    "......oooo......",
+    ".....okkkko.....",
+    ".....okkkko.....",
+    ".....ookkoo.....",
+    ".o..ohhbbhbo..o.",
+    "..oohbbbbbbboo..",
+    "..ohbbbbbbbbbo..",
+    "..ohbbebbebbso..",
+    "ooohbbebbebbsooo",
+    "..obbpbbbbpbso..",
+    "..oobbbbbbbsoo..",
+    ".o..obsbbsso..o.",
+    ".....oobsoo.....",
+    ".......oo......."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

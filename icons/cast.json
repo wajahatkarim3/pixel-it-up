@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cast",
+  "tags": [
+    "chromecast",
+    "screen",
+    "stream",
+    "airplay"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "w": "#CFE8FF",
+    "k": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "................",
+    "..oooooooooooo..",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".kkkkoowwwwwwwo.",
+    "....kkowwwwwwwo.",
+    ".kkk..kwwwwwwwo.",
+    "...kk.kkwwwwwwo.",
+    "....kk.koooooo..",
+    ".kk..k.k........",
+    ".kk..k.k........",
+    "................"
+  ]
+}

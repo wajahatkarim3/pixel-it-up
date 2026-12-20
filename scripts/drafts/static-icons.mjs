@@ -947,3 +947,208 @@ save({ name: "volume-off", tags: ["mute", "sound off", "silent", "audio"], categ
 // ---------- pause ----------
 save({ name: "pause", tags: ["stop", "hold", "media", "player"], category: "media", size: 16, colors: BLUE,
   base: shade(outline(paint((x, y) => ((x >= 3 && x <= 5) || (x >= 10 && x <= 12)) && y >= 2 && y <= 13 ? "b" : null))) });
+
+// ======================= batch 4 (2026-12-20) =======================
+const flipY = (rs) => [...rs].reverse();
+
+// ---------- play ----------
+save({ name: "play", tags: ["start", "media", "player", "video"], category: "media", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => (x >= 4 && x <= 12 && Math.abs(y - 7.5) <= (13 - x) * 0.72 ? "b" : null)))) });
+
+// ---------- share: three nodes joined by lines ----------
+{ const nodes = [[11.5, 3], [4, 7.5], [11.5, 12]];
+  const lines = paint((x, y) => (seg(x, y, 4, 7.5, 11.5, 3) <= 0.5 || seg(x, y, 4, 7.5, 11.5, 12) <= 0.5 ? "o" : null));
+  const dots = outline(paint((x, y) => (nodes.some(([cx, cy]) => Math.hypot(x - cx, y - cy) <= 1.9) ? "b" : null)));
+  save({ name: "share", tags: ["send", "network", "social", "connect"], category: "actions", size: 16, colors: VIOLET, base: shade(over(lines, dots)) }); }
+
+// ---------- sliders: three tracks with knobs ----------
+{ const tracks = paint((x, y) => ([3, 8, 13].includes(y) && x >= 1 && x <= 14 ? "o" : null));
+  const knobs = outline(paint((x, y) => ([[10, 3], [5, 8], [9, 13]].some(([kx, ky]) => (x === kx || x === kx + 1) && Math.abs(y - ky) <= 1) ? "b" : null)));
+  save({ name: "sliders", tags: ["settings", "adjust", "controls", "filters", "tune"], category: "interface", size: 16, colors: ORANGE, base: shade(over(tracks, knobs)) }); }
+
+// ---------- sun (face): rays as solid blocks with no outline (outlined rays turned into scattered crosses) ----------
+{ const core = outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 3.9 ? "b" : null)));
+  const rays = paint((x, y) => { const s = ((x === 7 || x === 8) && (y <= 1 || y >= 14)) || ((y === 7 || y === 8) && (x <= 1 || x >= 14));
+    const d = [[2, 2], [3, 2], [2, 3], [12, 2], [13, 2], [13, 3], [2, 12], [2, 13], [3, 13], [13, 12], [13, 13], [12, 13]].some(([a, c]) => a === x && c === y);
+    return s || d ? "a" : null; });
+  faced({ name: "sun", tags: ["light mode", "day", "weather", "brightness"], category: "nature", size: 16, colors: { ...YELLOW, a: "#FF9F1C" },
+    base: shade(setCells(setCells(over(rays, core), [[6, 6], [6, 7], [9, 6], [9, 7]], "e"), [[5, 8], [10, 8]], "p")) }, 3200); }
+
+// ---------- tablet (face on the screen) ----------
+faced({ name: "tablet", tags: ["ipad", "device", "screen", "mobile"], category: "devices", size: 16,
+  colors: { o: "#1F2937", b: "#5B6B82", h: "#8796AD", s: "#3F4A5C", w: "#CFE8FF", k: "#1F2937", e: "#1F2937", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    "..oooooooooooo..",
+    "..obbbbbbbbbbo..",
+    "..obwwwwwwwwbo..",
+    "..obwwwwwwwwbo..",
+    "..obwwewwewwbo..",
+    "..obwwewwewwbo..",
+    "..obwpwwwwpwbo..",
+    "..obwwwwwwwwbo..",
+    "..obwwwwwwwwbo..",
+    "..obwwwwwwwwbo..",
+    "..obwwwwwwwwbo..",
+    "..obbbbbbbbbbo..",
+    "..obbbbkkbbbbo..",
+    "..oooooooooooo..",
+    "................",
+  ]) }, 3300);
+
+// ---------- tag (face) ----------
+{ const tag = outline(paint((x, y) => { if (x === 4 && (y === 7 || y === 8)) return null; // hole
+    if (x >= 6 && x <= 13 && y >= 3 && y <= 12) return "b"; if (x >= 1 && x <= 5 && Math.abs(y - 7.5) <= 4.5 * (x - 1) / 5 + 0.5) return "b"; return null; }));
+  faced({ name: "tag", tags: ["price", "label", "sale", "category"], category: "commerce", size: 16, colors: { ...ORANGE, e: "#4A2A00", p: "#FFB3A0" },
+    base: shade(setCells(setCells(tag, [[8, 6], [8, 7], [11, 6], [11, 7]], "e"), [[7, 8], [12, 8]], "p")) }, 3000); }
+
+// ---------- thumbs-up / thumbs-down ----------
+{ const up = [
+    "................",
+    "......oo........",
+    ".....obbo.......",
+    ".....obbo.......",
+    "....obbbo.......",
+    "...obbbboooooo..",
+    "oooobbbbbbbbbbo.",
+    "oaaobbbbbbbbbbo.",
+    "oaaobbbbbbbbbbo.",
+    "oaaobbbbbbbbbbo.",
+    "oaaobbbbbbbbbbo.",
+    "oaaobbbbbbbbbbo.",
+    "oaaobbbbbbbbbbo.",
+    "oaaobbbbbbbbbo..",
+    "ooooooooooooo...",
+    "................",
+  ];
+  const fingers = (rs, ys) => setCells(rs, ys.flatMap((y) => [9, 10, 11, 12, 13].map((x) => [x, y])), "s");
+  const HAND = { ...YELLOW, a: "#3B82F6" };
+  save({ name: "thumbs-up", tags: ["like", "approve", "good", "yes"], category: "status", size: 16, colors: HAND, base: fingers(shade(up), [8, 10, 12]) });
+  save({ name: "thumbs-down", tags: ["dislike", "reject", "bad", "no"], category: "status", size: 16, colors: HAND, base: fingers(shade(flipY(up)), [3, 5, 7]) }); }
+
+// ---------- tv (face on the screen) ----------
+faced({ name: "tv", tags: ["television", "screen", "watch", "retro"], category: "media", size: 16,
+  colors: { o: "#2E1608", b: "#C77D45", h: "#E8B07D", s: "#8F5226", w: "#CFE8FF", k: "#2E1608", e: "#1E2A44", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    ".....o....o.....",
+    "......o..o......",
+    ".......oo.......",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obwwwwwwwwbbbo.",
+    ".obwwewwewwbkbo.",
+    ".obwwewwewwbbbo.",
+    ".obwpwwwwpwbkbo.",
+    ".obwwwwwwwwbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "..oo........oo..",
+    "................",
+    "................",
+  ]) }, 3300);
+
+// ---------- video (camcorder) ----------
+save({ name: "video", tags: ["camera", "record", "movie", "film"], category: "media", size: 16, colors: RED,
+  base: shade(outline(paint((x, y) => { if (x >= 2 && x <= 9 && y >= 5 && y <= 10) return "b"; if (x === 10 && (y === 7 || y === 8)) return "b";
+    if (x >= 11 && x <= 13 && Math.abs(y - 7.5) <= (x - 10) * 0.9 + 0.5) return "b"; return null; }))) });
+
+// ---------- volume: speaker with two waves ----------
+save({ name: "volume", tags: ["sound", "audio", "speaker", "loud"], category: "media", size: 16, colors: { ...BLUE, k: "#1D5FD1" },
+  base: over(shade(outline(paint(speaker))), paint((x, y) => { if (x < 10) return null; const d = Math.hypot(x - 7, y - 7.5); return Math.abs(d - 3.6) <= 0.5 || Math.abs(d - 6.3) <= 0.5 ? "k" : null; })) });
+
+// ---------- battery (face on the charge): charge in accent so mono tells it from the empty part ----------
+faced({ name: "battery", tags: ["power", "charge", "energy", "level"], category: "devices", size: 16,
+  colors: { o: "#0F3A2E", a: "#34D399", w: "#E6ECF5", k: "#7C889C", e: "#0F3A2E", p: "#FF9FB5" },
+  base: [
+    "................",
+    "................",
+    "................",
+    ".ooooooooooooo..",
+    ".oaaaaaaaawwwo..",
+    ".oaaaaaaaawwwooo",
+    ".oaaeaaeaawwwoko",
+    ".oaaeaaeaawwwoko",
+    ".oapaaaapawwwoko",
+    ".oaaaaaaaawwwoko",
+    ".oaaaaaaaawwwooo",
+    ".oaaaaaaaawwwo..",
+    ".ooooooooooooo..",
+    "................",
+    "................",
+    "................",
+  ] }, 3400);
+
+// ---------- bug (face): wide body, small head, eyes kept off the outline ----------
+{ const body = outline(paint((x, y) => (((x - 7.5) / 2.1) ** 2 + ((y - 3.8) / 1.3) ** 2 <= 1 ? "k" : ((x - 7.5) / 5.3) ** 2 + ((y - 9.6) / 4.5) ** 2 <= 1 ? "b" : null)));
+  const legs = [[2, 7], [1, 6], [1, 10], [0, 10], [2, 12], [1, 13], [13, 7], [14, 6], [14, 10], [15, 10], [13, 12], [14, 13], [6, 1], [5, 0], [9, 1], [10, 0]];
+  faced({ name: "bug", tags: ["debug", "error", "issue", "insect"], category: "development", size: 16,
+    colors: { o: "#0F3A2E", b: "#34D399", h: "#A7F3D0", s: "#10B981", k: "#0F3A2E", e: "#0F3A2E", p: "#FF9FB5" },
+    base: shade(setCells(setCells(setCells(body, legs, "o"), [[6, 9], [6, 10], [9, 9], [9, 10]], "e"), [[5, 11], [10, 11]], "p")) }, 3000); }
+
+// ---------- building ----------
+save({ name: "building", tags: ["office", "company", "city", "work"], category: "maps", size: 16,
+  colors: { o: "#1F2937", b: "#93A4C3", h: "#C9D4E8", s: "#6B7C9C", a: "#FFE38A", k: "#3B2F5C" },
+  base: shade([
+    "................",
+    "...oooooooooo...",
+    "...obbbbbbbbo...",
+    "...obaabbaabo...",
+    "...obaabbaabo...",
+    "...obbbbbbbbo...",
+    "...obaabbaabo...",
+    "...obaabbaabo...",
+    "...obbbbbbbbo...",
+    "...obaabbaabo...",
+    "...obaabbaabo...",
+    "...obbbbbbbbo...",
+    "...obbbkkbbbo...",
+    "...obbbkkbbbo...",
+    "...oooooooooo...",
+    "................",
+  ]) });
+
+// ---------- calculator ----------
+save({ name: "calculator", tags: ["math", "numbers", "finance", "compute"], category: "charts", size: 16,
+  colors: { ...SILVER, w: "#B7E4C7", k: "#1F2937", a: "#FF9F1C" },
+  base: shade([
+    "................",
+    "..oooooooooooo..",
+    "..obbbbbbbbbbo..",
+    "..obwwwwwwwwbo..",
+    "..obwwwwwwwwbo..",
+    "..obbbbbbbbbbo..",
+    "..obkkbkkbkkbo..",
+    "..obbbbbbbbbbo..",
+    "..obkkbkkbkkbo..",
+    "..obbbbbbbbbbo..",
+    "..obkkbkkbaabo..",
+    "..obbbbbbbbbbo..",
+    "..obkkbkkbaabo..",
+    "..obbbbbbbbbbo..",
+    "..oooooooooooo..",
+    "................",
+  ]) });
+
+// ---------- cast: screen with signal arcs in the lower-left corner ----------
+save({ name: "cast", tags: ["chromecast", "screen", "stream", "airplay"], category: "media", size: 16, colors: { ...BLUE, w: "#CFE8FF", k: "#1D5FD1" },
+  base: over(shade(outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 3 && y <= 11 && !(x <= 6 && y >= 8) ? "w" : null)))),
+    paint((x, y) => { const d = Math.hypot(x - 1.5, y - 13.5); return x >= 1 && y <= 14 && (d <= 1.2 || Math.abs(d - 3.4) <= 0.5 || Math.abs(d - 5.6) <= 0.5) ? "k" : null; })) });
+
+// ---------- checkbox ----------
+save({ name: "checkbox", tags: ["check", "done", "task", "todo", "select"], category: "interface", size: 16, colors: { ...GREEN, k: "#FFFFFF" },
+  base: setCells(shade(outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 2 && y <= 13 && !([2, 13].includes(x) && [2, 13].includes(y)) ? "b" : null)))),
+    [[4, 7], [5, 8], [6, 9], [7, 8], [8, 7], [9, 6], [10, 5], [4, 8], [5, 9], [6, 10], [7, 9], [8, 8], [9, 7], [10, 6], [11, 5]], "k") });
+
+// ---------- cloud-download / cloud-upload ----------
+{ const cloud = readIcon("cloud"); const plain = noFace(cloud.base);
+  const down = [[7, 5], [8, 5], [7, 6], [8, 6], [7, 7], [8, 7], [5, 8], [6, 8], [7, 8], [8, 8], [9, 8], [10, 8], [6, 9], [7, 9], [8, 9], [9, 9], [7, 10], [8, 10]];
+  const upArrow = down.map(([x, y]) => [x, 15 - y]);
+  save({ name: "cloud-download", tags: ["download", "sync", "save", "storage"], category: "actions", size: 16, colors: { ...cloud.colors, a: "#3B82F6" }, base: setCells(plain, down, "a") });
+  save({ name: "cloud-upload", tags: ["upload", "sync", "backup", "storage"], category: "actions", size: 16, colors: { ...cloud.colors, a: "#3B82F6" }, base: setCells(plain, upArrow, "a") }); }
+
+// ---------- compass ----------
+save({ name: "compass", tags: ["direction", "explore", "navigate", "north"], category: "maps", size: 16,
+  colors: { o: "#4A2A00", b: "#FFC531", h: "#FFF0A8", s: "#E09A00", w: "#FFFFFF", a: "#FF3B5C", k: "#7C889C" },
+  base: shade(outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5); if (d > 6.3) return null; if (d > 5.0) return "b";
+    const t = x - y, w = x + y - 15; if (Math.abs(w) <= 1.3 * (1 - Math.abs(t) / 9)) return t > 0 ? "a" : "k"; return "w"; }))) });

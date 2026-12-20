@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "sliders",
+  "tags": [
+    "settings",
+    "adjust",
+    "controls",
+    "filters",
+    "tune"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00"
+  },
+  "base": [
+    "................",
+    "..........oo....",
+    ".........ohbo...",
+    ".ooooooooohsooo.",
+    ".........obso...",
+    "..........oo....",
+    ".....oo.........",
+    "....ohbo........",
+    ".oooohsoooooooo.",
+    "....obso........",
+    ".....oo.........",
+    ".........oo.....",
+    "........ohbo....",
+    ".oooooooohsoooo.",
+    "........obso....",
+    ".........oo....."
+  ]
+}

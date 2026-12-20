@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cloud-download",
+  "tags": [
+    "download",
+    "sync",
+    "save",
+    "storage"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#1E3A5F",
+    "b": "#E6F4FF",
+    "h": "#FFFFFF",
+    "s": "#A8CFF0",
+    "e": "#1E3A5F",
+    "p": "#FF9FB5",
+    "a": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "......oooo......",
+    ".....ohhhbo.....",
+    "...oohbaabbooo..",
+    "..ohhbbaabbhhbo.",
+    ".ohbbbbaabbbbso.",
+    ".ohbbaaaaaabbso.",
+    ".ohbbbaaaabbbso.",
+    ".obbbbbaabbbbso.",
+    "..obssssssssso..",
+    "...oooooooooo...",
+    "................",
+    "................",
+    "................"
+  ]
+}

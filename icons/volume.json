@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "volume",
+  "tags": [
+    "sound",
+    "audio",
+    "speaker",
+    "loud"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "................",
+    ".......o..k.....",
+    "......oho..kk...",
+    ".....ohso...k...",
+    "..ooohbso.k..k..",
+    ".ohhhbbso.k..k..",
+    ".ohbbbbso..k.k..",
+    ".ohbbbbso..k.k..",
+    ".obssbbso.k..k..",
+    "..ooobbso.k..k..",
+    ".....obso...k...",
+    "......oso..kk...",
+    ".......o..k.....",
+    "................",
+    "................"
+  ]
+}

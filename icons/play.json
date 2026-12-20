@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "play",
+  "tags": [
+    "start",
+    "media",
+    "player",
+    "video"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "....oo..........",
+    "...ohbo.........",
+    "...ohbboo.......",
+    "...ohbbhbo......",
+    "...ohbbbbbo.....",
+    "...ohbbbbbboo...",
+    "...ohbbbbbbhbo..",
+    "...ohbbbbbbsso..",
+    "...ohbbbbbsoo...",
+    "...ohbbbbso.....",
+    "...ohbbsso......",
+    "...ohbsoo.......",
+    "...obso.........",
+    "....oo..........",
+    "................"
+  ]
+}

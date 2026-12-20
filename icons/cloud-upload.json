@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cloud-upload",
+  "tags": [
+    "upload",
+    "sync",
+    "backup",
+    "storage"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#1E3A5F",
+    "b": "#E6F4FF",
+    "h": "#FFFFFF",
+    "s": "#A8CFF0",
+    "e": "#1E3A5F",
+    "p": "#FF9FB5",
+    "a": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "......oooo......",
+    ".....ohhhbo.....",
+    "...oohbaabbooo..",
+    "..ohhbaaaabhhbo.",
+    ".ohbbaaaaaabbso.",
+    ".ohbbbbaabbbbso.",
+    ".ohbbbbaabbbbso.",
+    ".obbbbbaabbbbso.",
+    "..obssssssssso..",
+    "...oooooooooo...",
+    "................",
+    "................",
+    "................"
+  ]
+}

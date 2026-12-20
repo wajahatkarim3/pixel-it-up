@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tag",
+  "tags": [
+    "price",
+    "label",
+    "sale",
+    "category"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00",
+    "e": "#4A2A00",
+    "p": "#FFB3A0"
+  },
+  "base": [
+    "................",
+    "................",
+    "......oooooooo..",
+    ".....ohhhhhhhbo.",
+    "....ohbbbbbbbso.",
+    "...ohbbbbbbbbso.",
+    ".oohsbbbebbebso.",
+    "ohhsohbbebbebso.",
+    "obssohbpbbbbpso.",
+    ".oobhbbbbbbbbso.",
+    "...obbbbbbbbbso.",
+    "....obbbbbbbbso.",
+    ".....obssssssso.",
+    "......oooooooo..",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".oohsbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

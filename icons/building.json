@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "building",
+  "tags": [
+    "office",
+    "company",
+    "city",
+    "work"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#93A4C3",
+    "h": "#C9D4E8",
+    "s": "#6B7C9C",
+    "a": "#FFE38A",
+    "k": "#3B2F5C"
+  },
+  "base": [
+    "................",
+    "...oooooooooo...",
+    "...ohhhhhhhbo...",
+    "...ohaabbaaso...",
+    "...ohaabbaaso...",
+    "...ohbbbbbbso...",
+    "...ohaabbaaso...",
+    "...ohaabbaaso...",
+    "...ohbbbbbbso...",
+    "...ohaabbaaso...",
+    "...ohaabbaaso...",
+    "...ohbbbbbbso...",
+    "...ohbbkkbbso...",
+    "...obsskkssso...",
+    "...oooooooooo...",
+    "................"
+  ]
+}
