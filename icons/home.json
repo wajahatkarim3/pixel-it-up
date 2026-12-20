@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "home",
+  "tags": [
+    "house",
+    "start",
+    "main",
+    "dashboard"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "a": "#FF6B4A",
+    "b": "#FFE3B8",
+    "h": "#FFF6E5",
+    "s": "#F2C38B",
+    "k": "#9A4A22",
+    "e": "#3B1D14",
+    "p": "#FF9F8A"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    "......oaao......",
+    ".....oaaaao.....",
+    "....oaaaaaao....",
+    "...oaaaaaaaao...",
+    "..oaaaaaaaaaao..",
+    ".oooooooooooooo.",
+    "..ohbbbbbbbbso..",
+    "..ohbebbbbebso..",
+    "..ohbebbbbebso..",
+    "..ohpboooobpso..",
+    "..ohbboaaobbso..",
+    "..ohbboakobbso..",
+    "..oooooooooooo..",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

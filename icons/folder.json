@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "folder",
+  "tags": [
+    "directory",
+    "files",
+    "documents"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#F5A623"
+  },
+  "base": [
+    "................",
+    "................",
+    ".ooooo..........",
+    ".oaaaao.........",
+    ".oaaaaaoooooooo.",
+    ".ohbbbbhhhhhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbpbbbbbbpbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3400],
+        ["blink", 120]
+      ]
+    }
+  }
+}

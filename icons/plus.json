@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "plus",
+  "tags": [
+    "add",
+    "new",
+    "create"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    ".....ohhhbo.....",
+    ".....ohbbso.....",
+    ".....ohbbso.....",
+    "..oooohbbsoooo..",
+    ".ohhhhbbbbhhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obsssbbbbsssso.",
+    "..oooohbbsoooo..",
+    ".....ohbbso.....",
+    ".....ohbbso.....",
+    ".....obssso.....",
+    "......oooo......",
+    "................"
+  ]
+}

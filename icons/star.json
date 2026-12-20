@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "star",
+  "tags": [
+    "favorite",
+    "rating",
+    "bookmark",
+    "like"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#5A3A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A"
+  },
+  "base": [
+    ".......oo.......",
+    "......ohbo......",
+    "......ohbo......",
+    ".....ohbbso.....",
+    "ooooohbbbbsooooo",
+    "ohhhbbbbbbbbbsso",
+    ".ohbbbbbbbbbbso.",
+    "..obbbebbebbso..",
+    "...obbebbebso...",
+    "...obpbbbbpso...",
+    "..obbbbbbbbsso..",
+    "..obbbboobbbso..",
+    ".obbbso..obbbso.",
+    ".obbso....obbso.",
+    ".oooo......oooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..obbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 2900],
+        ["blink", 120]
+      ]
+    }
+  }
+}

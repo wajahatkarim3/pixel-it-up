@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cloud",
+  "tags": [
+    "weather",
+    "storage",
+    "sync",
+    "sky"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#1E3A5F",
+    "b": "#E6F4FF",
+    "h": "#FFFFFF",
+    "s": "#A8CFF0",
+    "e": "#1E3A5F",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "......oooo......",
+    ".....ohhhbo.....",
+    "...oohbbbbbooo..",
+    "..ohhbbbbbbhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".obbpbbbbbbpbso.",
+    "..obssssssssso..",
+    "...oooooooooo...",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3500],
+        ["blink", 120]
+      ]
+    }
+  }
+}

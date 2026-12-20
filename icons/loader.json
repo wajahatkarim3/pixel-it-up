@@ -7,7 +7,7 @@
     "wait",
     "progress"
   ],
-  "category": "status",
+  "category": "interface",
   "size": 16,
   "colors": {
     "o": "#FF3B5C",

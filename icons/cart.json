@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cart",
+  "tags": [
+    "shopping",
+    "buy",
+    "basket",
+    "checkout",
+    "store"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00"
+  },
+  "base": [
+    "................",
+    ".ooo............",
+    "...o............",
+    "...oooooooooooo.",
+    "...ohhhhhhhhhbo.",
+    "...obbbbbbbbbso.",
+    "....ohbbbbbbbso.",
+    "....obsssssssso.",
+    ".....oooooooooo.",
+    ".....o..........",
+    ".....oooooooooo.",
+    "................",
+    "......oo....oo..",
+    "......oo....oo..",
+    "................",
+    "................"
+  ]
+}

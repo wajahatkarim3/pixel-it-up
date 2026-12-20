@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "camera",
+  "tags": [
+    "photo",
+    "picture",
+    "snapshot",
+    "capture"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#1F1A2E",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C",
+    "w": "#CFE8FF",
+    "k": "#1F1A2E",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    "................",
+    "...oooo.........",
+    "...oaao.....oo..",
+    ".oooooooooooooo.",
+    ".ohhhsoooohhhbo.",
+    ".ohbsowwwwobaso.",
+    ".ohsohwwwwwohso.",
+    ".ohsowwkkwwohso.",
+    ".ohsowwkkwwohso.",
+    ".ohsowwwwwwohso.",
+    ".ohbbowwwwohbso.",
+    ".obsssoooohssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

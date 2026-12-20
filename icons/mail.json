@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "mail",
+  "tags": [
+    "email",
+    "envelope",
+    "message",
+    "inbox"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "b": "#E8EEF9",
+    "h": "#FFFFFF",
+    "s": "#B9C6DE",
+    "a": "#FF6B4A",
+    "e": "#1E2A44",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".ooaaaaaaaaaaoo.",
+    ".ohooaaaaaaooho.",
+    ".ohhbooaaoohhso.",
+    ".ohbbhboohhbbso.",
+    ".ohbbbbhhbbbbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbpbbbbbbpbso.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

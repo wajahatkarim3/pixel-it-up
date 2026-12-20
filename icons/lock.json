@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "lock",
+  "tags": [
+    "secure",
+    "private",
+    "password",
+    "locked"
+  ],
+  "category": "security",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A36",
+    "b": "#2DD4BF",
+    "h": "#99F6E4",
+    "s": "#0D9488",
+    "a": "#A9B4C6",
+    "k": "#0F3A36",
+    "e": "#0F3A36",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....oaaaaaao....",
+    "...oaaooooaao...",
+    "...oao....oao...",
+    "...oao....oao...",
+    "..oooooooooooo..",
+    "..ohhhhhhhhhbo..",
+    "..ohbebbbbebso..",
+    "..ohbebbbbebso..",
+    "..ohpbbbbbbpso..",
+    "..ohbbbkkbbbso..",
+    "..ohbbbkkbbbso..",
+    "..obssssssssso..",
+    "..oooooooooooo..",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 2900],
+        ["blink", 120]
+      ]
+    }
+  }
+}

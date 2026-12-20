@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "close",
+  "tags": [
+    "x",
+    "cancel",
+    "dismiss",
+    "remove"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45"
+  },
+  "base": [
+    "................",
+    "..oo........oo..",
+    ".ohbo......ohbo.",
+    ".obbbo....ohbso.",
+    "..obbbo..ohbso..",
+    "...obbboohbso...",
+    "....obbhhbso....",
+    ".....ohbbso.....",
+    ".....ohbbso.....",
+    "....ohbssbbo....",
+    "...ohbsoobbbo...",
+    "..ohbso..obbbo..",
+    ".ohbso....obbbo.",
+    ".obso......obso.",
+    "..oo........oo..",
+    "................"
+  ]
+}

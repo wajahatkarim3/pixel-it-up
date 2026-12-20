@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "chat",
+  "tags": [
+    "message",
+    "comment",
+    "bubble",
+    "talk"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "e": "#0B1730",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "..oooooooooooo..",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbpbbbbbbpbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obssbbssssssso.",
+    "..ooohsooooooo..",
+    "....ohso........",
+    "....oso.........",
+    "....oo..........",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

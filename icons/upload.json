@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "upload",
+  "tags": [
+    "send",
+    "import",
+    "arrow",
+    "put"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "w": "#E6ECF5",
+    "e": "#0B1730"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    "......ohbo......",
+    ".....ohbbbo.....",
+    "....ohebbeso....",
+    "...oooohsoooo...",
+    "......ohso......",
+    "......ohso......",
+    "......obso......",
+    "......oooo......",
+    "ooo..........ooo",
+    "owo..........owo",
+    "owoooooooooooowo",
+    "owwwwwwwwwwwwwso",
+    "oooooooooooooooo",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "4": "....ohhbbbso...."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}
