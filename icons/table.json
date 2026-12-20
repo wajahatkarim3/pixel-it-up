@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "table",
+  "tags": [
+    "spreadsheet",
+    "grid",
+    "data",
+    "rows"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#E6F4FF",
+    "a": "#3B82F6"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaaaaaaaaaaaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    ".obbbobbbbobbbo.",
+    ".obbbobbbbobbbo.",
+    ".oooooooooooooo.",
+    ".obbbobbbbobbbo.",
+    ".obbbobbbbobbbo.",
+    ".oooooooooooooo.",
+    ".obbbobbbbobbbo.",
+    ".obbbobbbbobbbo.",
+    ".oooooooooooooo.",
+    "................"
+  ]
+}

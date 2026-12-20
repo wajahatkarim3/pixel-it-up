@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "server",
+  "tags": [
+    "hosting",
+    "backend",
+    "rack",
+    "cloud"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#111827",
+    "b": "#5B6B82",
+    "k": "#1F2937",
+    "a": "#34D399"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".obkkkkbbbbbabo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    ".obkkkkbbbbbabo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    ".obkkkkbbbbbabo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................"
+  ]
+}

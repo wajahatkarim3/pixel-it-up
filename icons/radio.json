@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "radio",
+  "tags": [
+    "music",
+    "fm",
+    "broadcast",
+    "podcast"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FF6B4A",
+    "h": "#FFC2B0",
+    "s": "#E0472A",
+    "k": "#3B1D14",
+    "w": "#FFF6E5"
+  },
+  "base": [
+    "................",
+    "............o...",
+    "...........o....",
+    "..........o.....",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohkbkbbbwwwwso.",
+    ".ohbkbkbbwwwwso.",
+    ".ohkbkbbbbbbbso.",
+    ".ohbkbkbbbkbkso.",
+    ".ohkbkbbbbbbbso.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "..oo........oo..",
+    "................",
+    "................"
+  ]
+}

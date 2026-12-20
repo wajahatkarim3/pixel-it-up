@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "film",
+  "tags": [
+    "movie",
+    "video",
+    "cinema",
+    "reel"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "a": "#3F4A5C",
+    "w": "#FFFFFF",
+    "b": "#7CC4FA"
+  },
+  "base": [
+    "................",
+    "..oooooooooooo..",
+    "..oawabbbbawao..",
+    "..oaaabbbbaaao..",
+    "..oawabbbbawao..",
+    "..oaaabbbbaaao..",
+    "..oawabbbbawao..",
+    "..oaaaaaaaaaao..",
+    "..oawabbbbawao..",
+    "..oaaabbbbaaao..",
+    "..oawabbbbawao..",
+    "..oaaabbbbaaao..",
+    "..oawabbbbawao..",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ]
+}

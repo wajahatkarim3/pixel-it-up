@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "money",
+  "tags": [
+    "cash",
+    "bill",
+    "payment",
+    "banknote"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "a": "#34D399",
+    "k": "#0F7A55",
+    "w": "#D2F7DF",
+    "e": "#0F3A2E",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaaaaaaaaaaaao.",
+    ".oakaawwwwaaaao.",
+    ".oaaawwwwwwaaao.",
+    ".oaaawewwewaaao.",
+    ".oaaawewwewaaao.",
+    ".oaaapwwwwpaaao.",
+    ".oaaaawwwwaakao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".oaaawwwwwwaaao."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

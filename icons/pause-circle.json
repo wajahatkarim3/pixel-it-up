@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "pause-circle",
+  "tags": [
+    "hold",
+    "media",
+    "player"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbkkbbkkbbo..",
+    ".ohbbkkbbkkbbbo.",
+    ".ohbbkkbbkkbbso.",
+    ".ohbbkkbbkkbbso.",
+    ".ohbbkkbbkkbbso.",
+    ".ohbbkkbbkkbbso.",
+    ".obbbkkbbkkbbso.",
+    "..obbkkbbkkbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

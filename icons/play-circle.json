@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "play-circle",
+  "tags": [
+    "start",
+    "video",
+    "media",
+    "player"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbkkbbbbbbo..",
+    ".ohbbkkkbbbbbbo.",
+    ".ohbbkkkkbbbbso.",
+    ".ohbbkkkkkkbbso.",
+    ".ohbbkkkkkkbbso.",
+    ".ohbbkkkkbbbbso.",
+    ".obbbkkkbbbbbso.",
+    "..obbkkbbbbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

@@ -1654,3 +1654,191 @@ save({ name: "headphones", tags: ["audio", "music", "listen", "support"], catego
   const tags = { "arrow-right-circle": ["next", "forward", "go"], "arrow-down-circle": ["download", "down", "scroll"], "arrow-left-circle": ["back", "previous", "return"], "arrow-up-circle": ["up", "upload", "top"] };
   for (const [name, cells] of Object.entries(dirs)) save({ name, tags: tags[name], category: "arrows", size: 16, colors: { ...GREEN, k: "#FFFFFF" },
     base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), cells, "k") }); }
+
+// ======================= batch 8 (2026-12-20) =======================
+const discWith = (colors, cells) => setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), cells, "k");
+
+// ---------- shuffle: 2px strokes, no outline ----------
+save({ name: "shuffle", tags: ["random", "mix", "music", "order"], category: "arrows", size: 16, colors: { a: "#34D399", k: "#10B981" },
+  base: paint((x, y) => { const line = seg(x, y, 1, 4, 4, 4) <= 0.6 || seg(x, y, 4, 4, 10, 11) <= 0.7 || seg(x, y, 10, 11, 12, 11) <= 0.6 || seg(x, y, 1, 11, 4, 11) <= 0.6 || seg(x, y, 4, 11, 10, 4) <= 0.7 || seg(x, y, 10, 4, 12, 4) <= 0.6;
+    const head = x >= 12 && x <= 14 && (Math.abs(y - 4) <= (14.6 - x) * 0.9 || Math.abs(y - 11) <= (14.6 - x) * 0.9);
+    if (!line && !head) return null; return x + y > 15 ? "k" : "a"; }) });
+
+// ---------- minimize: four inward corners ----------
+save({ name: "minimize", tags: ["exit fullscreen", "shrink", "collapse"], category: "arrows", size: 16, colors: BLUE,
+  base: shade(outline(stroke(cellsOf([[range(2, 5), 5], [5, range(2, 5)], [range(10, 13), 5], [10, range(2, 5)], [range(2, 5), 10], [5, range(10, 13)], [range(10, 13), 10], [10, range(10, 13)]])))) });
+
+// ---------- play-circle / pause-circle / stop-circle ----------
+{ const C = { ...BLUE, k: "#FFFFFF" };
+  save({ name: "play-circle", tags: ["start", "video", "media", "player"], category: "media", size: 16, colors: C,
+    base: discWith(C, range(5, 10).flatMap((x) => range(0, 15).filter((y) => Math.abs(y - 7.5) <= (11 - x) * 0.7).map((y) => [x, y]))) });
+  save({ name: "pause-circle", tags: ["hold", "media", "player"], category: "media", size: 16, colors: C, base: discWith(C, cellsOf([[[5, 6], range(4, 11)], [[9, 10], range(4, 11)]])) });
+  save({ name: "stop-circle", tags: ["end", "media", "player", "halt"], category: "media", size: 16, colors: C, base: discWith(C, cellsOf([[range(5, 10), range(5, 10)]])) }); }
+
+// ---------- film ----------
+{ const hole = "..oawabbbbawao..", plain = "..oaaabbbbaaao..", sep = "..oaaaaaaaaaao..", edge = "..oooooooooooo..";
+  save({ name: "film", tags: ["movie", "video", "cinema", "reel"], category: "media", size: 16, colors: { o: "#1F2937", a: "#3F4A5C", w: "#FFFFFF", b: "#7CC4FA" },
+    base: ["................", edge, hole, plain, hole, plain, hole, sep, hole, plain, hole, plain, hole, edge, "................", "................"] }); }
+
+// ---------- radio ----------
+save({ name: "radio", tags: ["music", "fm", "broadcast", "podcast"], category: "media", size: 16,
+  colors: { o: "#3B1D14", b: "#FF6B4A", h: "#FFC2B0", s: "#E0472A", k: "#3B1D14", w: "#FFF6E5" },
+  base: shade([
+    "................",
+    "............o...",
+    "...........o....",
+    "..........o.....",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obkbkbbbwwwwbo.",
+    ".obbkbkbbwwwwbo.",
+    ".obkbkbbbbbbbbo.",
+    ".obbkbkbbbkbkbo.",
+    ".obkbkbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "..oo........oo..",
+    "................",
+    "................",
+  ]) });
+
+// ---------- table ----------
+save({ name: "table", tags: ["spreadsheet", "grid", "data", "rows"], category: "interface", size: 16, colors: { o: "#13233F", b: "#E6F4FF", a: "#3B82F6" },
+  base: [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaaaaaaaaaaaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    ".obbbobbbbobbbo.",
+    ".obbbobbbbobbbo.",
+    ".oooooooooooooo.",
+    ".obbbobbbbobbbo.",
+    ".obbbobbbbobbbo.",
+    ".oooooooooooooo.",
+    ".obbbobbbbobbbo.",
+    ".obbbobbbbobbbo.",
+    ".oooooooooooooo.",
+    "................",
+  ] });
+
+// ---------- server ----------
+{ const unit = ".obkkkkbbbbbabo.", body = ".obbbbbbbbbbbbo.", line = ".oooooooooooooo.";
+  save({ name: "server", tags: ["hosting", "backend", "rack", "cloud"], category: "devices", size: 16,
+    colors: { o: "#111827", b: "#5B6B82", k: "#1F2937", a: "#34D399" },
+    base: ["................", "................", line, unit, body, line, unit, body, line, unit, body, line, "................", "................", "................", "................"].map((r, i, all) => all[(i + 15) % 16]) }); }
+
+// ---------- wifi-off ----------
+{ const w = readIcon("wifi"); save({ name: "wifi-off", tags: ["offline", "no internet", "disconnected", "network"], category: "devices", size: 16, colors: w.colors, base: slashed(w.base) }); }
+
+// ---------- bluetooth: blue disc with the white rune ----------
+save({ name: "bluetooth", tags: ["wireless", "connect", "pair", "device"], category: "devices", size: 16, colors: { ...BLUE, k: "#FFFFFF" },
+  base: discWith(BLUE, paint((x, y) => (seg(x, y, 7, 2, 7, 13) <= 0.5 || seg(x, y, 7, 2, 10, 5) <= 0.5 || seg(x, y, 10, 5, 4, 10) <= 0.5 || seg(x, y, 7, 13, 10, 10) <= 0.5 || seg(x, y, 10, 10, 4, 5) <= 0.5 ? "k" : null))
+    .flatMap((r, y) => [...r].map((c, x) => (c === "k" ? [x, y] : null)).filter(Boolean))) });
+
+// ---------- usb (face) ----------
+faced({ name: "usb", tags: ["plug", "cable", "connector", "port"], category: "devices", size: 16,
+  colors: { ...VIOLET, w: "#C9D2DF", k: "#1F2937" },
+  base: shade([
+    "................",
+    "....oooooooo....",
+    "....owwwwwwo....",
+    "....owkwwkwo....",
+    "....owwwwwwo....",
+    "...oooooooooo...",
+    "...obbbbbbbbo...",
+    "...obbebbebbo...",
+    "...obbebbebbo...",
+    "...obpbbbbpbo...",
+    "...oobbbbbboo...",
+    ".....obbbbo.....",
+    "......obbo......",
+    ".......oo.......",
+    ".......oo.......",
+    "................",
+  ]) }, 3000);
+
+// ---------- money (banknote, face in the medallion): body in accent so mono keeps the medallion ----------
+faced({ name: "money", tags: ["cash", "bill", "payment", "banknote"], category: "commerce", size: 16,
+  colors: { o: "#0F3A2E", a: "#34D399", k: "#0F7A55", w: "#D2F7DF", e: "#0F3A2E", p: "#FF9FB5" },
+  base: [
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaaaaaaaaaaaao.",
+    ".oakaawwwwaaaao.",
+    ".oaaawwwwwwaaao.",
+    ".oaaawewwewaaao.",
+    ".oaaawewwewaaao.",
+    ".oaaapwwwwpaaao.",
+    ".oaaaawwwwaakao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................",
+  ] }, 3100);
+
+// ---------- wind: 1px curls, no outline ----------
+save({ name: "wind", tags: ["air", "breeze", "weather", "blow"], category: "nature", size: 16, colors: { k: "#3B82F6" },
+  base: [
+    "................",
+    "................",
+    "...........kk...",
+    "..........k..k..",
+    ".............k..",
+    ".kkkkkkkkkkkk...",
+    "................",
+    "................",
+    "kkkkkkkkkkkkk...",
+    ".............k..",
+    ".............k..",
+    ".kkkkkkk..k..k..",
+    "...........kk...",
+    "................",
+    "................",
+    "................",
+  ] });
+
+// ---------- thermometer (face on the bulb): hand-drawn bulb (a round bulb jagged into an arrow tip) ----------
+faced({ name: "thermometer", tags: ["temperature", "weather", "heat", "fever"], category: "nature", size: 16,
+  colors: { o: "#5A0F1E", a: "#FF3B5C", w: "#FFFFFF", e: "#2A0A12", p: "#FFC2CF" },
+  base: [
+    "................",
+    "......oooo......",
+    ".....owwwwoo....",
+    ".....owwwwo.....",
+    ".....owwwwoo....",
+    ".....owaawo.....",
+    ".....owaawoo....",
+    ".....owaawo.....",
+    ".....owaawo.....",
+    ".....owaawo.....",
+    "....oaaaaaao....",
+    "...oaaeaaeaao...",
+    "...oaaeaaeaao...",
+    "....oaaaaaao....",
+    ".....oooooo.....",
+    "................",
+  ] }, 3000);
+
+// ---------- folder-plus / folder-minus ----------
+{ const f = readIcon("folder"); const plain = noFace(f.base);
+  const plus = cellsOf([[[7, 8], range(5, 10)], [range(5, 10), [7, 8]]]), minus = cellsOf([[range(5, 10), [7, 8]]]);
+  save({ name: "folder-plus", tags: ["new folder", "add", "create", "directory"], category: "files", size: 16, colors: { ...f.colors, k: "#FFFFFF" }, base: setCells(plain, plus, "k") });
+  save({ name: "folder-minus", tags: ["remove folder", "delete", "directory"], category: "files", size: 16, colors: { ...f.colors, k: "#FFFFFF" }, base: setCells(plain, minus, "k") }); }
+
+// ---------- brush ----------
+save({ name: "brush", tags: ["paint", "draw", "art", "design"], category: "design", size: 16,
+  colors: { o: "#2A1A08", b: "#FF3B5C", h: "#FFB3C1", s: "#D61F45", w: "#A9B4C6", a: "#C77D45" },
+  base: shade(outline(paint((x, y) => { const d = x + y - 15, t = x - y;
+    if (t < -11 || t > 11 || Math.abs(d) > 1) return null;
+    if (t <= -10) return d === 0 ? "b" : null; if (t <= -5) return "b"; if (t <= -2) return "w"; return "a"; }))) });
+
+// ---------- text (T) / italic ----------
+save({ name: "text", tags: ["type", "font", "typography", "letter"], category: "design", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => ((x >= 2 && x <= 13 && y >= 2 && y <= 4) || (x >= 6 && x <= 9 && y >= 5 && y <= 13) ? "b" : null)))) });
+save({ name: "italic", tags: ["slant", "font", "format", "text"], category: "design", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => ((y === 2 && x >= 6 && x <= 12) || (y === 13 && x >= 3 && x <= 9) || seg(x, y, 9.5, 2, 5.5, 13) <= 0.6 ? "b" : null)))) });

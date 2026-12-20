@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "thermometer",
+  "tags": [
+    "temperature",
+    "weather",
+    "heat",
+    "fever"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "a": "#FF3B5C",
+    "w": "#FFFFFF",
+    "e": "#2A0A12",
+    "p": "#FFC2CF"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    ".....owwwwoo....",
+    ".....owwwwo.....",
+    ".....owwwwoo....",
+    ".....owaawo.....",
+    ".....owaawoo....",
+    ".....owaawo.....",
+    ".....owaawo.....",
+    ".....owaawo.....",
+    "....oaaaaaao....",
+    "...oaaeaaeaao...",
+    "...oaaeaaeaao...",
+    "....oaaaaaao....",
+    ".....oooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "11": "...oaaaaaaaao..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

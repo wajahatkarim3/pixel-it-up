@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "wifi-off",
+  "tags": [
+    "offline",
+    "no internet",
+    "disconnected",
+    "network"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "a": "#8C73F0",
+    "b": "#E4DFF5",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8"
+  },
+  "base": [
+    ".o..............",
+    ".oo..oooooo.....",
+    "..oo.aaaaaaoo...",
+    "..ooo.oooooaao..",
+    ".oaaoo.....oaao.",
+    ".ooo.oo.....ooo.",
+    "......oo.o......",
+    "....ooaoo.oo....",
+    "...oaaoooo.ao...",
+    "...ooo...oo.o...",
+    "..........oo....",
+    "......oooo.oo...",
+    "......ohao..oo..",
+    "......oaso...oo.",
+    "......oooo....o.",
+    "................"
+  ]
+}

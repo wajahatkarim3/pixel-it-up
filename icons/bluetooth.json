@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bluetooth",
+  "tags": [
+    "wireless",
+    "connect",
+    "pair",
+    "device"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhkhhbo....",
+    "...ohbbkkbbbo...",
+    "..ohbbbkbkbbbo..",
+    ".ohbkbbkbbkbbbo.",
+    ".ohbbkbkbkbbbso.",
+    ".ohbbbkkkbbbbso.",
+    ".ohbbbkkkbbbbso.",
+    ".ohbbkbkbkbbbso.",
+    ".obbkbbkbbkbbso.",
+    "..obbbbkbkbbso..",
+    "...obbbkkbbso...",
+    "....obskssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

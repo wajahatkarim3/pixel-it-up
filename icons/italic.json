@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "italic",
+  "tags": [
+    "slant",
+    "font",
+    "format",
+    "text"
+  ],
+  "category": "design",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "......ooooooo...",
+    ".....ohbbhbbso..",
+    "......ooobooo...",
+    "........obo.....",
+    ".......ohso.....",
+    ".......obo......",
+    ".......oso......",
+    "......oho.......",
+    "......obo.......",
+    ".....ohso.......",
+    ".....obo........",
+    "...ooobooo......",
+    "..ohbbsbbso.....",
+    "...ooooooo......",
+    "................"
+  ]
+}

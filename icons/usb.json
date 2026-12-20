@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "usb",
+  "tags": [
+    "plug",
+    "cable",
+    "connector",
+    "port"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5",
+    "w": "#C9D2DF",
+    "k": "#1F2937"
+  },
+  "base": [
+    "................",
+    "....oooooooo....",
+    "....owwwwwwo....",
+    "....owkwwkwo....",
+    "....owwwwwwo....",
+    "...oooooooooo...",
+    "...ohhhhhhhbo...",
+    "...ohbebbebso...",
+    "...ohbebbebso...",
+    "...obpbbbbpso...",
+    "...oobbbbbsoo...",
+    ".....obbbso.....",
+    "......obso......",
+    ".......oo.......",
+    ".......oo.......",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}
