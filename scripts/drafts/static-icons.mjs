@@ -2719,3 +2719,40 @@ character("robot", ["bot", "ai", "machine", "android"], J, { w: "#C9D2DF", a: "#
   const base = shade(g); const blink = setCells(base, [[5, 6], [10, 6]], "b");
   save({ name: "ghost", tags: ["boo", "halloween", "spooky", "spirit"], category: J, size: 16, colors: { o: "#1F2937", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", k: "#1F2937" }, base,
     frames: { blink: { rows: diffRows(base, blink) } }, animations: { idle: { seq: [["base", 3200], BLINK] } } }); }
+
+// ======================= batch 18: emoji (2026-12-20) =======================
+// Yellow disc like smile; the face is the drawing, so features use always-on roles (k dark, a accent, w second accent).
+const emojiDisc = (pal = YELLOW) => shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null))));
+const emoji = (name, tags, colors, layers, { disc } = {}) => {
+  let g = emojiDisc(); for (const [role, cells] of layers) g = setCells(g, cells, role);
+  save({ name, tags, category: "emoji", size: 16, colors: { ...YELLOW, k: "#3A2200", ...colors }, base: disc ? disc(g) : g });
+};
+const SMILE = [[4, 9], [5, 10], [6, 11], [7, 11], [8, 11], [9, 11], [10, 10], [11, 9]];
+const EYES = [[5, 5], [5, 6], [10, 5], [10, 6]];
+emoji("happy", ["grin", "joy", "smile", "glad"], { a: "#FF3B5C", w: "#FF9A7A" },
+  [["k", [...EYES, ...cellsOf([[range(4, 11), 9], [[4, 11], 10], [range(5, 10), 11]])]], ["a", cellsOf([[range(5, 10), 10]])], ["w", [[3, 7], [12, 7]]]]);
+emoji("laugh", ["lol", "haha", "funny", "joy"], { a: "#FF3B5C", w: "#7CC4FA" },
+  [["k", [[4, 6], [5, 5], [6, 6], [9, 6], [10, 5], [11, 6], ...cellsOf([[range(4, 11), 8], [[4, 11], [9, 10]], [range(5, 10), 11]])]], ["a", cellsOf([[range(5, 10), [9, 10]]])], ["w", [[2, 7], [2, 8], [13, 7], [13, 8]]]]);
+emoji("heart-eyes", ["love", "crush", "adore", "smitten"], { a: "#FF3B5C" },
+  [["a", [[4, 4], [6, 4], [4, 5], [5, 5], [6, 5], [5, 6], [9, 4], [11, 4], [9, 5], [10, 5], [11, 5], [10, 6]]], ["k", SMILE]]);
+emoji("wink", ["flirt", "joke", "playful", "tease"], { a: "#FF3B5C" },
+  [["k", [[4, 6], [5, 6], [6, 6], [10, 5], [10, 6], ...SMILE]], ["a", [[8, 12], [9, 12]]]]);
+emoji("cool", ["sunglasses", "chill", "awesome", "confident"], { w: "#FFFFFF" },
+  [["k", [...cellsOf([[range(3, 6), [5, 6]], [range(9, 12), [5, 6]], [[7, 8], 5]]), [6, 10], [7, 10], [8, 10], [9, 10], [10, 9]]], ["w", [[4, 5], [10, 5]]]]);
+emoji("surprised", ["wow", "shock", "omg", "amazed"], { a: "#B91C3C" },
+  [["k", [[5, 4], [5, 5], [5, 6], [10, 4], [10, 5], [10, 6], [7, 9], [8, 9], [6, 10], [9, 10], [6, 11], [9, 11], [7, 12], [8, 12]]], ["a", cellsOf([[[7, 8], [10, 11]]])]]);
+emoji("sad", ["unhappy", "down", "upset", "frown"], {},
+  [["k", [[4, 4], [5, 4], [10, 4], [11, 4], [5, 6], [5, 7], [10, 6], [10, 7], [5, 11], [6, 10], [7, 10], [8, 10], [9, 10], [10, 11]]]]);
+emoji("cry", ["tears", "sob", "sad", "upset"], { a: "#3B82F6" },
+  [["k", [[5, 6], [6, 6], [9, 6], [10, 6], [5, 11], [6, 10], [7, 10], [8, 10], [9, 10], [10, 11]]], ["a", [[5, 7], [5, 8], [5, 9], [10, 7], [10, 8], [10, 9], [4, 10], [11, 10]]]]);
+emoji("angry", ["mad", "rage", "furious", "annoyed"], { b: "#FF6B4A", h: "#FFC2B0", s: "#E0472A", o: "#5A0F1E", k: "#3B0A0A" },
+  [["k", [[4, 4], [5, 4], [6, 5], [11, 4], [10, 4], [9, 5], [5, 6], [5, 7], [10, 6], [10, 7], [6, 10], [7, 10], [8, 10], [9, 10], [5, 11], [10, 11]]]]);
+emoji("sleepy", ["tired", "sleep", "zzz", "bored"], { a: "#3B82F6" },
+  [["k", [[4, 6], [5, 6], [6, 6], [9, 6], [10, 6], [11, 6], [7, 10], [8, 10]]], ["a", [[11, 0], [12, 0], [13, 0], [12, 1], [11, 2], [12, 2], [13, 2]]]]);
+emoji("thinking", ["hmm", "wonder", "consider", "idea"], { a: "#E09A00" },
+  [["k", [[5, 4], [5, 5], [10, 4], [10, 5], [9, 2], [10, 2], [6, 10], [7, 10], [8, 10]]]],
+  { disc: (g) => over(g, outline(setCells(rows(blank()), [[9, 12], [10, 12], [11, 12], [10, 13], [11, 13], [11, 11], [12, 11]], "a"))) });
+{ const hat = outline(setCells(paint((x, y) => (y <= 4 && Math.abs(x - 7.5) <= (y + 1) * 0.75 ? "a" : null)), cellsOf([[range(6, 9), 2]]), "w"));
+  emoji("party", ["celebrate", "birthday", "tada", "fun"], { a: "#8C73F0", w: "#FF3B5C" },
+    [["k", [[4, 7], [5, 6], [6, 7], [9, 7], [10, 6], [11, 7], ...SMILE]]],
+    { disc: (g) => setCells(setCells(over(g.map((r, y) => r), hat), [[1, 3], [14, 4], [1, 12], [14, 12]], "w"), [[2, 1], [13, 1], [0, 8], [15, 9]], "a") }); }

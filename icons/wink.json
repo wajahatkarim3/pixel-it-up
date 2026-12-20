@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "wink",
+  "tags": [
+    "flirt",
+    "joke",
+    "playful",
+    "tease"
+  ],
+  "category": "emoji",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "k": "#3A2200",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbbbbkbbbo.",
+    ".ohbkkkbbbkbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbkbbbbbbkbso.",
+    ".obbbkbbbbkbbso.",
+    "..obbbkkkkbbso..",
+    "...obbbbaabso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

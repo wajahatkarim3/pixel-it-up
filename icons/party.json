@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "party",
+  "tags": [
+    "celebrate",
+    "birthday",
+    "tada",
+    "fun"
+  ],
+  "category": "emoji",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "k": "#3A2200",
+    "a": "#8C73F0",
+    "w": "#FF3B5C"
+  },
+  "base": [
+    "......oaao......",
+    "..a..oaaaao..a..",
+    "....oowwwwoo....",
+    ".w.ooaaaaaaoo...",
+    "..ooaaaaaaaaoow.",
+    ".ohboooooooobbo.",
+    ".ohbbkbbbbkbbso.",
+    ".ohbkbkbbkbkbso.",
+    "aohbbbbbbbbbbso.",
+    ".ohbkbbbbbbkbsoa",
+    ".obbbkbbbbkbbso.",
+    "..obbbkkkkbbso..",
+    ".w.obbbbbbbso.w.",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

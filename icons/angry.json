@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "angry",
+  "tags": [
+    "mad",
+    "rage",
+    "furious",
+    "annoyed"
+  ],
+  "category": "emoji",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF6B4A",
+    "h": "#FFC2B0",
+    "s": "#E0472A",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "k": "#3B0A0A"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohkkbbbbkkbo..",
+    ".ohbbbkbbkbbbbo.",
+    ".ohbbkbbbbkbbso.",
+    ".ohbbkbbbbkbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obbbbkkkkbbbso.",
+    "..obbkbbbbkbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

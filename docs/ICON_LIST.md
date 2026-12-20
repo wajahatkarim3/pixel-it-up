@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **347** (bold). Left: 180.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **359** (bold). Left: 168.
 
 | Group | Icons |
 |---|---|
@@ -116,7 +116,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Emoji (12)
 
-happy, laugh, heart-eyes, wink, cool, surprised, sad, cry, angry, sleepy, party, thinking
+**happy**, **laugh**, **heart-eyes**, **wink**, **cool**, **surprised**, **sad**, **cry**, **angry**, **sleepy**, **party**, **thinking**
 
 ### Food & drink (13)
 

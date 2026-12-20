@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "happy",
+  "tags": [
+    "grin",
+    "joy",
+    "smile",
+    "glad"
+  ],
+  "category": "emoji",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "k": "#3A2200",
+    "a": "#FF3B5C",
+    "w": "#FF9A7A"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbkbbbbkbbbo.",
+    ".ohbbkbbbbkbbso.",
+    ".ohwbbbbbbbbwso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbkkkkkkkkbso.",
+    ".obbkaaaaaakbso.",
+    "..obbkkkkkkbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}
