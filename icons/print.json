@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "print",
+  "tags": [
+    "printer",
+    "paper",
+    "document",
+    "output"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C",
+    "w": "#FFFFFF",
+    "a": "#34D399",
+    "k": "#7C889C"
+  },
+  "base": [
+    "................",
+    "....oooooooo....",
+    "....owwwwwwo....",
+    "....owwwwwwo....",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbbbbbbbbaso.",
+    ".ohbssssssssbso.",
+    ".obsoooooooobso.",
+    ".oooowwwwwwoooo.",
+    "....owwwwwwo....",
+    "....owkkkkwo....",
+    "....owwwwwwo....",
+    "....owkkkwwo....",
+    "....oooooooo....",
+    "................"
+  ]
+}

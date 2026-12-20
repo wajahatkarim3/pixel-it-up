@@ -23,7 +23,7 @@ const save = (icon) => {
 const faced = (icon, idleMs = 3000) => save({ ...icon, frames: { blink: { rows: diffRows(icon.base, blinkOf(icon.base)) } }, animations: { idle: { seq: [["base", idleMs], BLINK] } } });
 
 // ---------- star (face) ----------
-faced({ name: "star", tags: ["favorite", "rating", "bookmark", "like"], category: "social", size: 16,
+faced({ name: "star", tags: ["favorite", "rating", "bookmark", "like"], category: "status", size: 16,
   colors: { o: "#5A3A00", b: "#FFC531", h: "#FFF0A8", s: "#E09A00", e: "#3A2200", p: "#FF9A7A" },
   base: [
     ".......oo.......",
@@ -45,7 +45,7 @@ faced({ name: "star", tags: ["favorite", "rating", "bookmark", "like"], category
   ] }, 2900);
 
 // ---------- home (face) ----------
-faced({ name: "home", tags: ["house", "start", "main", "dashboard"], category: "navigation", size: 16,
+faced({ name: "home", tags: ["house", "start", "main", "dashboard"], category: "interface", size: 16,
   colors: { o: "#3B1D14", a: "#FF6B4A", b: "#FFE3B8", h: "#FFF6E5", s: "#F2C38B", k: "#9A4A22", e: "#3B1D14", p: "#FF9F8A" },
   base: [
     "................",
@@ -408,3 +408,265 @@ save({ name: "edit", tags: ["pencil", "write", "change", "compose"], category: "
 const dl = readIcon("download");
 faced({ name: "upload", tags: ["send", "import", "arrow", "put"], category: "actions", size: 16,
   colors: dl.colors, base: shade([dl.base[0], ...dl.base.slice(1, 10).reverse(), ...dl.base.slice(10)]) }, 3200);
+
+// ======================= batch 2 (2026-12-20) =======================
+const VIOLET = { o: "#2B1F52", b: "#8C73F0", h: "#C9B8FF", s: "#6A4FD8", e: "#2B1F52", p: "#FF9FB5" };
+const ORANGE = { o: "#4A2A00", b: "#FF9F1C", h: "#FFD59A", s: "#E07B00" };
+const SILVER = { o: "#1F2937", b: "#A9B4C6", h: "#E3E9F2", s: "#7C889C" };
+/** distance from point to segment, for painting thick lines */
+const seg = (x, y, x0, y0, x1, y1) => { const dx = x1 - x0, dy = y1 - y0, t = Math.max(0, Math.min(1, ((x - x0) * dx + (y - y0) * dy) / (dx * dx + dy * dy))); return Math.hypot(x - x0 - t * dx, y - y0 - t * dy); };
+const setCells = (rs, cells, c) => { const g = parse(rs); for (const [x, y] of cells) g[y][x] = c; return rows(g); };
+
+// ---------- eye-off: the eye with a slash ----------
+{ const eye = readIcon("eye"); const g = parse(eye.base);
+  for (let x = 1; x <= 14; x++) { const y = x; g[y][x] = "o"; if (y - 1 >= 0) g[y - 1][x] = "o"; if (y - 2 >= 0 && x + 1 < N && g[y - 1][x + 1] !== ".") g[y - 1][x + 1] = g[y - 1][x + 1]; }
+  for (let x = 2; x <= 14; x++) { const y = x - 2; if (g[y][x] !== ".") g[y][x] = "."; }
+  save({ name: "eye-off", tags: ["hide", "hidden", "invisible", "password"], category: "actions", size: 16, colors: eye.colors, base: rows(g) }); }
+
+// ---------- filter (funnel) ----------
+save({ name: "filter", tags: ["funnel", "sort", "refine"], category: "actions", size: 16, colors: VIOLET,
+  base: shade([
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    "..obbbbbbbbbbo..",
+    "...obbbbbbbbo...",
+    "....obbbbbbo....",
+    ".....obbbbo.....",
+    "......obbo......",
+    "......obbo......",
+    "......obbo......",
+    "......obbo......",
+    "......oooo......",
+    "................",
+    "................",
+    "................",
+  ]).map((r) => r) });
+
+// ---------- gift (face) ----------
+faced({ name: "gift", tags: ["present", "reward", "birthday", "surprise"], category: "commerce", size: 16,
+  colors: { o: "#5A0F1E", b: "#FF3B5C", h: "#FFB3C1", s: "#D61F45", a: "#FFC531", e: "#2A0A12", p: "#FFC2CF" },
+  base: shade([
+    "................",
+    "...ooo....ooo...",
+    "..oaaao..oaaao..",
+    "...oaaaooaaao...",
+    ".oooooooooooooo.",
+    ".obbbbbaabbbbbo.",
+    ".oooooooooooooo.",
+    "..obbbbaabbbbo..",
+    "..obbebaabebbo..",
+    "..obbebaabebbo..",
+    "..obpbbaabbpbo..",
+    "..obbbbaabbbbo..",
+    "..obbbbaabbbbo..",
+    "..oooooooooooo..",
+    "................",
+    "................",
+  ]) }, 3000);
+
+// ---------- globe ----------
+save({ name: "globe", tags: ["world", "earth", "internet", "language", "web"], category: "maps", size: 16,
+  colors: { ...BLUE, a: "#34D399" },
+  base: shade(outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5); if (d > 6.3) return null;
+    const land = ((x - 5) ** 2) / 7 + ((y - 5) ** 2) / 3.5 < 1 || ((x - 9.5) ** 2) / 3 + ((y - 10) ** 2) / 5 < 1 || ((x - 11.5) ** 2) / 2.5 + ((y - 4.5) ** 2) / 1.2 < 1;
+    return land ? "a" : "b"; }))) });
+
+// ---------- key ----------
+save({ name: "key", tags: ["password", "access", "unlock", "auth"], category: "security", size: 16, colors: YELLOW,
+  base: shade(outline(paint((x, y) => { const d = Math.hypot(x - 4, y - 7.5);
+    if (d <= 3.6) return d <= 1.3 ? null : "b";
+    if (x >= 7 && x <= 14 && y >= 7 && y <= 8) return "b";
+    if ((x === 11 || x === 12 || x === 14) && y >= 9 && y <= 10) return "b";
+    return null; }))) });
+
+// ---------- link: two links, the second drawn over the first so its outline cuts through ----------
+{ const link = (uc) => outline(paint((x, y) => { const u = (x - y) / Math.SQRT2, v = (x + y - 15) / Math.SQRT2, du = Math.max(Math.abs(u - uc) - 1.7, 0), d = Math.hypot(du, v); return d <= 2.4 && d > 1.0 ? "b" : null; }));
+  const a = parse(link(-2.6)), b = parse(link(2.6));
+  save({ name: "link", tags: ["url", "chain", "connect", "hyperlink"], category: "actions", size: 16, colors: SILVER,
+    base: shade(rows(a.map((r, y) => r.map((c, x) => (b[y][x] !== "." ? b[y][x] : c))))) }); }
+
+// ---------- mic (face): pill capsule in a U holder ----------
+faced({ name: "mic", tags: ["microphone", "record", "voice", "audio"], category: "media", size: 16,
+  colors: { o: "#3B1D14", b: "#FF6B4A", h: "#FFC2B0", s: "#E0472A", e: "#3B1D14", p: "#FFD1C2" },
+  base: shade([
+    "................",
+    "......oooo......",
+    ".....obbbbo.....",
+    "....obbbbbbo....",
+    "....obebbebo....",
+    "....obebbebo....",
+    "..o.opbbbbpo.o..",
+    "..o.obbbbbbo.o..",
+    "..o..obbbbo..o..",
+    "...o..oooo..o...",
+    "....oo....oo....",
+    "......oooo......",
+    ".......oo.......",
+    ".......oo.......",
+    ".....oooooo.....",
+    "................",
+  ]) }, 3100);
+
+// ---------- phone (handset): one half drawn, mirrored across the anti-diagonal ----------
+{ const half = { 1: [2, 4], 2: [1, 5], 3: [1, 5], 4: [2, 4], 5: [2, 3], 6: [2, 3], 7: [2, 3], 8: [2, 4], 9: [3, 5], 10: [4, 6] };
+  const cells = []; for (const [y, [a, b]] of Object.entries(half)) for (let x = a; x <= b; x++) { cells.push([x, +y], [15 - +y, 15 - x]); }
+  save({ name: "phone", tags: ["call", "contact", "telephone", "ring"], category: "communication", size: 16, colors: GREEN,
+    base: shade(outline(setCells(rows(blank()), cells, "b"))) }); }
+
+// ---------- map-pin (face): round head with a white hole; the face sits in the hole ----------
+{ const pin = outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 5.5);
+    if (d <= 2.3) return "w";
+    return d <= 5.3 || (y >= 7 && y <= 14 && Math.abs(x - 7.5) <= (14.4 - y) * 0.6) ? "b" : null; }));
+  faced({ name: "map-pin", tags: ["location", "place", "marker", "address"], category: "maps", size: 16,
+    colors: { ...RED, w: "#FFFFFF", e: "#2A0A12", p: "#FFC2CF" },
+    base: shade(setCells(pin, [[6, 5], [6, 6], [9, 5], [9, 6]], "e")) }, 2800); }
+
+// ---------- print (printer) ----------
+save({ name: "print", tags: ["printer", "paper", "document", "output"], category: "devices", size: 16,
+  colors: { ...SILVER, w: "#FFFFFF", a: "#34D399", k: "#7C889C" },
+  base: shade([
+    "................",
+    "....oooooooo....",
+    "....owwwwwwo....",
+    "....owwwwwwo....",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbabo.",
+    ".obbbbbbbbbbbbo.",
+    ".obboooooooobbo.",
+    ".oooowwwwwwoooo.",
+    "....owwwwwwo....",
+    "....owkkkkwo....",
+    "....owwwwwwo....",
+    "....owkkkwwo....",
+    "....oooooooo....",
+    "................",
+  ]) });
+
+// ---------- rss: 1px arcs so the outlines keep a gap ----------
+save({ name: "rss", tags: ["feed", "blog", "subscribe", "news"], category: "communication", size: 16, colors: ORANGE,
+  base: shade(outline(paint((x, y) => { if (x < 2 || y > 13) return null; const d = Math.hypot(x - 2.5, y - 12.5);
+    if (d <= 1.6) return "b"; if (Math.abs(d - 5.5) <= 0.5) return "b"; if (Math.abs(d - 9.6) <= 0.5) return "b"; return null; }))) });
+
+// ---------- scissors: lying on their side (handles left), silver blades, red handles ----------
+save({ name: "scissors", tags: ["cut", "trim", "clip"], category: "actions", size: 16,
+  colors: { ...SILVER, a: "#FF3B5C", k: "#1F2937" },
+  base: shade(rot90(outline(paint((x, y) => {
+    for (const cx of [4.5, 10.5]) { const d = Math.hypot(x - cx, y - 12.2); if (d <= 2.2) return d <= 0.9 ? null : "a"; }
+    if ((x === 7 || x === 8) && y === 6) return "k";
+    if (seg(x, y, 3.2, 0.3, 9.6, 9.8) <= 0.85 || seg(x, y, 11.8, 0.3, 5.4, 9.8) <= 0.85) return "b";
+    return null; })))) });
+
+// ---------- zoom-in / zoom-out: search with a plus / minus in the glass ----------
+{ const s = readIcon("search"); const glass = s.base.map((r) => r.replace(/h/g, "w"));
+  const plus = [[4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [6, 4], [6, 5], [6, 7], [6, 8]];
+  save({ name: "zoom-in", tags: ["magnify", "enlarge", "plus", "bigger"], category: "actions", size: 16, colors: s.colors, base: setCells(glass, plus, "a") });
+  save({ name: "zoom-out", tags: ["magnify", "shrink", "minus", "smaller"], category: "actions", size: 16, colors: s.colors, base: setCells(glass, plus.slice(0, 5), "a") }); }
+
+// ---------- archive (face; the handle doubles as a mouth) ----------
+faced({ name: "archive", tags: ["box", "storage", "store", "backup"], category: "files", size: 16,
+  colors: { o: "#3B2410", b: "#E0A96D", h: "#F5D3A8", s: "#B97A3F", a: "#C98A4B", k: "#3B2410", e: "#3B2410", p: "#FF9F8A" },
+  base: shade([
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "..obbbbbbbbbbo..",
+    "..obbbbbbbbbbo..",
+    "..obbebbbbebbo..",
+    "..obbebbbbebbo..",
+    "..obpbbbbbbpbo..",
+    "..obbbkkkkbbbo..",
+    "..obbbbbbbbbbo..",
+    "..oooooooooooo..",
+    "................",
+    "................",
+    "................",
+  ]) }, 3300);
+
+// ---------- at (@): 2px strokes, no outline (an outlined @ turns into a target at 16 px). Accent + dark roles so mono stays visible ----------
+save({ name: "at", tags: ["email", "mention", "address", "handle"], category: "communication", size: 16,
+  colors: { a: "#3B82F6", k: "#1D4FB8" },
+  base: paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5), a = Math.atan2(y - 7.5, x - 7.5);
+    const ring = (d >= 5.1 && d <= 6.9 && !(a > 0.25 && a < 1.2)) || (d >= 1.2 && d <= 2.9);
+    const stem = x >= 10 && x <= 11 && y >= 5 && y <= 10;
+    const tail = y >= 9 && y <= 10 && x >= 10 && x <= 13;
+    if (!(ring || stem || tail)) return null;
+    return (x + y > 15 && (d > 4 || x >= 10)) ? "k" : "a"; }) });
+
+// ---------- bag (face) ----------
+faced({ name: "bag", tags: ["shopping", "buy", "purchase", "store"], category: "commerce", size: 16,
+  colors: { o: "#4A0F2A", b: "#FF6FA8", h: "#FFC2DA", s: "#E0478A", e: "#4A0F2A", p: "#FFD1E3" },
+  base: shade([
+    "................",
+    ".....oooooo.....",
+    "....oo....oo....",
+    "....o......o....",
+    "..oooooooooooo..",
+    "..obbbbbbbbbbo..",
+    "..obbbbbbbbbbo..",
+    "..obbebbbbebbo..",
+    "..obbebbbbebbo..",
+    "..obpbbbbbbpbo..",
+    "..obbbbbbbbbbo..",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+  ]) }, 3000);
+
+// ---------- code (</>) ----------
+{ const cells = [[4, 4], [3, 5], [2, 6], [1, 7], [1, 8], [2, 9], [3, 10], [4, 11]];
+  const all = [...cells, ...cells.map(([x, y]) => [15 - x, y])];
+  for (let y = 3; y <= 12; y++) all.push([9 - Math.round((y - 3) / 3), y]);
+  save({ name: "code", tags: ["developer", "brackets", "html", "programming"], category: "development", size: 16, colors: BLUE,
+    base: shade(outline(setCells(rows(blank()), all, "b"))) }); }
+
+// ---------- cpu (face) ----------
+faced({ name: "cpu", tags: ["chip", "processor", "hardware", "computer"], category: "devices", size: 16,
+  colors: { ...GREEN, e: "#0F3A2E", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    ".....o....o.....",
+    ".....o....o.....",
+    "..oooooooooooo..",
+    "..obbbbbbbbbbo..",
+    "ooobbbbbbbbbbooo",
+    "..obbbbbbbbbbo..",
+    "..obbebbbbebbo..",
+    "..obbebbbbebbo..",
+    "..obpbbbbbbpbo..",
+    "ooobbbbbbbbbbooo",
+    "..obbbbbbbbbbo..",
+    "..oooooooooooo..",
+    ".....o....o.....",
+    ".....o....o.....",
+    "................",
+  ]) }, 3200);
+
+// ---------- database (stacked cylinder, no face: the seams carry it) ----------
+save({ name: "database", tags: ["storage", "data", "server", "sql"], category: "devices", size: 16,
+  colors: { ...VIOLET, a: "#C9B8FF" },
+  base: shade([
+    "................",
+    "....oooooooo....",
+    "..ooaaaaaaaaoo..",
+    ".oaaaaaaaaaaaao.",
+    ".obbaaaaaaaabbo.",
+    ".obboooooooobbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".ooobbbbbbbbooo.",
+    ".obboooooooobbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    "..oobbbbbbbboo..",
+    "....oooooooo....",
+    "................",
+    "................",
+  ]) });
+

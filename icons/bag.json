@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bag",
+  "tags": [
+    "shopping",
+    "buy",
+    "purchase",
+    "store"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#4A0F2A",
+    "b": "#FF6FA8",
+    "h": "#FFC2DA",
+    "s": "#E0478A",
+    "e": "#4A0F2A",
+    "p": "#FFD1E3"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....oo....oo....",
+    "....o......o....",
+    "..oooooooooooo..",
+    "..ohhhhhhhhhbo..",
+    "..ohbbbbbbbbso..",
+    "..ohbebbbbebso..",
+    "..ohbebbbbebso..",
+    "..ohpbbbbbbpso..",
+    "..ohbbbbbbbbso..",
+    ".ohbbbbbbbbbbbo.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

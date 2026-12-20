@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "mic",
+  "tags": [
+    "microphone",
+    "record",
+    "voice",
+    "audio"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FF6B4A",
+    "h": "#FFC2B0",
+    "s": "#E0472A",
+    "e": "#3B1D14",
+    "p": "#FFD1C2"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    ".....ohhhbo.....",
+    "....ohbbbbbo....",
+    "....ohebbeso....",
+    "....ohebbeso....",
+    "..o.opbbbbpo.o..",
+    "..o.obbbbbso.o..",
+    "..o..obssso..o..",
+    "...o..oooo..o...",
+    "....oo....oo....",
+    "......oooo......",
+    ".......oo.......",
+    ".......oo.......",
+    ".....oooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "4": "....ohhbbbso...."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

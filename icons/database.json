@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "database",
+  "tags": [
+    "storage",
+    "data",
+    "server",
+    "sql"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5",
+    "a": "#C9B8FF"
+  },
+  "base": [
+    "................",
+    "....oooooooo....",
+    "..ooaaaaaaaaoo..",
+    ".oaaaaaaaaaaaao.",
+    ".ohbaaaaaaaabso.",
+    ".ohsoooooooohso.",
+    ".ohbhhhhhhhhbso.",
+    ".obsbbbbbbbbsso.",
+    ".ooobsssssssooo.",
+    ".ohboooooooohbo.",
+    ".ohbhhhhhhhhbso.",
+    ".obsbbbbbbbbsso.",
+    "..oobsssssssoo..",
+    "....oooooooo....",
+    "................",
+    "................"
+  ]
+}

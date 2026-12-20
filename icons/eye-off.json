@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "eye-off",
+  "tags": [
+    "hide",
+    "hidden",
+    "invisible",
+    "password"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#1F1A2E",
+    "w": "#FFFFFF",
+    "a": "#3B82F6",
+    "k": "#0B1020",
+    "h": "#FFFFFF"
+  },
+  "base": [
+    ".o..............",
+    ".oo.............",
+    "..oo............",
+    "...oo...........",
+    "....oo.oooo.....",
+    "...oooo.awwoo...",
+    "..owwwoo.awwwo..",
+    ".owwwwaoo.wwwwo.",
+    ".owwwwakoo.wwwo.",
+    "..owwwaaaoo.wo..",
+    "...oowwaawoo....",
+    ".....oooooooo...",
+    "............oo..",
+    ".............oo.",
+    "..............o.",
+    "................"
+  ]
+}

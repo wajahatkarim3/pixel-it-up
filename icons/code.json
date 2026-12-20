@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "code",
+  "tags": [
+    "developer",
+    "brackets",
+    "html",
+    "programming"
+  ],
+  "category": "development",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "................",
+    ".........o......",
+    "....o...ohoo....",
+    "...obo..osobo...",
+    "..obo..oho.obo..",
+    ".obo...obo..obo.",
+    "oho....oso...oho",
+    "oso...oho....oso",
+    ".obo..obo...obo.",
+    "..obo.oso..obo..",
+    "...oboho..obo...",
+    "....ooso...o....",
+    "......o.........",
+    "................",
+    "................"
+  ]
+}

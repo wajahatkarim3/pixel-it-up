@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "rss",
+  "tags": [
+    "feed",
+    "blog",
+    "subscribe",
+    "news"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00"
+  },
+  "base": [
+    "................",
+    "................",
+    "..oooo..........",
+    ".ohbbsoo........",
+    "..oooohsoo......",
+    "......oohbo.....",
+    "..ooo...obbo....",
+    ".ohbsoo..oso....",
+    "..ooohso..oho...",
+    ".....ooho.oso...",
+    "..oo..oso..oho..",
+    ".ohbo..oho.obo..",
+    ".ohbbo.obo.obo..",
+    ".obsso.oso.oso..",
+    "..ooo...o...o...",
+    "................"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "globe",
+  "tags": [
+    "world",
+    "earth",
+    "internet",
+    "language",
+    "web"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "a": "#34D399"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..oaaaaabbbaao..",
+    ".ohaaaaabbbaabo.",
+    ".ohaaaaabbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbaabbso.",
+    ".ohbbbbbaaaabso.",
+    ".obbbbbbaaaabso.",
+    "..obbbbbaaaaso..",
+    "...obbbbbaaso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

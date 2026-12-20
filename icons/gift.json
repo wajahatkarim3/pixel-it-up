@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "gift",
+  "tags": [
+    "present",
+    "reward",
+    "birthday",
+    "surprise"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#FFC531",
+    "e": "#2A0A12",
+    "p": "#FFC2CF"
+  },
+  "base": [
+    "................",
+    "...ooo....ooo...",
+    "..oaaao..oaaao..",
+    "...oaaaooaaao...",
+    ".oooooooooooooo.",
+    ".ohbbbbaabbbbso.",
+    ".oooooooooooooo.",
+    "..ohhhhaahhhbo..",
+    "..ohbebaabebso..",
+    "..ohbebaabebso..",
+    "..ohpbbaabbpso..",
+    "..ohbbbaabbbso..",
+    "..obsssaasssso..",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": "..ohbbbaabbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

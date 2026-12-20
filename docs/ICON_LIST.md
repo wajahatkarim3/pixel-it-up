@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **34** (bold). Left: 493.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **54** (bold). Left: 473.
 
 | Group | Icons |
 |---|---|
@@ -25,7 +25,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Actions (29)
 
-**plus**, minus, **close**, **check**, plus-circle, minus-circle, check-circle, close-circle, **edit**, **trash**, copy, scissors, save, **search**, zoom-in, zoom-out, filter, share, **download**, **upload**, cloud-download, cloud-upload, link, print, **refresh**, **eye**, eye-off, **bookmark**, recycle
+**plus**, minus, **close**, **check**, plus-circle, minus-circle, check-circle, close-circle, **edit**, **trash**, copy, **scissors**, save, **search**, **zoom-in**, **zoom-out**, **filter**, share, **download**, **upload**, cloud-download, cloud-upload, **link**, **print**, **refresh**, **eye**, **eye-off**, **bookmark**, recycle
 
 ### Arrows (27)
 
@@ -33,7 +33,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Media (27)
 
-play, pause, stop, play-circle, pause-circle, stop-circle, skip-back, skip-forward, eject, music, album, disc, film, video, video-off, **camera**, image, images, mic, mic-off, volume, volume-low, volume-off, headphones, radio, cast, tv
+play, pause, stop, play-circle, pause-circle, stop-circle, skip-back, skip-forward, eject, music, album, disc, film, video, video-off, **camera**, image, images, **mic**, mic-off, volume, volume-low, volume-off, headphones, radio, cast, tv
 
 ### Interface (21)
 
@@ -41,11 +41,11 @@ play, pause, stop, play-circle, pause-circle, stop-circle, skip-back, skip-forwa
 
 ### Devices (20)
 
-smartphone, tablet, laptop, monitor, keyboard, mouse, cpu, hard-drive, server, database, **wifi**, wifi-off, bluetooth, battery, battery-low, battery-charging, plug, power, usb, watch
+smartphone, tablet, laptop, monitor, keyboard, mouse, **cpu**, hard-drive, server, **database**, **wifi**, wifi-off, bluetooth, battery, battery-low, battery-charging, plug, power, usb, watch
 
 ### Commerce (18)
 
-**cart**, bag, handbag, credit-card, wallet, dollar, coin, money, bank, receipt, store, gift, tag, ticket, barcode, qr-code, box, briefcase
+**cart**, **bag**, handbag, credit-card, wallet, dollar, coin, money, bank, receipt, store, **gift**, tag, ticket, barcode, qr-code, box, briefcase
 
 ### Weather & nature (19)
 
@@ -57,7 +57,7 @@ sun, moon, **cloud**, rain, snowflake, storm, tornado, wind, droplet, leaf, tree
 
 ### Files (14)
 
-file, file-text, files, **folder**, folder-open, folder-plus, folder-minus, archive, clipboard, paperclip, book, book-open, note, presentation
+file, file-text, files, **folder**, folder-open, folder-plus, folder-minus, **archive**, clipboard, paperclip, book, book-open, note, presentation
 
 ### Design & text (12)
 
@@ -69,15 +69,15 @@ lightbulb, puzzle, coffee, cake, cookie, dice, gamepad, skull, diamond, hammer, 
 
 ### Communication (11)
 
-**mail**, mail-open, **chat**, **send**, phone, at, inbox, rss, megaphone, contacts, news
+**mail**, mail-open, **chat**, **send**, **phone**, **at**, inbox, **rss**, megaphone, contacts, news
 
 ### Maps & places (10)
 
-map, map-pin, globe, compass, navigation, anchor, building, bed, hospital, backpack
+map, **map-pin**, **globe**, compass, navigation, anchor, building, bed, hospital, backpack
 
 ### Development (9)
 
-code, terminal, bug, command, hash, git-branch, git-commit, git-merge, git-pull-request
+**code**, terminal, bug, command, hash, git-branch, git-commit, git-merge, git-pull-request
 
 ### Charts & math (8)
 
@@ -89,7 +89,7 @@ bar-chart, pie-chart, trending-up, activity, target, calculator, percent, divide
 
 ### Security (6)
 
-**lock**, unlock, key, shield, shield-check, fingerprint
+**lock**, unlock, **key**, shield, shield-check, fingerprint
 
 ### People (5)
 

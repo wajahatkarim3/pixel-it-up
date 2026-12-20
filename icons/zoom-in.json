@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "zoom-in",
+  "tags": [
+    "magnify",
+    "enlarge",
+    "plus",
+    "bigger"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#1F1A3D",
+    "b": "#8C73F0",
+    "s": "#6A4FD8",
+    "w": "#E6F4FF",
+    "h": "#FFFFFF",
+    "a": "#4B35A8"
+  },
+  "base": [
+    "................",
+    "....ooooo.......",
+    "...obbbbbo......",
+    "..obbwwwbbo.....",
+    ".obbwwawwbbo....",
+    ".obwwwawwwbo....",
+    ".obwaaaaawso....",
+    ".obwwwawwwso....",
+    ".obbwwawwsso....",
+    "..obbwwwssoo....",
+    "...obbsssoaao...",
+    "....ooooooaaao..",
+    "..........oaaao.",
+    "...........oaaao",
+    "............oao.",
+    ".............o.."
+  ]
+}

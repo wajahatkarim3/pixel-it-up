@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cpu",
+  "tags": [
+    "chip",
+    "processor",
+    "hardware",
+    "computer"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "e": "#0F3A2E",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".....o....o.....",
+    ".....o....o.....",
+    "..oooooooooooo..",
+    "..ohhhhhhhhhbo..",
+    "ooohbbbbbbbbsooo",
+    "..ohbbbbbbbbso..",
+    "..ohbebbbbebso..",
+    "..ohbebbbbebso..",
+    "..ohpbbbbbbpso..",
+    "ooohbbbbbbbbsooo",
+    "..obssssssssso..",
+    "..oooooooooooo..",
+    ".....o....o.....",
+    ".....o....o.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

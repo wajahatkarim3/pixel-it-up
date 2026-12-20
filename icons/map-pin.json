@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "map-pin",
+  "tags": [
+    "location",
+    "place",
+    "marker",
+    "address"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "w": "#FFFFFF",
+    "e": "#2A0A12",
+    "p": "#FFC2CF"
+  },
+  "base": [
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    "..ohbbwwwwbbso..",
+    "..ohbbewwebbso..",
+    "..ohbbewwebbso..",
+    "..ohbbwwwwbbso..",
+    "..obbbbbbbbbso..",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obbbso.....",
+    "......ohso......",
+    "......obso......",
+    ".......oo.......",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "..ohbbbwwwbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 2800],
+        ["blink", 120]
+      ]
+    }
+  }
+}

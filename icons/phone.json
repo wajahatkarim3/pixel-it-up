@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "phone",
+  "tags": [
+    "call",
+    "contact",
+    "telephone",
+    "ring"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981"
+  },
+  "base": [
+    "..ooo...........",
+    ".ohhbo..........",
+    "ohbbbbo.........",
+    "obbbbso.........",
+    ".ohbso..........",
+    ".ohso...........",
+    ".ohso...........",
+    ".ohso...........",
+    ".obbbo..........",
+    "..obbbo.....oo..",
+    "...obbbo...ohbo.",
+    "....obbbooohbbbo",
+    ".....obbhhhbbbso",
+    "......obssssbbso",
+    ".......ooooobso.",
+    "............oo.."
+  ]
+}

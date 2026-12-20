@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "at",
+  "tags": [
+    "email",
+    "mention",
+    "address",
+    "handle"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "a": "#3B82F6",
+    "k": "#1D4FB8"
+  },
+  "base": [
+    "................",
+    "......aaaa......",
+    "....aaaaaaaa....",
+    "...aaa....aaa...",
+    "..aa........kk..",
+    "..aa...aa.akkk..",
+    ".aa...aaaakk.kk.",
+    ".aa..aa..akk.kk.",
+    ".aa..aa..akk.kk.",
+    ".aa...aaaakkkkk.",
+    "..aa...aa.kkkk..",
+    "..aa............",
+    "...akk..........",
+    "....kkkkkk......",
+    "......kkkk......",
+    "................"
+  ]
+}
