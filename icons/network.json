@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "network",
+  "tags": [
+    "connections",
+    "nodes",
+    "lan",
+    "topology"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "k": "#0F3A2E"
+  },
+  "base": [
+    "......oooo......",
+    ".....ohhhbo.....",
+    ".....ohbbso.....",
+    ".....obssso.....",
+    "......oooo......",
+    ".......kk.......",
+    ".......kk.......",
+    ".......kk.......",
+    "...kkkkkkkkkk...",
+    "...k........k...",
+    ".oooo......oooo.",
+    "ohhhbo....ohhhbo",
+    "ohbbso....ohbbso",
+    "obssso....obssso",
+    ".oooo......oooo.",
+    "................"
+  ]
+}

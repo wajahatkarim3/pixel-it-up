@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "piggy-bank",
+  "tags": [
+    "savings",
+    "money",
+    "budget",
+    "finance"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#4A0F2A",
+    "b": "#FF9FB5",
+    "h": "#FFD1DC",
+    "s": "#F0789A",
+    "a": "#F0789A",
+    "k": "#4A0F2A",
+    "e": "#4A0F2A",
+    "p": "#FF6F8F"
+  },
+  "base": [
+    "................",
+    "................",
+    ".........oo.....",
+    "........ohbo....",
+    "....ooooohso....",
+    "...ohkkkhbso....",
+    "..ohbbbbbbbboo..",
+    ".ohbbbbbebebhao.",
+    ".ohbbbbbebebbao.",
+    ".ohbbbbbbbbbbao.",
+    ".obbbbbbbbbpso..",
+    "..obbbbbbbbso...",
+    "...ohbsssbso....",
+    "...obsooobso....",
+    "....oo...oo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".ohbbbbbbbbbhao."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "scan",
+  "tags": [
+    "qr",
+    "camera",
+    "capture",
+    "focus"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    ".oooo......oooo.",
+    "ohbbso....ohbbbo",
+    "obooo......ooobo",
+    "obo..........obo",
+    "oso..........oso",
+    ".o............o.",
+    "...oooooooooo...",
+    "..oaaaaaaaaaao..",
+    "...oooooooooo...",
+    "................",
+    ".o............o.",
+    "oho..........oho",
+    "obo..........obo",
+    "obooo......ooobo",
+    "obbbso....ohbbso",
+    ".oooo......oooo."
+  ]
+}

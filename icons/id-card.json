@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "id-card",
+  "tags": [
+    "identity",
+    "badge",
+    "profile",
+    "license"
+  ],
+  "category": "people",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#9CC3FF",
+    "h": "#CFE8FF",
+    "s": "#6FA6F0",
+    "a": "#FFE38A",
+    "k": "#13233F",
+    "e": "#13233F",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohaaaaabbbbbso.",
+    ".ohaaaaabkkkkso.",
+    ".ohaeaeabbbbbso.",
+    ".ohaeaeabkkkkso.",
+    ".ohaaaaabbbbbso.",
+    ".ohaaaaabkkbbso.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".ohaaaaabbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

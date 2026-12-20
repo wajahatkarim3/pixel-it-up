@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "columns",
+  "tags": [
+    "layout",
+    "split",
+    "panels",
+    "board"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#9CC3FF",
+    "h": "#CFE8FF",
+    "s": "#6FA6F0"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".ohhhhboohhhhbo.",
+    ".ohbbbsoohbbbso.",
+    ".ohbbbsoohbbbso.",
+    ".ohbbbsoohbbbso.",
+    ".ohbbbsoohbbbso.",
+    ".ohbbbsoohbbbso.",
+    ".ohbbbsoohbbbso.",
+    ".ohbbbsoohbbbso.",
+    ".ohbbbsoohbbbso.",
+    ".obssssoobsssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

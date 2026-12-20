@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "calendar-plus",
+  "tags": [
+    "add event",
+    "new",
+    "schedule",
+    "booking"
+  ],
+  "category": "time",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FFF6E5",
+    "h": "#FFFFFF",
+    "s": "#F2C38B",
+    "a": "#FF6B4A",
+    "e": "#3B1D14",
+    "p": "#FF9F8A",
+    "k": "#10B981"
+  },
+  "base": [
+    "................",
+    "....o......o....",
+    ".oooooooooooooo.",
+    ".oaaoaaaaaaoaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbkkkkkkbbso.",
+    ".ohbbkkkkkkbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".obsssskkssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "history",
+  "tags": [
+    "recent",
+    "time",
+    "undo",
+    "past",
+    "log"
+  ],
+  "category": "time",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#13233F"
+  },
+  "base": [
+    "................",
+    ".......ooo......",
+    "..o..oohhboo....",
+    ".ohoohbsssbbo...",
+    "ohbsosooooobbo..",
+    ".oso.o..k..obbo.",
+    "..oo....k...obo.",
+    ".ohbo...k...ohbo",
+    ".ohso...k...ohso",
+    ".obso....k..ohso",
+    "..obo.....k.obo.",
+    "..obbo.....ohso.",
+    "...obbooooohso..",
+    "....obbhhhbso...",
+    ".....oobssoo....",
+    ".......ooo......"
+  ]
+}

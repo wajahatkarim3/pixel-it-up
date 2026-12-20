@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "user-check",
+  "tags": [
+    "verified user",
+    "approved",
+    "friend",
+    "follow"
+  ],
+  "category": "people",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "a": "#3B82F6",
+    "e": "#1E2A44",
+    "p": "#FF9A7A",
+    "k": "#10B981"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "...ohbebbebso...",
+    "...ohbebbebso...",
+    "...obpbbbbpso...",
+    "....obssssso..o.",
+    "...oooooooooooko",
+    "..oaaaaaaaoaoko.",
+    ".oaaaaaaaokokoo.",
+    ".oaaaaaaaaokoao.",
+    ".oaaaaaaaaaoaao.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "...ohbbbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

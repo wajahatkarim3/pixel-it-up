@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "dashboard",
+  "tags": [
+    "overview",
+    "panels",
+    "analytics",
+    "home"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "a": "#FF9F1C"
+  },
+  "base": [
+    "................",
+    "..oooo....oooo..",
+    ".ohhhbo..oaaaao.",
+    ".ohbbso..oaaaao.",
+    ".ohbbso..oaaaao.",
+    ".ohbbso...oooo..",
+    ".ohbbso.........",
+    ".ohbbso...oooo..",
+    ".obssso..ohhhbo.",
+    "..oooo...ohbbso.",
+    ".........ohbbso.",
+    "..oooo...ohbbso.",
+    ".oaaaao..ohbbso.",
+    ".oaaaao..obssso.",
+    "..oooo....oooo..",
+    "................"
+  ]
+}

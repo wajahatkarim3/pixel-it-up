@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "gauge",
+  "tags": [
+    "speed",
+    "performance",
+    "meter",
+    "dashboard"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#13233F",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohssssssbo...",
+    "..ohsooooookbo..",
+    ".ohso.....kohbo.",
+    ".ohso....k.obso.",
+    "ohso....k...ohbo",
+    "obso...kk...obso",
+    ".oo..........oo.",
+    "................",
+    "................",
+    "................",
+    "................"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cloud-off",
+  "tags": [
+    "offline",
+    "no sync",
+    "disconnected",
+    "storage"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#1E3A5F",
+    "b": "#E6F4FF",
+    "h": "#FFFFFF",
+    "s": "#A8CFF0",
+    "e": "#1E3A5F",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    ".o..............",
+    ".oo.............",
+    "..oo............",
+    "...oo.oooo......",
+    "....oo.hhbo.....",
+    "...oooo.bbbooo..",
+    "..ohhboo.bbhhbo.",
+    ".ohbbbboo.bbbso.",
+    ".ohbbbbboo.bbso.",
+    ".ohbbbbbboo.bso.",
+    ".obbbbbbbboo.so.",
+    "..obsssssssoo...",
+    "...ooooooooooo..",
+    ".............oo.",
+    "..............o.",
+    "................"
+  ]
+}

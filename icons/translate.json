@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "translate",
+  "tags": [
+    "language",
+    "i18n",
+    "localize",
+    "multilingual"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "a": "#FFC531",
+    "w": "#4A2A00",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".oooooooo.......",
+    "ohhhhhhhbo......",
+    "ohbbbbbbso......",
+    "ohbbkbbbso......",
+    "ohbkbkbbso......",
+    "ohbkkkbbsoooooo.",
+    "ohbkbkbbsoaaaaao",
+    "ohbbbbbbsoaaaaao",
+    "obsssssssowaaaao",
+    ".oooooooowwwwaao",
+    ".....oaaaawawaao",
+    ".....oaaaaawaaao",
+    ".....oaaaawawaao",
+    ".....oaaaaaaaaao",
+    ".....oaaaaaaaaao",
+    "......ooooooooo."
+  ]
+}

@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **273** (bold). Left: 254.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **290** (bold). Left: 237.
 
 | Group | Icons |
 |---|---|
@@ -97,7 +97,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### More UI (20)
 
-**trending-down**, **file-plus**, file-minus, calendar-plus, user-check, **reply**, history, dashboard, gauge, backspace, columns, cloud-off, translate, network, scan, id-card, piggy-bank, folder-check, braces, voicemail
+**trending-down**, **file-plus**, **file-minus**, **calendar-plus**, **user-check**, **reply**, **history**, **dashboard**, **gauge**, **backspace**, **columns**, **cloud-off**, **translate**, **network**, **scan**, **id-card**, **piggy-bank**, **folder-check**, **braces**, **voicemail**
 
 ## Fun sets (152)
 

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "voicemail",
+  "tags": [
+    "voice message",
+    "audio",
+    "recording",
+    "tape"
+  ],
+  "category": "communication",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "................",
+    "...ooo....ooo...",
+    "..ohbso..ohbso..",
+    ".ohooohoohoooho.",
+    ".obo.oboobo.obo.",
+    ".obo.oboobo.obo.",
+    ".osooobooboooso.",
+    "..ohbbsbbsbbso..",
+    "...oooooooooo...",
+    "................",
+    "................",
+    "................",
+    "................"
+  ]
+}
