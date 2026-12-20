@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **442** (bold). Left: 85.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **527** (bold). Left: 0.
 
 | Group | Icons |
 |---|---|
@@ -16,7 +16,8 @@
 - **Characters** use emoji-yellow skin (no implied skin tone) and always-on eyes (`k`), because a character with its face switched off would have a blank head; they still blink on idle.
 - **Characters are original.** No third-party characters (Spider-Man, Batman, etc.): they are copyrighted and trademarked, and the MIT license cannot pass on rights we do not have. Hero types (caped hero, masked hero, speedster) are our own designs.
 - **Logos and language marks** are trademarks of their owners. They ship as a separate set (`@pixelitup/brands`, `<GithubLogo />`-style names, so `apple` the fruit and `apple` the logo never clash) with a notice: for referring to the brand only, removed on the owner's request.
-- **Batches** of ~20 with a preview sheet each (`scripts/drafts/static-icons.mjs`). Order: core UI by rank first, then the fun sets, then logos.
+- **Logos** keep official brand colours and simplify to the silhouette people recognise. No faces, no animation. Drawn in `scripts/drafts/brand-icons.mjs`; the hardest marks are traced from Simple Icons paths (CC0) at pixel size.
+- **Batches** of ~20 with a preview sheet each (`scripts/drafts/static-icons.mjs`, `scripts/drafts/brand-icons.mjs`). Order: core UI by rank first, then the fun sets, then logos.
 
 ## How core UI was picked
 
@@ -150,35 +151,35 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Big tech (6)
 
-google, microsoft, apple, amazon, meta, android
+**google**, **microsoft**, **apple**, **amazon**, **meta**, **android**
 
 ### AI (4)
 
-claude, anthropic, openai, gemini
+**claude**, **anthropic**, **openai**, **gemini**
 
 ### Social (14)
 
-facebook, instagram, x, threads, tiktok, youtube, linkedin, reddit, pinterest, snapchat, bluesky, mastodon, twitch, tumblr
+**facebook**, **instagram**, **x**, **threads**, **tiktok**, **youtube**, **linkedin**, **reddit**, **pinterest**, **snapchat**, **bluesky**, **mastodon**, **twitch**, **tumblr**
 
 ### Chat (6)
 
-whatsapp, telegram, messenger, discord, slack, wechat
+**whatsapp**, **telegram**, **messenger**, **discord**, **slack**, **wechat**
 
 ### Developer tools (14)
 
-github, gitlab, stack-overflow, codepen, vscode, npm, docker, figma, notion, firebase, supabase, cloudflare, vercel, linear
+**github**, **gitlab**, **stack-overflow**, **codepen**, **vscode**, **npm**, **docker**, **figma**, **notion**, **firebase**, **supabase**, **cloudflare**, **vercel**, **linear**
 
 ### Apps & stores (13)
 
-spotify, netflix, steam, xbox, playstation, google-play, app-store, dropbox, medium, dribbble, behance, zoom, canva
+**spotify**, **netflix**, **steam**, **xbox**, **playstation**, **google-play**, **app-store**, **dropbox**, **medium**, **dribbble**, **behance**, **zoom**, **canva**
 
 ### Payments (3)
 
-stripe, paypal, shopify
+**stripe**, **paypal**, **shopify**
 
 ## Languages & frameworks (25)
 
 ### Languages & frameworks (25)
 
-javascript, typescript, python, java, kotlin, swift, go, rust, c, cpp, csharp, php, ruby, dart, html, css, react, vue, angular, svelte, nextjs, nodejs, flutter, tailwind, linux
+**javascript**, **typescript**, **python**, **java**, **kotlin**, **swift**, **go**, **rust**, **c**, **cpp**, **csharp**, **php**, **ruby**, **dart**, **html**, **css**, **react**, **vue**, **angular**, **svelte**, **nextjs**, **nodejs**, **flutter**, **tailwind**, **linux**
 
