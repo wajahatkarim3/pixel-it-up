@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "box",
+  "tags": [
+    "package",
+    "delivery",
+    "shipping",
+    "parcel"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#3B2410",
+    "h": "#F5D3A8",
+    "b": "#E0A96D",
+    "s": "#B97A3F",
+    "w": "#FFF6E5"
+  },
+  "base": [
+    ".......oo.......",
+    ".....oohhoo.....",
+    "...oohhhwhhoo...",
+    ".oohhhhwhhhhhoo.",
+    ".obbhhwhhhhhsso.",
+    ".obbbbhhhhsssso.",
+    ".obbbbbhhssssso.",
+    ".obbbbbbsssssso.",
+    ".obbbbbbsssssso.",
+    ".obbbbbbsssssso.",
+    ".obbbbbbsssssso.",
+    ".oobbbbbsssssoo.",
+    "...oobbbsssoo...",
+    ".....oobsoo.....",
+    ".......oo.......",
+    "................"
+  ]
+}

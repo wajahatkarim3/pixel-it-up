@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "map",
+  "tags": [
+    "route",
+    "directions",
+    "travel",
+    "navigation"
+  ],
+  "category": "maps",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#9BE7B5",
+    "h": "#D2F7DF",
+    "s": "#6FCF97",
+    "a": "#6FCF97",
+    "k": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    ".oooooaaaaooooo.",
+    ".ohhboaaaaohhbo.",
+    ".ohbsoaaaaohkso.",
+    ".ohbsoaaaaokbso.",
+    ".ohbsoaaakohbso.",
+    ".ohbsoakkaohbso.",
+    ".ohbsokaaaohbso.",
+    ".ohksoaaaaohbso.",
+    ".okbsoaaaaohbso.",
+    ".obssoooooobsso.",
+    ".ooooo....ooooo.",
+    "................",
+    "................"
+  ]
+}

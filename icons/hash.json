@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "hash",
+  "tags": [
+    "hashtag",
+    "number",
+    "channel",
+    "tag"
+  ],
+  "category": "development",
+  "size": 16,
+  "colors": {
+    "a": "#8C73F0",
+    "k": "#5B3FC4"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....ak..ak.....",
+    ".....ak..ak.....",
+    ".....ak..ak.....",
+    "..aaaakaaakaaa..",
+    "..kkkkkkkkkkkk..",
+    ".....ak..ak.....",
+    ".....ak..ak.....",
+    "..aaaakaaakaaa..",
+    "..kkkkkkkkkkkk..",
+    ".....ak..ak.....",
+    ".....ak..ak.....",
+    ".....ak..ak.....",
+    "................",
+    "................"
+  ]
+}

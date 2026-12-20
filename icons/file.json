@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "file",
+  "tags": [
+    "document",
+    "page",
+    "paper",
+    "doc"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "a": "#C9D2DF",
+    "e": "#1E2A44",
+    "p": "#FF9FB5",
+    "k": "#7C889C"
+  },
+  "base": [
+    "................",
+    "..ooooooooo.....",
+    "..ohhhhhhboao...",
+    "..ohbbbbbsoaao..",
+    "..ohbbbbbsoooo..",
+    "..ohbbbbbbhhbo..",
+    "..ohbbbbbbbbso..",
+    "..ohbebbbbebso..",
+    "..ohbebbbbebso..",
+    "..ohpbbbbbbpso..",
+    "..ohbbbbbbbbso..",
+    "..ohbbbbbbbbso..",
+    "..obssssssssso..",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

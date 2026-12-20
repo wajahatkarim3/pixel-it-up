@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "image",
+  "tags": [
+    "photo",
+    "picture",
+    "gallery",
+    "landscape"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "w": "#CFE8FF",
+    "k": "#FFC531",
+    "a": "#34D399"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwkkwwo.",
+    ".owwwwwwwwkkwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwawwwwwwwo.",
+    ".owwwaaawwwwwwo.",
+    ".owwaaaaawwawwo.",
+    ".owaaaaaaaaaawo.",
+    ".oaaaaaaaaaaaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

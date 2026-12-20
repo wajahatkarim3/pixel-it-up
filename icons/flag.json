@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "flag",
+  "tags": [
+    "report",
+    "mark",
+    "goal",
+    "milestone"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#A9B4C6"
+  },
+  "base": [
+    "................",
+    "..ooo...........",
+    "..oaoooooooooo..",
+    "..oaohhhhhhhhbo.",
+    "..oaohbbbbbbbbbo",
+    "..oaohbbbbbbbbso",
+    "..oaohbbbbbbbso.",
+    "..oaobsssssssso.",
+    "..oaoooooooooo..",
+    "..oao...........",
+    "..oao...........",
+    "..oao...........",
+    "..oao...........",
+    "..oao...........",
+    "..oao...........",
+    "..ooo..........."
+  ]
+}

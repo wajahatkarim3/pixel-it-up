@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "moon",
+  "tags": [
+    "night",
+    "dark mode",
+    "sleep",
+    "crescent"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#FFE38A",
+    "h": "#FFF6CC",
+    "s": "#F2C14E",
+    "e": "#2B1F52",
+    "p": "#FFB3A0"
+  },
+  "base": [
+    "................",
+    ".....ooo........",
+    "....ohhso.......",
+    "...ohbso........",
+    "..ohbbso........",
+    ".ohbbso.........",
+    ".ohbbso.........",
+    ".ohbbso.........",
+    ".ohebebo........",
+    ".ohebeso........",
+    ".opbbbpboo......",
+    "..obbbbbhboo....",
+    "...obbbbbbhso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": ".ohhbbbo........"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3600],
+        ["blink", 120]
+      ]
+    }
+  }
+}

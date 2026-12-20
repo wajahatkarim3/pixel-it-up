@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "dollar",
+  "tags": [
+    "money",
+    "price",
+    "currency",
+    "usd",
+    "cost"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "a": "#10B981",
+    "k": "#047857"
+  },
+  "base": [
+    "................",
+    "................",
+    ".......ak.......",
+    ".....aaaaaak....",
+    "....aakaakkkk...",
+    "....ak.ak.......",
+    "....ak.ak.......",
+    "....kaaaaaak....",
+    ".....kkaakkak...",
+    ".......ak..ak...",
+    ".......ak..ak...",
+    "...kaaaaaaaak...",
+    "....kkkaakkk....",
+    ".......kk.......",
+    "................",
+    "................"
+  ]
+}

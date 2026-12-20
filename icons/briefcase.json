@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "briefcase",
+  "tags": [
+    "work",
+    "job",
+    "business",
+    "portfolio"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#2E1608",
+    "b": "#C77D45",
+    "h": "#E8B07D",
+    "s": "#8F5226",
+    "a": "#FFC531",
+    "e": "#2E1608",
+    "p": "#F2A3B3"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    ".....o....o.....",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".obspssbbsspsso.",
+    ".ooooooaaoooooo.",
+    ".ohhhhhbbhhhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

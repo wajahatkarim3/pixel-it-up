@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "file-text",
+  "tags": [
+    "document",
+    "text",
+    "notes",
+    "article"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "a": "#C9D2DF",
+    "e": "#1E2A44",
+    "p": "#FF9FB5",
+    "k": "#7C889C"
+  },
+  "base": [
+    "................",
+    "..ooooooooo.....",
+    "..ohhhhhhboao...",
+    "..ohbbbbbsoaao..",
+    "..ohbbbbbsoooo..",
+    "..ohbbbbbbhhbo..",
+    "..ohkkkkkbbbso..",
+    "..ohbbbbbbbbso..",
+    "..ohkkkkkkkkso..",
+    "..ohbbbbbbbbso..",
+    "..ohkkkkkkkkso..",
+    "..ohbbbbbbbbso..",
+    "..obkkkkksssso..",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ]
+}

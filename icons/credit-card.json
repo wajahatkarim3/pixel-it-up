@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "credit-card",
+  "tags": [
+    "card",
+    "payment",
+    "bank",
+    "checkout"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "a": "#FFC531",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohaaabbbbbbbso.",
+    ".ohaaabbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohwwbwwbwwbwwo.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................",
+    "................"
+  ]
+}

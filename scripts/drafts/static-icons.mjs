@@ -670,3 +670,280 @@ save({ name: "database", tags: ["storage", "data", "server", "sql"], category: "
     "................",
   ]) });
 
+
+// ======================= batch 3 (2026-12-20) =======================
+/** paste layer b over layer a (b wins wherever it has a pixel) */
+const over = (a, b) => rows(parse(a).map((r, y) => r.map((c, x) => (b[y][x] !== "." ? b[y][x] : c))));
+/** 2px dark slash from top-left to bottom-right with a 1px gap above it (eye-off style) */
+const slashed = (rs) => { const g = parse(rs); for (let x = 1; x <= 14; x++) { g[x][x] = "o"; g[x - 1][x] = "o"; } for (let x = 2; x <= 14; x++) { const y = x - 2; if (g[y][x] !== ".") g[y][x] = "."; } return rows(g); };
+const noFace = (rs) => rs.map((r) => r.replace(/[ep]/g, "b"));
+const person = (cx, hy, hr, top, hw, bottom) => (x, y) => Math.hypot(x - cx, y - hy) <= hr ? "b" : y >= top && y <= bottom && Math.abs(x - cx) <= hw - (y === top ? 1 : 0) ? "a" : null;
+const shift = (rs, dx, dy) => rows(Array.from({ length: N }, (_, y) => Array.from({ length: N }, (_, x) => rs[y - dy]?.[x - dx] ?? ".")));
+const USER = { o: "#1E2A44", b: "#FFC531", h: "#FFF0A8", s: "#E09A00", a: "#3B82F6", e: "#1E2A44", p: "#FF9A7A" };
+
+// ---------- user-plus (face): the user with a green plus badge ----------
+{ const badge = outline(setCells(rows(blank()), [[12, 9], [12, 10], [12, 11], [12, 12], [12, 13], [10, 11], [11, 11], [13, 11], [14, 11]], "k"));
+  faced({ name: "user-plus", tags: ["add user", "invite", "new account", "follow"], category: "people", size: 16,
+    colors: { ...USER, k: "#10B981" }, base: over(readIcon("user").base, badge) }, 3000); }
+
+// ---------- users (face on the front person), hand-drawn: round heads looked like bullets ----------
+faced({ name: "users", tags: ["people", "team", "group", "community"], category: "people", size: 16, colors: USER,
+  base: shade([
+    "................",
+    "..........oooo..",
+    ".........obbbbo.",
+    "...ooooooobbbbo.",
+    "..obbbbbbobbbbo.",
+    "..obebbebobbbbo.",
+    "..obebbebooooo..",
+    "..opbbbbpoaaaaao",
+    "...obbbbooaaaaao",
+    ".oooooooooooaaao",
+    "oaaaaaaaaaaoaaao",
+    "oaaaaaaaaaaoaaao",
+    "oaaaaaaaaaaoooo.",
+    "oaaaaaaaaaao....",
+    "oooooooooooo....",
+    "................",
+  ]) }, 3000);
+
+// ---------- bell-off ----------
+{ const bell = readIcon("bell");
+  save({ name: "bell-off", tags: ["mute", "notifications off", "silent", "quiet"], category: "status", size: 16, colors: bell.colors, base: slashed(noFace(bell.base)) }); }
+
+// ---------- bolt ----------
+save({ name: "bolt", tags: ["lightning", "flash", "power", "fast", "zap"], category: "nature", size: 16, colors: YELLOW,
+  base: shade([
+    "................",
+    "........ooooo...",
+    ".......obbbbo...",
+    "......obbbbo....",
+    ".....obbbbo.....",
+    "....obbbbo......",
+    "...obbbbbooooo..",
+    "..obbbbbbbbbbo..",
+    "..ooooobbbbbo...",
+    "......obbbbo....",
+    ".....obbbbo.....",
+    "....obbbo.......",
+    "....obbo........",
+    "...obo..........",
+    "...oo...........",
+    "................",
+  ]) });
+
+// ---------- box (package, isometric) ----------
+save({ name: "box", tags: ["package", "delivery", "shipping", "parcel"], category: "commerce", size: 16,
+  colors: { o: "#3B2410", h: "#F5D3A8", b: "#E0A96D", s: "#B97A3F", w: "#FFF6E5" },
+  base: [
+    ".......oo.......",
+    ".....oohhoo.....",
+    "...oohhhwhhoo...",
+    ".oohhhhwhhhhhoo.",
+    ".obbhhwhhhhhsso.",
+    ".obbbbhhhhsssso.",
+    ".obbbbbhhssssso.",
+    ".obbbbbbsssssso.",
+    ".obbbbbbsssssso.",
+    ".obbbbbbsssssso.",
+    ".obbbbbbsssssso.",
+    ".oobbbbbsssssoo.",
+    "...oobbbsssoo...",
+    ".....oobsoo.....",
+    ".......oo.......",
+    "................",
+  ] });
+
+// ---------- briefcase (face) ----------
+faced({ name: "briefcase", tags: ["work", "job", "business", "portfolio"], category: "commerce", size: 16,
+  colors: { o: "#2E1608", b: "#C77D45", h: "#E8B07D", s: "#8F5226", a: "#FFC531", e: "#2E1608", p: "#F2A3B3" },
+  base: shade([
+    "................",
+    "................",
+    ".....oooooo.....",
+    ".....o....o.....",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbebbbbebbbo.",
+    ".obbbebbbbebbbo.",
+    ".obbpbbbbbbpbbo.",
+    ".ooooooaaoooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+  ]) }, 3100);
+
+// ---------- credit-card ----------
+save({ name: "credit-card", tags: ["card", "payment", "bank", "checkout"], category: "commerce", size: 16,
+  colors: { ...BLUE, a: "#FFC531", w: "#FFFFFF" },
+  base: shade([
+    "................",
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obaaabbbbbbbbo.",
+    ".obaaabbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obwwbwwbwwbwwo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................",
+    "................",
+  ]) });
+
+// ---------- copy: two sheets, the front one pasted over the back ----------
+{ const back = outline(paint((x, y) => (x >= 6 && x <= 13 && y >= 2 && y <= 10 ? "b" : null))), front = outline(paint((x, y) => (x >= 2 && x <= 9 && y >= 5 && y <= 13 ? "b" : null)));
+  save({ name: "copy", tags: ["duplicate", "clipboard", "clone", "paste"], category: "actions", size: 16, colors: VIOLET, base: shade(over(back, front)) }); }
+
+// ---------- dollar ($): 2px strokes, no outline ----------
+{ const g = shift([
+    "................",
+    ".......aa.......",
+    ".....aaaaaaa....",
+    "....aaaaaaaaa...",
+    "....aa.aa.......",
+    "....aa.aa.......",
+    "....aaaaaaaa....",
+    ".....aaaaaaaa...",
+    ".......aa..aa...",
+    ".......aa..aa...",
+    "...aaaaaaaaaa...",
+    "....aaaaaaaa....",
+    ".......aa.......",
+    "................",
+    "................",
+    "................",
+  ], 0, 1);
+  save({ name: "dollar", tags: ["money", "price", "currency", "usd", "cost"], category: "commerce", size: 16, colors: { a: "#10B981", k: "#047857" },
+    base: g.map((r, y) => [...r].map((c, x) => (c === "a" && (r[x + 1] !== "a" || g[y + 1]?.[x] !== "a") ? "k" : c)).join("")) }); }
+
+// ---------- file (face) / file-text ----------
+const FILE = { o: "#1E2A44", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", a: "#C9D2DF", e: "#1E2A44", p: "#FF9FB5", k: "#7C889C" };
+const fileRows = [
+  "................",
+  "..ooooooooo.....",
+  "..obbbbbbboao...",
+  "..obbbbbbboaao..",
+  "..obbbbbbboooo..",
+  "..obbbbbbbbbbo..",
+  "..obbbbbbbbbbo..",
+  "..obbebbbbebbo..",
+  "..obbebbbbebbo..",
+  "..obpbbbbbbpbo..",
+  "..obbbbbbbbbbo..",
+  "..obbbbbbbbbbo..",
+  "..obbbbbbbbbbo..",
+  "..oooooooooooo..",
+  "................",
+  "................",
+];
+faced({ name: "file", tags: ["document", "page", "paper", "doc"], category: "files", size: 16, colors: FILE, base: shade(fileRows) }, 3200);
+save({ name: "file-text", tags: ["document", "text", "notes", "article"], category: "files", size: 16, colors: FILE,
+  base: shade(setCells(noFace(fileRows), [[4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [4, 8], [5, 8], [6, 8], [7, 8], [8, 8], [9, 8], [10, 8], [11, 8], [4, 10], [5, 10], [6, 10], [7, 10], [8, 10], [9, 10], [10, 10], [11, 10], [4, 12], [5, 12], [6, 12], [7, 12], [8, 12]], "k")) });
+
+// ---------- flag ----------
+save({ name: "flag", tags: ["report", "mark", "goal", "milestone"], category: "status", size: 16, colors: { ...RED, a: "#A9B4C6" },
+  base: shade(shift([
+    ".ooo............",
+    ".oaoooooooooo...",
+    ".oaobbbbbbbbbo..",
+    ".oaobbbbbbbbbbo.",
+    ".oaobbbbbbbbbbo.",
+    ".oaobbbbbbbbbo..",
+    ".oaobbbbbbbbbo..",
+    ".oaoooooooooo...",
+    ".oao............",
+    ".oao............",
+    ".oao............",
+    ".oao............",
+    ".oao............",
+    ".oao............",
+    ".ooo............",
+    "................",
+  ], 1, 1)) });
+
+// ---------- hash (#): 2px strokes, no outline ----------
+save({ name: "hash", tags: ["hashtag", "number", "channel", "tag"], category: "development", size: 16, colors: { a: "#8C73F0", k: "#5B3FC4" },
+  base: paint((x, y) => { const v = (x === 5 || x === 6 || x === 9 || x === 10) && y >= 2 && y <= 13, h = (y === 5 || y === 6 || y === 9 || y === 10) && x >= 2 && x <= 13;
+    if (!v && !h) return null; return (v && (x === 6 || x === 10)) || (h && (y === 6 || y === 10)) ? "k" : "a"; }) });
+
+// ---------- image: hills in accent and sun in dark detail, so mono keeps them (sky and body are both 22% in mono) ----------
+save({ name: "image", tags: ["photo", "picture", "gallery", "landscape"], category: "media", size: 16,
+  colors: { o: "#13233F", w: "#CFE8FF", k: "#FFC531", a: "#34D399" },
+  base: [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwkkwwo.",
+    ".owwwwwwwwkkwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwawwwwwwwo.",
+    ".owwwaaawwwwwwo.",
+    ".owwaaaaawwawwo.",
+    ".owaaaaaaaaaawo.",
+    ".oaaaaaaaaaaaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+  ] });
+
+// ---------- map: folded in three, middle panel raised, dashed route ----------
+save({ name: "map", tags: ["route", "directions", "travel", "navigation"], category: "maps", size: 16,
+  colors: { o: "#0F3A2E", b: "#9BE7B5", h: "#D2F7DF", s: "#6FCF97", a: "#6FCF97", k: "#FF3B5C" },
+  base: setCells(shade([
+    "................",
+    "................",
+    ".....oooooo.....",
+    ".oooooaaaaooooo.",
+    ".obbboaaaaobbbo.",
+    ".obbboaaaaobbbo.",
+    ".obbboaaaaobbbo.",
+    ".obbboaaaaobbbo.",
+    ".obbboaaaaobbbo.",
+    ".obbboaaaaobbbo.",
+    ".obbboaaaaobbbo.",
+    ".obbboaaaaobbbo.",
+    ".obbboooooobbbo.",
+    ".ooooo....ooooo.",
+    "................",
+    "................",
+  ]), [[2, 11], [3, 10], [6, 9], [7, 8], [8, 8], [9, 7], [11, 6], [12, 5]], "k") });
+
+// ---------- menu ----------
+save({ name: "menu", tags: ["hamburger", "navigation", "list", "bars"], category: "interface", size: 16, colors: VIOLET,
+  base: shade(outline(paint((x, y) => (x >= 2 && x <= 13 && [2, 3, 7, 8, 12, 13].includes(y) ? "b" : null)))) });
+
+// ---------- moon (face) ----------
+{ const moon = outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 && Math.hypot(x - 11, y - 6) > 5.2 ? "b" : null)));
+  faced({ name: "moon", tags: ["night", "dark mode", "sleep", "crescent"], category: "nature", size: 16,
+    colors: { o: "#2B1F52", b: "#FFE38A", h: "#FFF6CC", s: "#F2C14E", e: "#2B1F52", p: "#FFB3A0" },
+    base: shade(setCells(setCells(moon, [[3, 8], [3, 9], [5, 8], [5, 9]], "e"), [[2, 10], [6, 10]], "p")) }, 3600); }
+
+// ---------- more-horizontal: square dots (round 2x2 dots turned into little crosses) ----------
+save({ name: "more-horizontal", tags: ["ellipsis", "options", "dots", "overflow"], category: "interface", size: 16, colors: VIOLET,
+  base: shade([
+    "................", "................", "................", "................", "................", "................",
+    ".oooo.oooo.oooo.",
+    ".obbo.obbo.obbo.",
+    ".obbo.obbo.obbo.",
+    ".oooo.oooo.oooo.",
+    "................", "................", "................", "................", "................", "................",
+  ]) });
+
+// ---------- volume-off: speaker with a red x ----------
+const speaker = (x, y) => (x >= 2 && x <= 4 && y >= 6 && y <= 9) || (x >= 5 && x <= 7 && y >= 6 - (x - 4) && y <= 9 + (x - 4)) ? "b" : null;
+save({ name: "volume-off", tags: ["mute", "sound off", "silent", "audio"], category: "media", size: 16, colors: { ...BLUE, k: "#E11D48" },
+  base: setCells(shade(outline(paint(speaker))), [[10, 5], [11, 6], [12, 7], [13, 8], [14, 9], [14, 5], [13, 6], [11, 8], [10, 9], [10, 10], [14, 10]].filter(([x, y]) => !(x === 10 && y === 10) && !(x === 14 && y === 10)), "k") });
+
+// ---------- pause ----------
+save({ name: "pause", tags: ["stop", "hold", "media", "player"], category: "media", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => ((x >= 3 && x <= 5) || (x >= 10 && x <= 12)) && y >= 2 && y <= 13 ? "b" : null))) });

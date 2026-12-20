@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "volume-off",
+  "tags": [
+    "mute",
+    "sound off",
+    "silent",
+    "audio"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#E11D48"
+  },
+  "base": [
+    "................",
+    "................",
+    ".......o........",
+    "......oho.......",
+    ".....ohso.......",
+    "..ooohbso.k...k.",
+    ".ohhhbbso..k.k..",
+    ".ohbbbbso...k...",
+    ".ohbbbbso..k.k..",
+    ".obssbbso.k...k.",
+    "..ooobbso.......",
+    ".....obso.......",
+    "......oso.......",
+    ".......o........",
+    "................",
+    "................"
+  ]
+}
