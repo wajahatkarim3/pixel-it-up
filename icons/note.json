@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "note",
+  "tags": [
+    "sticky",
+    "memo",
+    "reminder",
+    "notes"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#E09A00"
+  },
+  "base": [
+    "................",
+    "..oooooooooooo..",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbpbbbbbbpbso.",
+    ".ohbbbbbbbbbbao.",
+    ".ohbbbbbbbbbaao.",
+    ".ohbbbbbbbbaao..",
+    ".ohbbbbbbbaao...",
+    ".obssssssaao....",
+    "..ooooooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

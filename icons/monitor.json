@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "monitor",
+  "tags": [
+    "screen",
+    "desktop",
+    "display",
+    "computer"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "w": "#CFE8FF",
+    "b": "#5B6B82",
+    "h": "#8796AD",
+    "s": "#3F4A5C",
+    "e": "#1F2937",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".oooooooooooooo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwewwwwewwwo.",
+    ".owwwewwwwewwwo.",
+    ".owwpwwwwwwpwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    "......ohbo......",
+    "......ohso......",
+    "....oohbbboo....",
+    "...ohbssssbso...",
+    "...oooooooooo...",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "4": ".owwwwwwwwwwwwo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

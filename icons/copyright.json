@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "copyright",
+  "tags": [
+    "legal",
+    "rights",
+    "license",
+    "c"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "a": "#7C889C",
+    "k": "#1F2937"
+  },
+  "base": [
+    "................",
+    "......aaaa......",
+    "....aaa..aaa....",
+    "...aa......aa...",
+    "..aa........aa..",
+    "..a...kkkk...a..",
+    ".aa..k.......aa.",
+    ".a...k........a.",
+    ".a...k........a.",
+    ".aa..k.......aa.",
+    "..a...kkkk...a..",
+    "..aa........aa..",
+    "...aa......aa...",
+    "....aaa..aaa....",
+    "......aaaa......",
+    "................"
+  ]
+}

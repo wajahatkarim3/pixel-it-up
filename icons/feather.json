@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "feather",
+  "tags": [
+    "write",
+    "quill",
+    "light",
+    "author"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#E6F4FF",
+    "h": "#FFFFFF",
+    "s": "#9CC3FF"
+  },
+  "base": [
+    "................",
+    "................",
+    ".........oooo...",
+    "........ohhhbo..",
+    "......oohbbbso..",
+    ".....ohhbbobso..",
+    "....ohbbbobbso..",
+    "....ohbbobbso...",
+    "...ohbbobbso....",
+    "..ohbbobbbso....",
+    "..ohbobbsso.....",
+    "..ohobbsoo......",
+    "..oossso........",
+    "..ooooo.........",
+    ".o..............",
+    "................"
+  ]
+}

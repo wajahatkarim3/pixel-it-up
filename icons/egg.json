@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "egg",
+  "tags": [
+    "easter",
+    "breakfast",
+    "food",
+    "start"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FFF6E5",
+    "h": "#FFFFFF",
+    "s": "#F2C38B",
+    "e": "#3B1D14",
+    "p": "#FF9F8A"
+  },
+  "base": [
+    "................",
+    "................",
+    ".......oo.......",
+    "......ohbo......",
+    ".....ohbbbo.....",
+    "....ohbbbbbo....",
+    "...ohbbbbbbbo...",
+    "...ohbbbbbbso...",
+    "..ohbbebbebbbo..",
+    "..ohbbebbebbso..",
+    "..obbpbbbbpbso..",
+    "...ohbbbbbbso...",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obssso.....",
+    "......oooo......"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": "..ohbbbbbbbbbo.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

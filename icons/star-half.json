@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "star-half",
+  "tags": [
+    "rating",
+    "half",
+    "review",
+    "score"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#5A3A00",
+    "a": "#FFC531",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "......oawo......",
+    "......oawo......",
+    ".....oaawwo.....",
+    "oooooaaawwwooooo",
+    "oaaaaaaawwwwwwwo",
+    ".oaaaaaawwwwwwo.",
+    "..oaaaaawwwwwo..",
+    "...oaaaawwwwo...",
+    "...oaaaawwwwo...",
+    "..oaaaaawwwwwo..",
+    "..oaaaaoowwwwo..",
+    ".oaaaao..owwwwo.",
+    ".oaaao....owwwo.",
+    ".oooo......oooo.",
+    "................"
+  ]
+}

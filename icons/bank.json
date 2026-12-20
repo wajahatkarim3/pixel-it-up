@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bank",
+  "tags": [
+    "finance",
+    "money",
+    "institution",
+    "museum"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C",
+    "k": "#3F4A5C"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    ".....oohboo.....",
+    "...oohhbbhboo...",
+    ".oohbssssssbsoo.",
+    "oooooooooooooooo",
+    ".ohhkhhkkhhkhbo.",
+    ".ohbkbbkkbbkbso.",
+    ".ohbkbbkkbbkbso.",
+    ".ohbkbbkkbbkbso.",
+    ".obsksskkssksso.",
+    ".oooooooooooooo.",
+    "ohbbbbbbbbbbbbso",
+    "oooooooooooooooo",
+    "................",
+    "................"
+  ]
+}

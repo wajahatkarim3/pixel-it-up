@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "files",
+  "tags": [
+    "documents",
+    "pages",
+    "copies",
+    "papers"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "w": "#E3E9F2",
+    "b": "#F4F7FB",
+    "k": "#A9B4C6"
+  },
+  "base": [
+    "......oooooooo..",
+    ".....owwwwwwwwo.",
+    ".....owwwwwwwwo.",
+    ".....owwwwwwwwo.",
+    "..oooooooowwwwo.",
+    ".obbbbbbbbowwwo.",
+    ".obbbbbbbbowwwo.",
+    ".obbkkkkbbowwwo.",
+    ".obbbbbbbbowwwo.",
+    ".obbkkkkbbowwwo.",
+    ".obbbbbbbbowwwo.",
+    ".obbkkkkbboooo..",
+    ".obbbbbbbbo.....",
+    ".obbbbbbbbo.....",
+    ".obbbbbbbbo.....",
+    "..oooooooo......"
+  ]
+}

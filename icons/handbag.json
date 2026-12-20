@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "handbag",
+  "tags": [
+    "purse",
+    "fashion",
+    "bag",
+    "shopping"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#3A0F52",
+    "b": "#B45CE8",
+    "h": "#DDB0F7",
+    "s": "#8E36C4",
+    "a": "#FFC531",
+    "e": "#3A0F52",
+    "p": "#FFD1E3"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    ".....o....o.....",
+    "....o......o....",
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    "..ohbbbbbbbbso..",
+    ".ohbbebbbbebbbo.",
+    ".ohbbebbbbebbso.",
+    ".ohbpbbaabbpbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obssssssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": ".ohbbbbbbbbbbbo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

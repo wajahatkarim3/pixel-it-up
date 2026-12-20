@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "battery-low",
+  "tags": [
+    "power",
+    "low",
+    "charge",
+    "energy"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "a": "#FF3B5C",
+    "w": "#E6ECF5",
+    "k": "#7C889C"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".ooooooooooooo..",
+    ".oaawwwwwwwwwo..",
+    ".oaawwwwwwwwwooo",
+    ".oaawwwwwwwwwoko",
+    ".oaawwwwwwwwwoko",
+    ".oaawwwwwwwwwoko",
+    ".oaawwwwwwwwwoko",
+    ".oaawwwwwwwwwooo",
+    ".oaawwwwwwwwwo..",
+    ".ooooooooooooo..",
+    "................",
+    "................",
+    "................"
+  ]
+}

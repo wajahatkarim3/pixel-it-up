@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "contrast",
+  "tags": [
+    "theme",
+    "dark mode",
+    "light",
+    "half"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "w": "#FFFFFF",
+    "k": "#1F2937"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....owwwkkko....",
+    "...owwwwkkkko...",
+    "..owwwwwkkkkko..",
+    ".owwwwwwkkkkkko.",
+    ".owwwwwwkkkkkko.",
+    ".owwwwwwkkkkkko.",
+    ".owwwwwwkkkkkko.",
+    ".owwwwwwkkkkkko.",
+    ".owwwwwwkkkkkko.",
+    "..owwwwwkkkkko..",
+    "...owwwwkkkko...",
+    "....owwwkkko....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

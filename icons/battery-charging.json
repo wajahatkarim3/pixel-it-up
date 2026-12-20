@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "battery-charging",
+  "tags": [
+    "power",
+    "charging",
+    "energy",
+    "plug"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "a": "#34D399",
+    "w": "#FFFFFF",
+    "k": "#7C889C"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".ooooooooooooo..",
+    ".oaaaaaawaaaao..",
+    ".oaaaaawwaaaaooo",
+    ".oaaaawwwwaaaoko",
+    ".oaaaaawwaaaaoko",
+    ".oaaaaawaaaaaoko",
+    ".oaaaawaaaaaaoko",
+    ".oaaaaaaaaaaaooo",
+    ".oaaaaaaaaaaao..",
+    ".ooooooooooooo..",
+    "................",
+    "................",
+    "................"
+  ]
+}

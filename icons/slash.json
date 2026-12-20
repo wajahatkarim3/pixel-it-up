@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "slash",
+  "tags": [
+    "ban",
+    "block",
+    "forbidden",
+    "disabled"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohssssssbo...",
+    "..ohsoooooobbo..",
+    ".ohsobo....ohbo.",
+    ".ohsoobo...ohso.",
+    ".ohso.obo..ohso.",
+    ".ohso..obo.ohso.",
+    ".ohso...oboohso.",
+    ".obso....obohso.",
+    "..obboooooohso..",
+    "...obhhhhhhso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

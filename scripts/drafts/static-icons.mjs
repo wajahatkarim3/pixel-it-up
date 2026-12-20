@@ -2134,3 +2134,164 @@ save({ name: "disc", tags: ["cd", "dvd", "media", "music"], category: "media", s
     base: frame((i) => (i < 2 ? ".oaaaaaaaaaaaao." : i === 2 ? ".oooooooooooooo." : ".obbbbowwwwwwwo.")) });
   save({ name: "picture-in-picture", tags: ["pip", "video", "overlay", "window"], category: "interface", size: 16, colors: { o: "#13233F", a: "#3B82F6", w: "#E6F4FF" },
     base: frame((i) => (i === 4 || i === 8 ? ".owwwwwoooooooo." : i > 4 && i < 8 ? ".owwwwwoaaaaaoo." : ".owwwwwwwwwwwwo.")) }); }
+
+// ======================= batch 12 (2026-12-20) =======================
+// ---------- slash (ban sign) ----------
+save({ name: "slash", tags: ["ban", "block", "forbidden", "disabled"], category: "interface", size: 16, colors: RED,
+  base: shade(outline(paint((x, y) => (Math.abs(Math.hypot(x - 7.5, y - 7.5) - 5.3) <= 0.9 || (Math.hypot(x - 7.5, y - 7.5) <= 5.3 && Math.abs(x - y) <= 0.8) ? "b" : null)))) });
+
+// ---------- infinity / copyright: 2px and 1px glyphs, no outline ----------
+save({ name: "infinity", tags: ["loop", "forever", "unlimited", "endless"], category: "interface", size: 16, colors: { a: "#8C73F0", k: "#5B3FC4" },
+  base: paint((x, y) => { const r1 = Math.hypot(x - 4.5, y - 7.5), r2 = Math.hypot(x - 10.5, y - 7.5); return (Math.abs(r1 - 2.6) <= 0.7 || Math.abs(r2 - 2.6) <= 0.7) ? (y > 7.5 ? "k" : "a") : null; }) });
+save({ name: "copyright", tags: ["legal", "rights", "license", "c"], category: "interface", size: 16, colors: { a: "#7C889C", k: "#1F2937" },
+  base: paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5), a = (Math.atan2(y - 7.5, x - 7.5) * 180) / Math.PI;
+    if (Math.abs(d - 6.2) <= 0.5) return "a"; if (Math.abs(d - 2.8) <= 0.6 && !(a > -45 && a < 45)) return "k"; return null; }) });
+
+// ---------- question-mark ----------
+save({ name: "question-mark", tags: ["help", "unknown", "faq", "ask"], category: "status", size: 16, colors: BLUE,
+  base: shade(outline(stroke(cellsOf([[range(5, 10), 2], [range(4, 11), 3], [[4, 5, 10, 11], 4], [[10, 11], 5], [range(9, 11), 6], [range(8, 10), 7], [range(7, 8), 8], [[7, 8], [12, 13]]])))) });
+
+// ---------- monitor (face on the screen) ----------
+faced({ name: "monitor", tags: ["screen", "desktop", "display", "computer"], category: "devices", size: 16,
+  colors: { o: "#1F2937", w: "#CFE8FF", b: "#5B6B82", h: "#8796AD", s: "#3F4A5C", e: "#1F2937", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    ".oooooooooooooo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwewwwwewwwo.",
+    ".owwwewwwwewwwo.",
+    ".owwpwwwwwwpwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    "......obbo......",
+    "......obbo......",
+    "....oobbbboo....",
+    "...obbbbbbbbo...",
+    "...oooooooooo...",
+    "................",
+  ]) }, 3300);
+
+// ---------- battery-low / battery-charging ----------
+{ const bat = readIcon("battery").base.map((r) => r.replace(/[ep]/g, "a"));
+  save({ name: "battery-low", tags: ["power", "low", "charge", "energy"], category: "devices", size: 16, colors: { o: "#5A0F1E", a: "#FF3B5C", w: "#E6ECF5", k: "#7C889C" },
+    base: bat.map((r) => [...r].map((c, x) => (c === "a" && x >= 4 ? "w" : c)).join("")) });
+  save({ name: "battery-charging", tags: ["power", "charging", "energy", "plug"], category: "devices", size: 16, colors: { o: "#0F3A2E", a: "#34D399", w: "#FFFFFF", k: "#7C889C" },
+    base: setCells(bat.map((r) => [...r].map((c, x) => (c === "w" && x >= 2 && x <= 12 ? "a" : c)).join("")), [[8, 4], [7, 5], [6, 6], [7, 6], [8, 6], [9, 6], [8, 7], [7, 8], [6, 9], [8, 5], [7, 7]], "w") }); }
+
+// ---------- watch (face on the screen) ----------
+faced({ name: "watch", tags: ["smartwatch", "wearable", "time", "fitness"], category: "devices", size: 16,
+  colors: { o: "#1F2937", w: "#CFE8FF", a: "#8C73F0", e: "#1F2937", p: "#FF9FB5" },
+  base: [
+    ".....oooooo.....",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    "...oooooooooo...",
+    "...owwwwwwwwo...",
+    "...owwwwwwwwoo..",
+    "...owwewwewwoao.",
+    "...owwewwewwoao.",
+    "...owpwwwwpwoo..",
+    "...owwwwwwwwo...",
+    "...owwwwwwwwo...",
+    "...oooooooooo...",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    ".....oooooo.....",
+    "................",
+  ] }, 3100);
+
+// ---------- handbag (face) ----------
+faced({ name: "handbag", tags: ["purse", "fashion", "bag", "shopping"], category: "commerce", size: 16,
+  colors: { o: "#3A0F52", b: "#B45CE8", h: "#DDB0F7", s: "#8E36C4", a: "#FFC531", e: "#3A0F52", p: "#FFD1E3" },
+  base: shade([
+    "................",
+    "......oooo......",
+    ".....o....o.....",
+    "....o......o....",
+    "...oooooooooo...",
+    "..obbbbbbbbbbo..",
+    "..obbbbbbbbbbo..",
+    ".obbbebbbbebbbo.",
+    ".obbbebbbbebbbo.",
+    ".obbpbbaabbpbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................",
+  ]) }, 3000);
+
+// ---------- bank: wide roof, marble columns with dark gaps, stepped base (thin columns read as a trash can) ----------
+save({ name: "bank", tags: ["finance", "money", "institution", "museum"], category: "commerce", size: 16, colors: { ...SILVER, k: "#3F4A5C" },
+  base: shade([
+    "................",
+    ".......oo.......",
+    ".....oobboo.....",
+    "...oobbbbbboo...",
+    ".oobbbbbbbbbboo.",
+    "oooooooooooooooo",
+    ".obbkbbkkbbkbbo.",
+    ".obbkbbkkbbkbbo.",
+    ".obbkbbkkbbkbbo.",
+    ".obbkbbkkbbkbbo.",
+    ".obbkbbkkbbkbbo.",
+    ".oooooooooooooo.",
+    "obbbbbbbbbbbbbbo",
+    "oooooooooooooooo",
+    "................",
+    "................",
+  ]) });
+
+// ---------- rain (face): cloud lifted, drops underneath ----------
+{ const c = readIcon("cloud");
+  faced({ name: "rain", tags: ["weather", "rainy", "drops", "storm"], category: "nature", size: 16,
+    colors: { ...c.colors, a: "#3B82F6" },
+    base: setCells(shift(c.base, 0, -2), [[4, 11], [3, 12], [8, 11], [7, 12], [12, 11], [11, 12], [6, 13], [5, 14], [10, 13], [9, 14]], "a") }, 3300); }
+
+// ---------- tornado: stacked 1px lines, no outline ----------
+save({ name: "tornado", tags: ["storm", "wind", "weather", "twister"], category: "nature", size: 16, colors: { k: "#7C889C" },
+  base: paint((x, y) => { const spans = { 2: [1, 14], 4: [3, 13], 6: [4, 11], 8: [5, 10], 10: [6, 9], 12: [6, 8], 14: [7, 8] }; const s = spans[y]; return s && x >= s[0] && x <= s[1] ? "k" : null; }) });
+
+// ---------- tree (face) ----------
+{ const t = outline(paint((x, y) => (Math.hypot(x - 7.5, y - 6) <= 5.3 ? "b" : x >= 6 && x <= 9 && y >= 11 && y <= 14 ? "a" : null)));
+  faced({ name: "tree", tags: ["nature", "forest", "plant", "park"], category: "nature", size: 16, colors: { ...GREEN, a: "#8F5226", e: "#0F3A2E", p: "#FF9FB5" },
+    base: shade(setCells(setCells(t, FACE_EYES(5, 10, 6), "e"), [[4, 8], [11, 8]], "p")) }, 3300); }
+
+// ---------- contrast ----------
+save({ name: "contrast", tags: ["theme", "dark mode", "light", "half"], category: "interface", size: 16, colors: { o: "#1F2937", w: "#FFFFFF", k: "#1F2937" },
+  base: outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? (x <= 7 ? "w" : "k") : null))) });
+
+// ---------- egg (face) ----------
+{ const e = outline(paint((x, y) => { const rx = y >= 8.5 ? 4.8 : 4.8 - (8.5 - y) * 0.28; return ((x - 7.5) / rx) ** 2 + ((y - 8.5) / 6) ** 2 <= 1 ? "b" : null; }));
+  faced({ name: "egg", tags: ["easter", "breakfast", "food", "start"], category: "nature", size: 16,
+    colors: { o: "#3B1D14", b: "#FFF6E5", h: "#FFFFFF", s: "#F2C38B", e: "#3B1D14", p: "#FF9F8A" },
+    base: shade(setCells(setCells(e, FACE_EYES(6, 9, 8), "e"), [[5, 10], [10, 10]], "p")) }, 3100); }
+
+// ---------- feather ----------
+save({ name: "feather", tags: ["write", "quill", "light", "author"], category: "nature", size: 16, colors: { o: "#13233F", b: "#E6F4FF", h: "#FFFFFF", s: "#9CC3FF" },
+  base: setCells(shade(outline(paint((x, y) => { const u = (x - y) / Math.SQRT2, v = (x + y - 15) / Math.SQRT2; return (u / 6.4) ** 2 + (v / 2.9) ** 2 <= 1 ? "b" : null; }))),
+    [[3, 12], [4, 11], [5, 10], [6, 9], [7, 8], [8, 7], [9, 6], [10, 5], [2, 13], [1, 14]], "o") });
+
+// ---------- star-half: left half in accent, right half white ----------
+{ const st = readIcon("star").base.map((r) => r.replace(/[ep]/g, "b"));
+  save({ name: "star-half", tags: ["rating", "half", "review", "score"], category: "status", size: 16, colors: { o: "#5A3A00", a: "#FFC531", w: "#FFFFFF" },
+    base: st.map((r) => [...r].map((c, x) => ("bhs".includes(c) ? (x <= 7 ? "a" : "w") : c)).join("")) }); }
+
+// ---------- files: two sheets ----------
+{ const back = outline(paint((x, y) => (x >= 6 && x <= 13 && y >= 1 && y <= 10 ? "w" : null)));
+  const front = outline(setCells(paint((x, y) => (x >= 2 && x <= 9 && y >= 5 && y <= 14 ? "b" : null)), cellsOf([[range(4, 7), [7, 9, 11]]]), "k"));
+  save({ name: "files", tags: ["documents", "pages", "copies", "papers"], category: "files", size: 16, colors: { o: "#1E2A44", w: "#E3E9F2", b: "#F4F7FB", k: "#A9B4C6" }, base: over(back, front) }); }
+
+// ---------- folder-open (face) ----------
+{ const back = outline(paint((x, y) => ((x >= 1 && x <= 5 && y === 3) || (x >= 1 && x <= 13 && y >= 4 && y <= 12) ? "a" : null)));
+  const front = outline(paint((x, y) => (y >= 7 && y <= 12 && x >= 3 - (y - 7) * 0.4 && x <= 14 - (y - 7) * 0.4 ? "b" : null)));
+  faced({ name: "folder-open", tags: ["directory", "open", "browse", "files"], category: "files", size: 16, colors: { ...YELLOW, a: "#F5A623" },
+    base: shade(setCells(setCells(over(back, front), FACE_EYES(6, 10, 8), "e"), [[5, 10], [11, 10]], "p")) }, 3400); }
+
+// ---------- note (sticky note, face) ----------
+{ const n = outline(paint((x, y) => { if (x < 2 || x > 13 || y < 2 || y > 13) return null; if (x + y > 23) return null; return x + y >= 22 ? "a" : "b"; }));
+  faced({ name: "note", tags: ["sticky", "memo", "reminder", "notes"], category: "files", size: 16, colors: { ...YELLOW, a: "#E09A00" },
+    base: shade(setCells(setCells(n, FACE_EYES(5, 10, 6), "e"), [[4, 8], [11, 8]], "p")) }, 3200); }

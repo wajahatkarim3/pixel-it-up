@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "watch",
+  "tags": [
+    "smartwatch",
+    "wearable",
+    "time",
+    "fitness"
+  ],
+  "category": "devices",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#8C73F0",
+    "e": "#1F2937",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    ".....oooooo.....",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    "...oooooooooo...",
+    "...owwwwwwwwo...",
+    "...owwwwwwwwoo..",
+    "...owwewwewwoao.",
+    "...owwewwewwoao.",
+    "...owpwwwwpwoo..",
+    "...owwwwwwwwo...",
+    "...owwwwwwwwo...",
+    "...oooooooooo...",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    ".....oooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "...owwwwwwwwoao."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}
