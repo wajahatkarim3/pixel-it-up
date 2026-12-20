@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "calendar-check",
+  "tags": [
+    "event",
+    "done",
+    "booked",
+    "scheduled"
+  ],
+  "category": "time",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FFF6E5",
+    "h": "#FFFFFF",
+    "s": "#F2C38B",
+    "a": "#FF6B4A",
+    "e": "#3B1D14",
+    "p": "#FF9F8A",
+    "k": "#10B981"
+  },
+  "base": [
+    "................",
+    "....o......o....",
+    ".oooooooooooooo.",
+    ".oaaoaaaaaaoaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    ".ohhhhhhhhhhhbo.",
+    ".ohbbbbbbbkkbso.",
+    ".ohbbbbbbkkbbso.",
+    ".ohbkbbbkkbbbso.",
+    ".ohbkkbkkbbbbso.",
+    ".ohbbkkkbbbbbso.",
+    ".obssskssssssso.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

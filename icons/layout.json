@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "layout",
+  "tags": [
+    "template",
+    "page",
+    "structure",
+    "wireframe"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "a": "#3B82F6",
+    "b": "#9CC3FF",
+    "w": "#E6F4FF"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaaaaaaaaaaaao.",
+    ".oaaaaaaaaaaaao.",
+    ".oooooooooooooo.",
+    ".obbbbowwwwwwwo.",
+    ".obbbbowwwwwwwo.",
+    ".obbbbowwwwwwwo.",
+    ".obbbbowwwwwwwo.",
+    ".obbbbowwwwwwwo.",
+    ".obbbbowwwwwwwo.",
+    ".obbbbowwwwwwwo.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "timer",
+  "tags": [
+    "stopwatch",
+    "countdown",
+    "time",
+    "clock"
+  ],
+  "category": "time",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "w": "#FFFFFF",
+    "k": "#2B1F52",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "......oaao......",
+    "......oaao......",
+    "......oaao......",
+    "....oohbbboo....",
+    "...ohhbwwbhbo...",
+    "..ohbwwwwwwbbo..",
+    "..ohwwwwwkwwso..",
+    ".ohbwwwwkwwwbbo.",
+    ".ohwwwwkkwwwwso.",
+    ".ohwwwwkkwwwwso.",
+    ".obbwwwwwwwwbso.",
+    "..ohwwwwwwwwso..",
+    "..obbwwwwwwbso..",
+    "...obsbwwbsso...",
+    "....oobsssoo....",
+    "......oooo......"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "divide",
+  "tags": [
+    "math",
+    "split",
+    "calculate"
+  ],
+  "category": "charts",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    "......ohbo......",
+    "......obso......",
+    ".......oo.......",
+    "................",
+    "..oooooooooooo..",
+    ".ohhhhhhhhhhhbo.",
+    ".obssssssssssso.",
+    "..oooooooooooo..",
+    "................",
+    ".......oo.......",
+    "......ohbo......",
+    "......obso......",
+    ".......oo.......",
+    "................"
+  ]
+}

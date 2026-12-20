@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "eject",
+  "tags": [
+    "remove",
+    "media",
+    "unmount"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    "......ohbo......",
+    ".....ohbbbo.....",
+    "....ohbbbbbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    "..ohbbbbbbbbso..",
+    ".ohssssssssssso.",
+    "..oooooooooooo..",
+    "..oooooooooooo..",
+    ".ohhhhhhhhhhhbo.",
+    ".obssssssssssso.",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ]
+}

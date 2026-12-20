@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "images",
+  "tags": [
+    "photos",
+    "gallery",
+    "album",
+    "pictures"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "w": "#CFE8FF",
+    "k": "#FFC531",
+    "a": "#34D399"
+  },
+  "base": [
+    ".....oooooooooo.",
+    "....owwwwwwwwwwo",
+    "....owwwwwwwwwwo",
+    "....owwwwwwwwwwo",
+    ".oooooooooowwwwo",
+    "owwwwwwwwwwowwwo",
+    "owwwwwwkkwwowwwo",
+    "owwwwwwkkwwowwwo",
+    "owwwwwwwwwwowwwo",
+    "owwwwwwwwwwowwwo",
+    "owwwawwwwwwoooo.",
+    "owwaaawwwwwo....",
+    "owaaaaaaaaao....",
+    "oaaaaaaaaaao....",
+    ".oooooooooo.....",
+    "................"
+  ]
+}

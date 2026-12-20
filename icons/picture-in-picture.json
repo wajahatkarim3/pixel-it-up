@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "picture-in-picture",
+  "tags": [
+    "pip",
+    "video",
+    "overlay",
+    "window"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "a": "#3B82F6",
+    "w": "#E6F4FF"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwwwoooooooo.",
+    ".owwwwwoaaaaaoo.",
+    ".owwwwwoaaaaaoo.",
+    ".owwwwwoaaaaaoo.",
+    ".owwwwwoooooooo.",
+    ".owwwwwwwwwwwwo.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

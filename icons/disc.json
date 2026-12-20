@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "disc",
+  "tags": [
+    "cd",
+    "dvd",
+    "media",
+    "music"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#C9D2DF",
+    "h": "#FFFFFF",
+    "s": "#8796AD",
+    "a": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbbaaaabbbso.",
+    ".ohbbbaooabbbso.",
+    ".ohbbbaooabbbso.",
+    ".ohbbbaaaabbbso.",
+    ".obbbbbbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

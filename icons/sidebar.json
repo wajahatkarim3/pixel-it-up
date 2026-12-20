@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "sidebar",
+  "tags": [
+    "panel",
+    "navigation",
+    "drawer",
+    "layout"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "a": "#8C73F0",
+    "w": "#E6F4FF"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oaaaowwwwwwwwo.",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "percent",
+  "tags": [
+    "discount",
+    "sale",
+    "rate",
+    "ratio"
+  ],
+  "category": "charts",
+  "size": 16,
+  "colors": {
+    "a": "#8C73F0",
+    "k": "#5B3FC4"
+  },
+  "base": [
+    "................",
+    "................",
+    "...aaa.....aa...",
+    "..aaaaa....aa...",
+    "..aa.aa...aa....",
+    "..aaaaa..aa.....",
+    "...aaa..aa......",
+    ".......aa.......",
+    ".......ak.......",
+    "......ak..kkk...",
+    ".....ak..kkkkk..",
+    "....ak...kk.kk..",
+    "...ak....kkkkk..",
+    "...kk.....kkk...",
+    "................",
+    "................"
+  ]
+}

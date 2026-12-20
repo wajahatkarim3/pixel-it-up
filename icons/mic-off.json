@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "mic-off",
+  "tags": [
+    "mute",
+    "microphone off",
+    "silent"
+  ],
+  "category": "media",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FF6B4A",
+    "h": "#FFC2B0",
+    "s": "#E0472A",
+    "e": "#3B1D14",
+    "p": "#FFD1C2"
+  },
+  "base": [
+    ".o..............",
+    ".oo...oooo......",
+    "..oo.ohhhbo.....",
+    "...oo.bbbbbo....",
+    "....oo.bbbso....",
+    "....ooo.bbso....",
+    "..o.oboo.bbo.o..",
+    "..o.obboo.so.o..",
+    "..o..obsoo...o..",
+    "...o..ooooo.o...",
+    "....oo....oo....",
+    "......oooo.oo...",
+    ".......oo...oo..",
+    ".......oo....oo.",
+    ".....oooooo...o.",
+    "................"
+  ]
+}

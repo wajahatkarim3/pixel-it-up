@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "user-circle",
+  "tags": [
+    "profile",
+    "account",
+    "avatar",
+    "me"
+  ],
+  "category": "people",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "w": "#E6F4FF",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "a": "#3B82F6",
+    "e": "#1E2A44",
+    "p": "#FF9A7A"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....owwwwwwo....",
+    "...owwwwwwwwo...",
+    "..owwwbbbbwwwo..",
+    ".owwwbebbebwwwo.",
+    ".owwwbebbebwwwo.",
+    ".owwwbbbbbbwwwo.",
+    ".owwwwbbbbwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    ".owwwaaaaaawwwo.",
+    "..owaaaaaaaawo..",
+    "...oaaaaaaaao...",
+    "....oaaaaaao....",
+    ".....oooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": ".owwwbbbbbbwwwo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

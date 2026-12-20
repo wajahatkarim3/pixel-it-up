@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "fingerprint",
+  "tags": [
+    "touch id",
+    "biometric",
+    "identity",
+    "security"
+  ],
+  "category": "security",
+  "size": 16,
+  "colors": {
+    "a": "#6A4FD8"
+  },
+  "base": [
+    "....aaa..aaa....",
+    "...aa..aa..aa...",
+    "..aa.aaaaaa.aa..",
+    "..a.a......a.a..",
+    ".a.aa.aaaa.aa.a.",
+    ".a.a.a....a.a.a.",
+    ".a.a.a.aa.a.a.a.",
+    ".a.aa.a..a.aa.a.",
+    ".a.aa.a..a.aa.a.",
+    ".a.a.a......a.a.",
+    ".a.a.a......a.a.",
+    ".a....aaa..aa.a.",
+    "..a........a.a..",
+    "..aa...aaaa.aa..",
+    "...a...aa...a...",
+    "................"
+  ]
+}

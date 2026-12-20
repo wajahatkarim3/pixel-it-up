@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "redo",
+  "tags": [
+    "forward",
+    "repeat",
+    "again",
+    "next"
+  ],
+  "category": "arrows",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "..........o.....",
+    ".........oho....",
+    ".........ohbo...",
+    "...ooooooohbbo..",
+    "..ohbbbbbbbbbso.",
+    ".ohsoooooohbso..",
+    "ohso.....ohso...",
+    "obo......oso....",
+    "obo.......o.....",
+    "obo.............",
+    "obbo............",
+    ".obboooooo......",
+    "..obbbbbbso.....",
+    "...ooooooo......",
+    "................"
+  ]
+}

@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **214** (bold). Left: 313.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **236** (bold). Left: 291.
 
 | Group | Icons |
 |---|---|
@@ -25,19 +25,19 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Actions (29)
 
-**plus**, **minus**, **close**, **check**, **plus-circle**, minus-circle, **check-circle**, **close-circle**, **edit**, **trash**, **copy**, **scissors**, **save**, **search**, **zoom-in**, **zoom-out**, **filter**, **share**, **download**, **upload**, **cloud-download**, **cloud-upload**, **link**, **print**, **refresh**, **eye**, **eye-off**, **bookmark**, recycle
+**plus**, **minus**, **close**, **check**, **plus-circle**, **minus-circle**, **check-circle**, **close-circle**, **edit**, **trash**, **copy**, **scissors**, **save**, **search**, **zoom-in**, **zoom-out**, **filter**, **share**, **download**, **upload**, **cloud-download**, **cloud-upload**, **link**, **print**, **refresh**, **eye**, **eye-off**, **bookmark**, **recycle**
 
 ### Arrows (27)
 
-**arrow-up**, **arrow-down**, **arrow-left**, **arrow-right**, **chevron-up**, **chevron-down**, **chevron-left**, **chevron-right**, **arrow-up-left**, **arrow-up-right**, **arrow-down-left**, **arrow-down-right**, **arrow-up-circle**, **arrow-down-circle**, **arrow-left-circle**, **arrow-right-circle**, **external-link**, **login**, **logout**, undo, redo, forward, **repeat**, **shuffle**, **sort**, **maximize**, **minimize**
+**arrow-up**, **arrow-down**, **arrow-left**, **arrow-right**, **chevron-up**, **chevron-down**, **chevron-left**, **chevron-right**, **arrow-up-left**, **arrow-up-right**, **arrow-down-left**, **arrow-down-right**, **arrow-up-circle**, **arrow-down-circle**, **arrow-left-circle**, **arrow-right-circle**, **external-link**, **login**, **logout**, **undo**, **redo**, **forward**, **repeat**, **shuffle**, **sort**, **maximize**, **minimize**
 
 ### Media (27)
 
-**play**, **pause**, stop, **play-circle**, **pause-circle**, **stop-circle**, **skip-back**, **skip-forward**, eject, **music**, album, disc, **film**, **video**, **video-off**, **camera**, **image**, images, **mic**, mic-off, **volume**, **volume-low**, **volume-off**, **headphones**, **radio**, **cast**, **tv**
+**play**, **pause**, **stop**, **play-circle**, **pause-circle**, **stop-circle**, **skip-back**, **skip-forward**, **eject**, **music**, **album**, **disc**, **film**, **video**, **video-off**, **camera**, **image**, **images**, **mic**, **mic-off**, **volume**, **volume-low**, **volume-off**, **headphones**, **radio**, **cast**, **tv**
 
 ### Interface (21)
 
-**home**, **settings**, **menu**, **more-horizontal**, **more-vertical**, **grid**, **list**, list-ordered, sidebar, layout, **table**, **sliders**, **toggle**, **checkbox**, picture-in-picture, **loader**, slash, **asterisk**, infinity, copyright, question-mark
+**home**, **settings**, **menu**, **more-horizontal**, **more-vertical**, **grid**, **list**, **list-ordered**, **sidebar**, **layout**, **table**, **sliders**, **toggle**, **checkbox**, **picture-in-picture**, **loader**, slash, **asterisk**, infinity, copyright, question-mark
 
 ### Devices (20)
 
@@ -81,23 +81,23 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Charts & math (8)
 
-**bar-chart**, **pie-chart**, **trending-up**, **activity**, **target**, **calculator**, percent, divide
+**bar-chart**, **pie-chart**, **trending-up**, **activity**, **target**, **calculator**, **percent**, **divide**
 
 ### Time (6)
 
-**clock**, **calendar**, calendar-check, **hourglass**, timer, alarm
+**clock**, **calendar**, **calendar-check**, **hourglass**, **timer**, alarm
 
 ### Security (6)
 
-**lock**, **unlock**, **key**, **shield**, **shield-check**, fingerprint
+**lock**, **unlock**, **key**, **shield**, **shield-check**, **fingerprint**
 
 ### People (5)
 
-**user**, **users**, **user-plus**, **user-minus**, user-circle
+**user**, **users**, **user-plus**, **user-minus**, **user-circle**
 
 ### More UI (20)
 
-trending-down, file-plus, file-minus, calendar-plus, user-check, reply, history, dashboard, gauge, backspace, columns, cloud-off, translate, network, scan, id-card, piggy-bank, folder-check, braces, voicemail
+trending-down, file-plus, file-minus, calendar-plus, user-check, **reply**, history, dashboard, gauge, backspace, columns, cloud-off, translate, network, scan, id-card, piggy-bank, folder-check, braces, voicemail
 
 ## Fun sets (152)
 
