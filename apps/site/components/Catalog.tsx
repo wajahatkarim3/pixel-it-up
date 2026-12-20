@@ -1,113 +1,162 @@
 "use client";
 
-import { PixelIcon, type IconName } from "@pixelitup/react";
-import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
-import type { IconEntry } from "@/lib/icons";
-import { Inspector } from "./Inspector";
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import type { Entry, Section, Tab } from "@/lib/icons";
+import { GITHUB, REQUEST_ICON } from "@/lib/site";
+import { BrandLogo } from "@pixelitup/brands";
+import { InstallBox } from "./InstallBox";
+import { OPEN_EVENT } from "./Dock";
+import { Glyph } from "./Glyph";
+import { IconDetail } from "./IconDetail";
 
-export interface Look {
-  size: number;
-  color: string;
-  palette: boolean;
-  face: boolean;
-  dark: boolean;
-}
+const slugFromPath = (p: string) => /^\/icons\/([^/]+)\/?$/.exec(p)?.[1] ?? null;
 
-const SIZES = [16, 24, 32, 48, 64];
-const INK = "#121212";
-const PAPER = "#f4f4f1";
-
-export function Catalog({ icons }: { icons: IconEntry[] }) {
+/** Tabs, search and every icon and logo, grouped in sections. Opening one shows it in a sheet at /icons/<slug>/. */
+export function Catalog({ entries, sections, tabs }: { entries: Entry[]; sections: Section[]; tabs: Tab[] }) {
   const [query, setQuery] = useState("");
   const q = useDeferredValue(query.trim().toLowerCase());
-  const [look, setLook] = useState<Look>({ size: 48, color: INK, palette: true, face: true, dark: false });
-  const [open, setOpenState] = useState<IconEntry | null>(null);
-  // #icon=heart opens that icon, so links can point straight at one.
-  const setOpen = useCallback((i: IconEntry | null) => {
-    setOpenState(i);
-    history.replaceState(null, "", i ? `#icon=${i.name}` : location.pathname + location.search);
-  }, []);
-  useEffect(() => {
-    const name = new URLSearchParams(location.hash.slice(1)).get("icon");
-    const hit = icons.find((i) => i.name === name);
-    if (hit) setOpenState(hit);
-  }, [icons]);
-  const set = (p: Partial<Look>) => setLook((l) => ({ ...l, ...p }));
+  const [tab, setTabState] = useState("all");
+  const [open, setOpen] = useState<Entry | null>(null);
+  const pushed = useRef(false);
+  const top = useRef<HTMLDivElement>(null);
+  const bySlug = useMemo(() => new Map(entries.map((e) => [e.slug, e])), [entries]);
 
-  const shown = useMemo(
-    () => (q ? icons.filter((i) => [i.name, i.title, i.category, ...i.tags].some((s) => s.toLowerCase().includes(q))) : icons),
-    [icons, q],
+  const setTab = (id: string) => {
+    setTabState(id);
+    // Jump back to the first result, with the tabs where they stick.
+    const y = (top.current?.getBoundingClientRect().top ?? 0) + window.scrollY - 12;
+    if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" });
+    history.replaceState(history.state, "", id === "all" ? "/icons/" : `/icons/#${id}`);
+  };
+  const show = useCallback(
+    (slug: string) => {
+      const e = bySlug.get(slug);
+      if (!e) return;
+      setOpen(e);
+      history.pushState(history.state, "", `/icons/${slug}/`);
+      pushed.current = true;
+    },
+    [bySlug],
   );
+  const close = useCallback(() => {
+    if (pushed.current) history.back();
+    else history.replaceState(history.state, "", "/icons/");
+    pushed.current = false;
+    setOpen(null);
+  }, []);
+
+  useEffect(() => {
+    const hash = location.hash.slice(1);
+    if (hash === "search") document.getElementById("icon-search")?.focus();
+    else if (tabs.some((t) => t.id === hash)) setTabState(hash);
+    const onPop = () => {
+      const slug = slugFromPath(location.pathname);
+      pushed.current = false;
+      setOpen(slug ? (bySlug.get(slug) ?? null) : null);
+    };
+    const onOpen = (e: Event) => show((e as CustomEvent<string>).detail);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+    window.addEventListener("popstate", onPop);
+    window.addEventListener(OPEN_EVENT, onOpen);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("popstate", onPop);
+      window.removeEventListener(OPEN_EVENT, onOpen);
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [tabs, bySlug, show, close]);
+
+  const shown = useMemo(() => {
+    const hit = (e: Entry) => !q || [e.slug, e.title, e.section, ...e.tags].some((s) => s.toLowerCase().includes(q));
+    return entries.filter((e) => (q || tab === "all" || e.tab === tab) && hit(e));
+  }, [entries, q, tab]);
+  const groups = sections.map((s) => ({ ...s, items: shown.filter((e) => e.section === s.id) })).filter((g) => g.items.length);
 
   return (
-    <section className={look.dark ? "catalog dark" : "catalog"}>
+    <section className="catalog">
       <div className="sec-head">
-        <h2>the whole set</h2>
-        <p>Hover to play. Click for code and downloads.</p>
+        <h1>the whole set</h1>
+        <p>
+          {entries.filter((e) => e.kind === "icon").length} icons and {entries.filter((e) => e.kind === "brand").length} brand logos. Hover to play, click for code and downloads, recolour from the dock.
+        </p>
+        <div className="sec-cta">
+          <InstallBox />
+          <a className="round-btn" href={GITHUB} aria-label="Pixel It Up on GitHub" title="GitHub">
+            <BrandLogo name="github" size={20} color="currentColor" />
+          </a>
+        </div>
       </div>
+      <div ref={top} />
 
       <div className="toolbar">
         <input
+          id="icon-search"
           className="search"
           type="search"
-          placeholder={`search ${icons.length} icons…`}
+          placeholder={`search ${entries.length} icons…`}
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           aria-label="Search icons"
         />
-        <div className="seg" role="group" aria-label="Color mode">
-          <button className={look.palette ? "on" : ""} onClick={() => set({ palette: true })}>
-            color
-          </button>
-          <button className={!look.palette ? "on" : ""} onClick={() => set({ palette: false })}>
-            mono
-          </button>
+        <div className="cat-tabs" role="tablist" aria-label="Categories">
+          {tabs.map((t) => {
+            const on = !q && tab === t.id;
+            const sample = bySlug.get(t.sample);
+            return (
+              <button key={t.id} role="tab" aria-selected={on} className={on ? "cat-tab on" : "cat-tab"} onClick={() => (setQuery(""), setTab(t.id))}>
+                {sample && <Glyph entry={sample} size={20} animate={false} />}
+                <span>{t.label}</span>
+                <small>{t.count}</small>
+              </button>
+            );
+          })}
         </div>
-        {!look.palette && (
-          <label className="swatch" title="Icon color">
-            <input type="color" value={look.color} onChange={(e) => set({ color: e.target.value })} />
-            <span style={{ background: look.color }} />
-          </label>
-        )}
-        <button className={look.face ? "chip on" : "chip"} onClick={() => set({ face: !look.face })} aria-pressed={look.face}>
-          <PixelIcon name="heart" size={16} palette face={look.face} animate={false} /> face
-        </button>
-        <div className="seg" role="group" aria-label="Icon size">
-          {SIZES.map((s) => (
-            <button key={s} className={look.size === s ? "on" : ""} onClick={() => set({ size: s })} title={s % 16 ? "Pixel-perfect on 2x screens" : "Pixel-perfect everywhere"}>
-              {s}
-            </button>
-          ))}
-        </div>
-        <button
-          className={look.dark ? "chip on" : "chip"}
-          onClick={() => set({ dark: !look.dark, color: look.dark ? INK : PAPER })}
-          aria-pressed={look.dark}
-        >
-          dark
-        </button>
       </div>
 
-      <div className="grid">
-        {shown.map((i) => (
-          <button key={i.name} className="card pxu-group" onClick={() => setOpen(i)} aria-label={`${i.title} icon`}>
-            <span className="card-icon">
-              <PixelIcon
-                name={i.name as IconName}
-                size={look.size}
-                color={look.palette ? undefined : look.color}
-                palette={look.palette}
-                face={look.face}
-              />
-            </span>
-            <span className="card-name">{i.name}</span>
-            {i.states.length > 0 && <span className="badge" title={`animated: ${i.states.join(", ")}`} />}
-          </button>
-        ))}
-        {shown.length === 0 && <p className="empty">No icons match “{query}”. Request one on GitHub.</p>}
-      </div>
+      {groups.map((g) => (
+        <div key={g.id} className="cat-section" id={`s-${g.id}`}>
+          <h2 className="cat-title">
+            {g.label} <small>{g.items.length}</small>
+          </h2>
+          <div className="grid">
+            {g.items.map((e) => (
+              <a
+                key={e.slug}
+                href={`/icons/${e.slug}/`}
+                className="card pxu-group"
+                onClick={(ev) => {
+                  if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+                  ev.preventDefault();
+                  show(e.slug);
+                }}
+                aria-label={`${e.title} ${e.kind === "brand" ? "logo" : "icon"}`}
+              >
+                <span className="card-icon">
+                  <Glyph entry={e} size={48} />
+                </span>
+                <span className="card-name">{e.kind === "brand" ? e.title : e.slug}</span>
+                {e.states.length > 0 && <span className="badge" title={`animated: ${e.states.join(", ")}`} />}
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+      {groups.length === 0 && (
+        <p className="empty">
+          No icons match “{query}”. <a href={REQUEST_ICON}>Request it on GitHub</a>.
+        </p>
+      )}
 
-      {open && <Inspector icon={open} look={look} onClose={() => setOpen(null)} />}
+      {open && (
+        <div className="backdrop" onClick={close}>
+          <div className="sheet" role="dialog" aria-modal="true" aria-label={open.title} onClick={(e) => e.stopPropagation()}>
+            <IconDetail key={open.slug} entry={open} onClose={close} />
+            <a className="sheet-link" href={`/icons/${open.slug}/`}>
+              open page →
+            </a>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

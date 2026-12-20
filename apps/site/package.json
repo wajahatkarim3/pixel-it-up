@@ -8,6 +8,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@pixelitup/brands": "workspace:*",
     "@pixelitup/core": "workspace:*",
     "@pixelitup/react": "workspace:*",
     "next": "^16.4.6",

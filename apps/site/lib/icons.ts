@@ -3,36 +3,132 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { ANIM_STATES, compileIcon, pascal } from "@pixelitup/core";
 
-export interface IconEntry {
+/** One entry in the catalog: an icon from icons/ or a brand logo from brands/. */
+export interface Entry {
+  /** URL and key: "cat", "github-logo". Never clashes between icons and logos. */
+  slug: string;
+  /** Name the component registry knows: icon name, or brand file name ("github"). */
   name: string;
+  kind: "icon" | "brand";
   title: string;
+  /** Named export: CatIcon, GithubLogo. */
   component: string;
   tags: string[];
-  category: string;
+  section: string;
+  tab: string;
   /** Animation states this icon has, e.g. ["hover"]. Empty = static. */
   states: string[];
-  /** Has a face (the face prop does something). */
+  /** Has a switchable face (the face prop does something). */
   face: boolean;
 }
 
+export interface Section {
+  id: string;
+  label: string;
+  tab: string;
+  count: number;
+}
+export interface Tab {
+  id: string;
+  label: string;
+  count: number;
+  /** Slug of the icon shown on the tab. */
+  sample: string;
+}
 
-const ICONS = join(process.cwd(), "../../icons");
+// Sections in display order (the `category` in each JSON file), grouped into tabs.
+const SECTIONS: [id: string, label: string, tab: string][] = [
+  ["interface", "Interface", "ui"],
+  ["actions", "Actions", "ui"],
+  ["arrows", "Arrows", "ui"],
+  ["media", "Media", "ui"],
+  ["communication", "Communication", "ui"],
+  ["files", "Files", "ui"],
+  ["devices", "Devices", "ui"],
+  ["commerce", "Shopping & money", "ui"],
+  ["status", "Status", "ui"],
+  ["people", "People", "ui"],
+  ["time", "Time", "ui"],
+  ["security", "Security", "ui"],
+  ["charts", "Charts", "ui"],
+  ["maps", "Maps & places", "ui"],
+  ["design", "Design & text", "ui"],
+  ["development", "Development", "ui"],
+  ["nature", "Weather & nature", "ui"],
+  ["objects", "Objects", "ui"],
+  ["characters", "Characters", "characters"],
+  ["animals", "Animals", "animals"],
+  ["food", "Food & drink", "food"],
+  ["emoji", "Emoji", "emoji"],
+  ["vehicles", "Vehicles", "vehicles"],
+  ["celebrations", "Celebrations", "life"],
+  ["home", "Home & life", "life"],
+  ["health", "Health", "life"],
+  ["science", "Science & school", "life"],
+  ["sports", "Sports & games", "life"],
+  ["big-tech", "Big tech", "brands"],
+  ["ai", "AI", "brands"],
+  ["social", "Social", "brands"],
+  ["chat", "Chat", "brands"],
+  ["developer-tools", "Developer tools", "brands"],
+  ["apps", "Apps & stores", "brands"],
+  ["payments", "Payments", "brands"],
+  ["languages", "Languages & frameworks", "languages"],
+];
+const TABS: [id: string, label: string, sample: string][] = [
+  ["all", "All", "star"],
+  ["ui", "UI", "settings"],
+  ["characters", "Characters", "astronaut"],
+  ["animals", "Animals", "cat"],
+  ["food", "Food", "pizza"],
+  ["emoji", "Emoji", "happy"],
+  ["vehicles", "Vehicles", "rocket"],
+  ["life", "Life & fun", "balloon"],
+  ["brands", "Brands", "github-logo"],
+  ["languages", "Languages", "javascript-logo"],
+];
 
-/** Read and compile every icon at build time. Runs once per build, never per visitor. */
-export function loadIcons(): IconEntry[] {
-  return readdirSync(ICONS)
+const ROOT = join(process.cwd(), "../..");
+const read = (dir: string) =>
+  readdirSync(join(ROOT, dir))
     .filter((f) => f.endsWith(".json"))
     .sort()
-    .map((f) => {
-      const icon = compileIcon(JSON.parse(readFileSync(join(ICONS, f), "utf8")));
-      return {
-        name: icon.name,
+    .map((f) => JSON.parse(readFileSync(join(ROOT, dir, f), "utf8")));
+
+let cache: { entries: Entry[]; sections: Section[]; tabs: Tab[] } | null = null;
+
+/** Read and compile every icon and logo at build time. Runs once per build, never per visitor. */
+export function loadCatalog() {
+  if (cache) return cache;
+  const sectionOf = new Map(SECTIONS.map(([id, , tab]) => [id, tab]));
+  const entries: Entry[] = [];
+  for (const [dir, kind] of [["icons", "icon"], ["brands", "brand"]] as const) {
+    for (const raw of read(dir)) {
+      const slug = kind === "brand" ? `${raw.name}-logo` : raw.name;
+      const icon = compileIcon({ ...raw, name: slug });
+      const tab = sectionOf.get(icon.category);
+      if (!tab) throw new Error(`${dir}/${raw.name}.json: category "${icon.category}" has no section in apps/site/lib/icons.ts`);
+      entries.push({
+        slug,
+        name: raw.name,
+        kind,
         title: icon.title,
-        component: `${pascal(icon.name)}Icon`,
+        component: pascal(slug) + (kind === "icon" ? "Icon" : ""),
         tags: icon.tags,
-        category: icon.category,
+        section: icon.category,
+        tab,
         states: ANIM_STATES.filter((s) => icon.animations[s]),
         face: icon.hasFace,
-      };
-    });
+      });
+    }
+  }
+  const order = new Map(SECTIONS.map(([id], i) => [id, i]));
+  entries.sort((a, b) => order.get(a.section)! - order.get(b.section)! || a.slug.localeCompare(b.slug));
+  const count = (f: (e: Entry) => boolean) => entries.filter(f).length;
+  const sections = SECTIONS.map(([id, label, tab]) => ({ id, label, tab, count: count((e) => e.section === id) })).filter((s) => s.count);
+  const tabs = TABS.map(([id, label, sample]) => ({ id, label, sample, count: id === "all" ? entries.length : count((e) => e.tab === id) }));
+  cache = { entries, sections, tabs };
+  return cache;
 }
+
+export const findEntry = (slug: string) => loadCatalog().entries.find((e) => e.slug === slug);

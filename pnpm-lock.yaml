@@ -29,6 +29,9 @@ importers:
 
   apps/site:
     dependencies:
+      '@pixelitup/brands':
+        specifier: workspace:*
+        version: link:../../packages/brands
       '@pixelitup/core':
         specifier: workspace:*
         version: link:../../packages/core

@@ -1,0 +1,37 @@
+export const GITHUB = "https://github.com/wajahatkarim3/pixel-it-up";
+export const NPM = "https://www.npmjs.com/package/@pixelitup/react";
+export const REQUEST_ICON = `${GITHUB}/issues/new?labels=icon-request&title=${encodeURIComponent("[Icon request]: ")}`;
+export const X = "https://x.com/WajahatKarim";
+/** The maker's links, for the "who made this" section. */
+export const MAKER_LINKS = [
+  { href: "https://wajahatkarim.com", label: "wajahatkarim.com", sub: "Website", icon: "globe", kind: "icon" },
+  { href: X, label: "@WajahatKarim", sub: "X", icon: "x", kind: "brand" },
+  { href: "https://linkedin.com/in/WajahatKarim", label: "Wajahat Karim", sub: "LinkedIn", icon: "linkedin", kind: "brand" },
+  { href: "https://github.com/wajahatkarim3", label: "wajahatkarim3", sub: "GitHub", icon: "github", kind: "brand" },
+  { href: "https://youtube.com/@wajahatkarim-yt", label: "@wajahatkarim-yt", sub: "YouTube", icon: "youtube", kind: "brand" },
+] as const;
+/** Where "become a sponsor" goes until there is a checkout: a DM on X. */
+export const SPONSOR = X;
+export const SHIPKARO = "https://shipkaro.dev";
+export const SOLE = "https://heysole.app";
+export const NOWKIT = "https://kit.shipkaro.dev";
+
+/**
+ * GitHub star count, fetched once per build (static export: refreshed on each deploy, never per visitor).
+ * null while the repo is private or the API is unreachable; the button then shows no count.
+ */
+export async function githubStars(): Promise<number | null> {
+  try {
+    const r = await fetch("https://api.github.com/repos/wajahatkarim3/pixel-it-up", {
+      headers: { Accept: "application/vnd.github+json", "User-Agent": "pixel-it-up-site" },
+      cache: "force-cache",
+    });
+    if (!r.ok) return null;
+    const n = (await r.json()).stargazers_count;
+    return typeof n === "number" ? n : null;
+  } catch {
+    return null;
+  }
+}
+
+export const compact = (n: number) => (n < 1000 ? String(n) : `${(n / 1000).toFixed(n < 10000 ? 1 : 0).replace(/\.0$/, "")}k`);
