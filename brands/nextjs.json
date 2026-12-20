@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "nextjs",
+  "title": "Next.js",
+  "tags": [
+    "react",
+    "vercel",
+    "framework",
+    "javascript"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#000000",
+    "b": "#111111",
+    "h": "#444444",
+    "s": "#000000",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbkkbbbbkkbbo.",
+    ".ohbkkkbbbkkbso.",
+    ".ohbkkkkbbkkbso.",
+    "ohbbkkbkkbkkbbbo",
+    "obbbkkbbkkkkbbso",
+    ".ohbkkbbbkkbbso.",
+    ".ohbkkbbbbkkbso.",
+    ".obbkkbbbbbkkso.",
+    "..obbbbbbbbbso..",
+    "...obssbbssso...",
+    "....ooobsooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

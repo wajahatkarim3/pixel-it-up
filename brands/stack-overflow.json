@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "stack-overflow",
+  "title": "Stack Overflow",
+  "tags": [
+    "questions",
+    "answers",
+    "code",
+    "forum"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#F48024",
+    "s": "#BCBBBB"
+  },
+  "base": [
+    "..........o.....",
+    "..........o.....",
+    "...........o....",
+    ".......oo..oo...",
+    "........oo..oo..",
+    ".........oo..oo.",
+    ".....ooo...oo.o.",
+    ".......ooo..oo..",
+    ".........ooo....",
+    "....ooo....oo...",
+    ".s....oooooo.s..",
+    ".s.........o.s..",
+    ".s..oooooooo.s..",
+    ".s..oooooooo.s..",
+    ".s...........s..",
+    ".sssssssssssss.."
+  ],
+  "size": 16
+}

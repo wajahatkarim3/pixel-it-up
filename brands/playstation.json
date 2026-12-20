@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "playstation",
+  "title": "PlayStation",
+  "tags": [
+    "games",
+    "sony",
+    "console",
+    "ps5"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#00439C"
+  },
+  "base": [
+    "................",
+    "......o.........",
+    "......oooo......",
+    "......oooooo....",
+    "......ooo.oo....",
+    "......ooo.ooo...",
+    "......ooo.ooo...",
+    "......ooo.oo....",
+    "......ooo.oo....",
+    "...oooooooooooo.",
+    "oooo..oooooo.ooo",
+    "ooo.ooooo..oooo.",
+    "..ooo.ooooooo...",
+    ".......ooo......",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

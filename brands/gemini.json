@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "gemini",
+  "title": "Gemini",
+  "tags": [
+    "google",
+    "ai",
+    "bard",
+    "llm"
+  ],
+  "category": "ai",
+  "colors": {
+    "o": "#1B2A6B",
+    "h": "#9CC2FF",
+    "b": "#4796E3",
+    "s": "#9177C7",
+    "a": "#CA6673"
+  },
+  "base": [
+    "................",
+    "................",
+    ".......oo.......",
+    "......ohho......",
+    "......ohbo......",
+    ".....ohbbbo.....",
+    "...oohbbbbboo...",
+    "..ohhbbbbbssso..",
+    "..ohbbbbbsssso..",
+    "...oobbbsssoo...",
+    ".....obssso.....",
+    "......osso......",
+    "......osso......",
+    ".......oo.......",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "notion",
+  "title": "Notion",
+  "tags": [
+    "notes",
+    "docs",
+    "wiki",
+    "workspace"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#000000",
+    "w": "#FFFFFF",
+    "k": "#000000"
+  },
+  "base": [
+    "..ooooooooooo...",
+    ".owwwwwwwwwwwo.o",
+    "owwwwwwwwwwwwwoo",
+    "owwkkkwwwkkkwwoo",
+    "owwwkkwwwwkwwwoo",
+    "owwwkkkwwwkwwwoo",
+    "owwwkwkkwwkwwwoo",
+    "owwwkwwkkwkwwwoo",
+    "owwwkwwwkkkwwwoo",
+    "owwwkwwwwkkwwwoo",
+    "owwwkwwwwwkwwwoo",
+    "owwkkkwwwwkwwwoo",
+    "owwwwwwwwwwwwwoo",
+    ".owwwwwwwwwwwo.o",
+    "..ooooooooooo..o",
+    ".ooooooooooooooo"
+  ],
+  "size": 16
+}

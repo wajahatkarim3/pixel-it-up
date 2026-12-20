@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "angular",
+  "title": "Angular",
+  "tags": [
+    "javascript",
+    "typescript",
+    "frontend",
+    "google"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#5A0014",
+    "b": "#DD0031",
+    "w": "#C3002F",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".....oooooo.....",
+    "..ooobbbwwwooo..",
+    ".obbbbbbwwwwwwo.",
+    "obbbbbbkkwwwwwwo",
+    "obbbbbkkkkwwwwwo",
+    "obbbbbkkkkwwwwwo",
+    "obbbbkkbwkkwwwwo",
+    "obbbbkkbwkkwwwwo",
+    ".obbkkkkkkkkwwo.",
+    ".obbkkbbwwkkwwo.",
+    ".obkkbbbwwwkkwo.",
+    ".obkkbbbwwwkkwo.",
+    "..obbbbbwwwwwo..",
+    "...obbbbwwwwo...",
+    "....oobbwwoo....",
+    "......oooo......"
+  ],
+  "size": 16
+}

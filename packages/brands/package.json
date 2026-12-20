@@ -1,0 +1,55 @@
+{
+  "name": "@pixelitup/brands",
+  "version": "0.0.0",
+  "description": "Pixel-art brand logos and language marks for React, in the Pixel It Up style. Logos are trademarks of their owners.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "react",
+    "icons",
+    "logos",
+    "brand-icons",
+    "pixel",
+    "pixel-art",
+    "svg",
+    "8-bit",
+    "retro"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --clean --treeshake --external react && tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pixelitup/react": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

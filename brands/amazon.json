@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "amazon",
+  "title": "Amazon",
+  "tags": [
+    "shopping",
+    "aws",
+    "prime",
+    "store"
+  ],
+  "category": "big-tech",
+  "colors": {
+    "o": "#232F3E",
+    "a": "#FF9900",
+    "s": "#E47911"
+  },
+  "base": [
+    "................",
+    "....oooooo......",
+    "...o......oo....",
+    "..........oo....",
+    "....ooooooooo...",
+    "...oo.....oo....",
+    "...oo....ooo....",
+    "....ooooo.ooo...",
+    "................",
+    ".............o..",
+    ".o...........ao.",
+    ".oao.......oao..",
+    "..oaaoooooaao.o.",
+    "...ooaaaaaoo....",
+    ".....ooooo......",
+    "................"
+  ],
+  "size": 16
+}

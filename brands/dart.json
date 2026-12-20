@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "dart",
+  "title": "Dart",
+  "tags": [
+    "flutter",
+    "google",
+    "programming"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#01579B",
+    "s": "#40C4FF",
+    "a": "#29B6F6"
+  },
+  "base": [
+    "........ss......",
+    "......sssss.....",
+    "....ssssssss....",
+    "..ooooooooooo...",
+    "..oaoooooooooo..",
+    "..oaaoooooooooo.",
+    ".ooaaaoooooooooo",
+    ".ooaaaaooooooooo",
+    "oooaaaaaoooooooo",
+    "oooaaaaaaooooooo",
+    ".ooaaaaaaaoooooo",
+    "..oaaaaaaaaooooo",
+    "...aaaaaaaaaoooo",
+    "....sssssssss...",
+    ".....ssssssss...",
+    "......sssssss..."
+  ],
+  "size": 16
+}

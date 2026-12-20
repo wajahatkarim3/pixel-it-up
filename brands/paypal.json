@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "paypal",
+  "title": "PayPal",
+  "tags": [
+    "payments",
+    "money",
+    "wallet"
+  ],
+  "category": "payments",
+  "colors": {
+    "o": "#001C64",
+    "b": "#60CDFF",
+    "h": "#A9E6FF",
+    "a": "#0070E0",
+    "k": "#003087"
+  },
+  "base": [
+    "................",
+    "....kkkkkkk.....",
+    "....kaaaaaak....",
+    "...kaaaaaaaak...",
+    "...kaakk.kaak...",
+    "...kaak.kbaak...",
+    "..kaakkkbbaak...",
+    "..kaaaaaaaak....",
+    "..kaaaaaaak.....",
+    ".kaakkkkkk......",
+    ".kaakbbk........",
+    ".kaakbk.........",
+    "kaak.bk.........",
+    "kkkk............",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

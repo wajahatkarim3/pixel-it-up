@@ -63,8 +63,9 @@ const layers = (list: PixelLayer[] | undefined, over: Partial<Record<string, str
 /**
  * Builds an icon component from generated data. No hooks, no effects: animation is CSS,
  * so icons render in React Server Components without "use client".
+ * `displayName` defaults to "<Name>Icon"; @pixelitup/brands passes "<Name>Logo".
  */
-export function createPixelIcon(data: PixelIconData) {
+export function createPixelIcon(data: PixelIconData, displayName?: string) {
   function Icon({
     size = 24,
     width,
@@ -135,6 +136,6 @@ export function createPixelIcon(data: PixelIconData) {
       </>
     );
   }
-  Icon.displayName = `${data.name.split("-").map((w) => w[0]!.toUpperCase() + w.slice(1)).join("")}Icon`;
+  Icon.displayName = displayName ?? `${data.name.split("-").map((w) => w[0]!.toUpperCase() + w.slice(1)).join("")}Icon`;
   return Icon;
 }

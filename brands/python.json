@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "python",
+  "title": "Python",
+  "tags": [
+    "py",
+    "snake",
+    "scripting",
+    "data"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#1E3F66",
+    "b": "#3776AB",
+    "w": "#FFFFFF",
+    "a": "#FFD43B",
+    "s": "#C9A100"
+  },
+  "base": [
+    "................",
+    ".....bbbbb......",
+    "....bwbbbbb.....",
+    "....bbbbbbb.....",
+    ".......bbbb.....",
+    "..bbbbbbbb.aaa..",
+    ".bbbbbbbbb.aaaa.",
+    ".bbbbbbbb..aaaa.",
+    ".bbbb..aaaaaaaa.",
+    ".bbbb.aaaaaaaaa.",
+    "..bbb.aaaaaaaa..",
+    ".....aaaa.......",
+    ".....aaaaaaa....",
+    ".....aaaaawa....",
+    "......aaaaa.....",
+    "................"
+  ],
+  "size": 16
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "claude",
+  "title": "Claude",
+  "tags": [
+    "anthropic",
+    "ai",
+    "assistant",
+    "llm",
+    "chatbot"
+  ],
+  "category": "ai",
+  "colors": {
+    "o": "#D97757",
+    "s": "#B85C3E"
+  },
+  "base": [
+    ".......oo.......",
+    ".......oo.......",
+    "...oo..oo..o....",
+    "....oo.oo.oo....",
+    ".....o.oooo...o.",
+    ".oo..ooooo..ooo.",
+    "..ooooooooooo...",
+    ".....oooooo.....",
+    "....ooooooooooo.",
+    ".oooo.ooooo...o.",
+    ".o...ooooooo....",
+    "....oo.o.o.oo...",
+    "...oo..o.o...o..",
+    "......oo.oo.....",
+    "......o...o.....",
+    "......o........."
+  ],
+  "size": 16
+}

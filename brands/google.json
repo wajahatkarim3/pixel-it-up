@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "google",
+  "title": "Google",
+  "tags": [
+    "search",
+    "alphabet",
+    "g"
+  ],
+  "category": "big-tech",
+  "colors": {
+    "o": "#1F1F1F",
+    "b": "#4285F4",
+    "h": "#EA4335",
+    "w": "#FBBC05",
+    "s": "#34A853"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "...oohhhhhho....",
+    "..ohhhhhhhhho...",
+    "..ohhhhhhhho....",
+    ".owwhhooooo.....",
+    ".owwwo..oooooo..",
+    ".owwwo.obbbbbbo.",
+    ".owwwo.obbbbbbo.",
+    ".owwwo..ooobbbo.",
+    ".owwwsoooobbbbo.",
+    "..owsssssssbbo..",
+    "..osssssssssbo..",
+    "...oossssssoo...",
+    ".....oooooo.....",
+    "................"
+  ],
+  "size": 16
+}

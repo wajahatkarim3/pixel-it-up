@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "svelte",
+  "title": "Svelte",
+  "tags": [
+    "javascript",
+    "frontend",
+    "sveltekit"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#6B1A00",
+    "b": "#FF3E00",
+    "h": "#FF9A73",
+    "s": "#CC3200",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "......oohhhbo...",
+    "....oohhbbbbbo..",
+    "...ohhbbkkkkbbo.",
+    "..ohbbkkkkkkkso.",
+    ".ohbbkkkkbbkkbbo",
+    ".ohbkkkbbbbbbbso",
+    "ohbkkkbbbkkbbso.",
+    ".ohkkkbkkkkkbso.",
+    ".ohbkkkkkbkkkso.",
+    ".ohbbkkbbbkkkbso",
+    "ohbbbbbbbkkkbso.",
+    "obbkkbbkkkkbbso.",
+    ".ohkkkkkkkbbso..",
+    ".obbkkkkbbsso...",
+    "..obbbbbssoo....",
+    "...obsssoo......"
+  ],
+  "size": 16
+}

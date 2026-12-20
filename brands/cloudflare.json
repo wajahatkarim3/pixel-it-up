@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cloudflare",
+  "title": "Cloudflare",
+  "tags": [
+    "cdn",
+    "cloud",
+    "workers",
+    "dns"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#6B2E00",
+    "b": "#F38020",
+    "h": "#FFB878",
+    "s": "#D5650D",
+    "w": "#FAAE40"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".......oooo.....",
+    "......ohhhbo....",
+    ".....ohbbbbbo...",
+    "..ooohbbbbbbbo..",
+    ".ohbohbbbbbooo..",
+    "ohbbhbbbbbowwoo.",
+    "ohbbbbbbbowwwwo.",
+    "obsssssssowwwwo.",
+    ".ooooooooooooo..",
+    "................",
+    "................",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

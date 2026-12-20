@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "c",
+  "title": "C",
+  "tags": [
+    "c language",
+    "systems",
+    "programming"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#14205E",
+    "b": "#283593",
+    "h": "#7986CB",
+    "s": "#1A237E",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "......oooo......",
+    ".....ohhhbo.....",
+    "...oohbbbbboo...",
+    ".oohhbbbbbbhboo.",
+    "ohhbbbkkkkbbbhbo",
+    "ohbbbkkbbkkbbbso",
+    "ohbbkkbbbbbbbbso",
+    "ohbbkkbbbbbbbbso",
+    "ohbbkkbbbbbbbbso",
+    "ohbbkkbbbbbbbbso",
+    "ohbbbkkbbkkbbbso",
+    "obsbbbkkkkbbbsso",
+    ".oobsbbbbbbssoo.",
+    "...oobbbbbsoo...",
+    ".....obssso.....",
+    "......oooo......"
+  ],
+  "size": 16
+}

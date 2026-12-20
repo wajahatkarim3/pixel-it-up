@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bluesky",
+  "title": "Bluesky",
+  "tags": [
+    "social",
+    "butterfly",
+    "bsky",
+    "atproto"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#00306B",
+    "b": "#1185FE",
+    "h": "#8CC4FF",
+    "s": "#0062D1"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oo..........oo.",
+    "ohboo......oohbo",
+    "ohbhboo..oohhbso",
+    "ohbbbhboohhbbbso",
+    "ohbbbbbhhbbbbbso",
+    "obbbbbbbbbbbbbso",
+    ".obssbbbbbbssso.",
+    "..ooohbbbbsooo..",
+    "..ohhbbbbbbhbo..",
+    ".ohbbbbssbbbbbo.",
+    ".obbbbsoohbbbso.",
+    "..obbbsoobbbso..",
+    "...obso..obso...",
+    "....oo....oo...."
+  ],
+  "size": 16
+}

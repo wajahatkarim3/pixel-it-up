@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "dribbble",
+  "title": "Dribbble",
+  "tags": [
+    "design",
+    "portfolio",
+    "shots",
+    "ball"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#6B0F35",
+    "b": "#EA4C89",
+    "h": "#F7A6C6",
+    "s": "#C32361",
+    "k": "#6B0F35"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhkbbhhbo...",
+    "..ohbbkbbbbbbo..",
+    ".ohbbbbkbbbbbbo.",
+    ".ohbbbbkkbbbbso.",
+    ".okkbbbbkkbbbso.",
+    "ohbkkbbbbkkbbbbo",
+    "obbbkkbbbbbkkbso",
+    ".ohbbkkbbbbbbko.",
+    ".ohbbbkkkbbbbso.",
+    ".obkkkkkkkkkkso.",
+    "..obbbbkkbbbso..",
+    "...obssbkssso...",
+    "....ooobsooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

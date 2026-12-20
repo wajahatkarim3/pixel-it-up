@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "facebook",
+  "title": "Facebook",
+  "tags": [
+    "social",
+    "meta",
+    "fb"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#0A2F7A",
+    "b": "#0866FF",
+    "h": "#7FAEFF",
+    "s": "#0050D0",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhbo...",
+    "..ohbbbbkkkkbo..",
+    ".ohbbbbkkkkkbbo.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    "ohbbbkkkkkkkbbbo",
+    "obbbbkkkkkkkbbso",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".obbbbbkkbbbbso.",
+    "..obbbbkkbbbso..",
+    "...obsskkssso...",
+    "....oookkooo....",
+    ".......kk......."
+  ],
+  "size": 16
+}

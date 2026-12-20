@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "snapchat",
+  "title": "Snapchat",
+  "tags": [
+    "social",
+    "ghost",
+    "snap",
+    "stories"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#000000",
+    "b": "#FFFC00",
+    "h": "#FFFFA8",
+    "s": "#E0DC00"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    ".....ohhhbo.....",
+    "....ohbbbbbo....",
+    "...ohbbbbbbbo...",
+    "...ohbbbbbbso...",
+    "..oohbbbbbbsoo..",
+    ".ohbbbbbbbbbbso.",
+    "..oohbbbbbbsoo..",
+    "...ohbbbbbbso...",
+    ".oohbbbbbbbbboo.",
+    "ohhbbbbbbbbbbhso",
+    ".obsbbsbbsbbsso.",
+    "..oobsobsobsoo..",
+    "....oo.oo.oo....",
+    "................"
+  ],
+  "size": 16
+}

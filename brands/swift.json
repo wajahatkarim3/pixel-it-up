@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "swift",
+  "title": "Swift",
+  "tags": [
+    "apple",
+    "ios",
+    "macos",
+    "bird"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#6B1A0A",
+    "b": "#F05138",
+    "h": "#FF9A88",
+    "s": "#C93A24",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbbbbkbbbo.",
+    "ohbbbbbbbbkkbbbo",
+    "ohbbkbkbbbkkbbso",
+    "ohbbbkkkbbkkkbso",
+    "ohbbbbkkkbkkkbso",
+    "ohbbbbbkkkkkkbso",
+    "ohbbbbbbkkkkkbso",
+    "ohbkbbbkkkkkkbso",
+    "obbbkkkkkkkkkkso",
+    ".obbbkkkkkkbbko.",
+    "..obbbbbbbbbso..",
+    "...obssssssso...",
+    "....oooooooo...."
+  ],
+  "size": 16
+}

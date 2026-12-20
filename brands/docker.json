@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "docker",
+  "title": "Docker",
+  "tags": [
+    "containers",
+    "whale",
+    "devops",
+    "moby"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#0B3A6B",
+    "b": "#2496ED",
+    "h": "#8CCBFA",
+    "s": "#1D74BE",
+    "a": "#2496ED",
+    "k": "#0B3A6B"
+  },
+  "base": [
+    "................",
+    ".......aa.......",
+    ".......aa.......",
+    "................",
+    "....aa.aa.aa..o.",
+    "....aa.aa.aa.oho",
+    "............ohso",
+    ".aa.aa.aa.aaohso",
+    ".aaoaaoaaoaaohso",
+    "ohhhhhhhhhhhhbso",
+    "obbbbbbbbbbbbso.",
+    ".obkbbbbbbbbbso.",
+    "..obsbbbbbbsso..",
+    "...oobsssssoo...",
+    ".....oooooo.....",
+    "................"
+  ],
+  "size": 16
+}

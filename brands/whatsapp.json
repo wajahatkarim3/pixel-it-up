@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "whatsapp",
+  "title": "WhatsApp",
+  "tags": [
+    "chat",
+    "messaging",
+    "meta",
+    "phone"
+  ],
+  "category": "chat",
+  "colors": {
+    "o": "#075E54",
+    "b": "#25D366",
+    "h": "#8BF0B4",
+    "s": "#128C7E",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......ooo......",
+    ".....oohhboo....",
+    "....ohhbbbhbo...",
+    "...ohbbbbbbbbo..",
+    "..ohbkkbbbbbbbo.",
+    "..ohkkkbbbbbbso.",
+    ".ohbkkkbbbbbbbbo",
+    ".ohbkkbbbbbbbbso",
+    ".obbbkkbbbbbbbso",
+    "..ohbkkkbbbkkso.",
+    ".ohbbbkkkkkkkko.",
+    ".ohbbbbkkkkkkk..",
+    ".ohbsssbbkkko...",
+    "ohssooobssoo....",
+    ".ooo...ooo......",
+    "................"
+  ],
+  "size": 16
+}

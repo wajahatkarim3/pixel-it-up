@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "messenger",
+  "title": "Messenger",
+  "tags": [
+    "chat",
+    "facebook",
+    "meta",
+    "messaging"
+  ],
+  "category": "chat",
+  "colors": {
+    "o": "#2A0F6B",
+    "b": "#0099FF",
+    "s": "#A033FF",
+    "a": "#FF5C87",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......ooo......",
+    ".....oosssoo....",
+    "....ossssssso...",
+    "...obbssssssso..",
+    "..obbbbssssssso.",
+    ".obbbbbbssssksso",
+    ".obbbbkkbsskksso",
+    ".obbbkkkkbkkssso",
+    ".obbkkkbkkksssso",
+    ".obkkkbbbkbbssso",
+    "..okkbbbbbbbbso.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbo..",
+    ".obboobbbbboo...",
+    ".obo..ooooo.....",
+    "..o............."
+  ],
+  "size": 16
+}

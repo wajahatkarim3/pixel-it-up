@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "cpp",
+  "title": "C++",
+  "tags": [
+    "c plus plus",
+    "systems",
+    "programming"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#00264D",
+    "b": "#00599C",
+    "h": "#5B9BD5",
+    "s": "#004482",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "......oooo......",
+    ".....ohhhbo.....",
+    "...oohbbbbboo...",
+    ".oohhbbbbbbhboo.",
+    "ohhbbkkkkbbbbhbo",
+    "ohbbkkbbkbbbbbso",
+    "ohbkkbbbbbbbbbso",
+    "ohbkkbbbbbkbbkso",
+    "ohbkkbbbbkkkkkko",
+    "ohbkkbbbbbkbbkso",
+    "ohbbkkbbkbbbbbso",
+    "obsbbkkkkbbbbsso",
+    ".oobsbbbbbbssoo.",
+    "...oobbbbbsoo...",
+    ".....obssso.....",
+    "......oooo......"
+  ],
+  "size": 16
+}

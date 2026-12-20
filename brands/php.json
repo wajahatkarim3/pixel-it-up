@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "php",
+  "title": "PHP",
+  "tags": [
+    "web",
+    "backend",
+    "laravel",
+    "wordpress"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#2E3060",
+    "b": "#777BB4",
+    "h": "#B4B7DA",
+    "s": "#5A5E9A",
+    "k": "#1A1A2E"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohbbbkbbbbbo..",
+    ".ohkkkbkkkbkkko.",
+    ".ohkbkbkbkbkbko.",
+    ".ohkkkbkbkbkkko.",
+    ".obkbbbbbbbkbso.",
+    "..obbbbbbbbbso..",
+    "...obssssssso...",
+    "....oooooooo....",
+    "................",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "typescript",
+  "title": "TypeScript",
+  "tags": [
+    "ts",
+    "javascript",
+    "types",
+    "web"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#0F2E57",
+    "b": "#3178C6",
+    "h": "#8AB4E6",
+    "s": "#235A9A",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "..oooooooooooo..",
+    ".ohhhhhhhhhhhbo.",
+    "ohbbbbbbbbbbbbbo",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "ohkkkkkkbbkkkkso",
+    "ohbbkkbbbkkbbbso",
+    "ohbbkkbbbkkkbbso",
+    "ohbbkkbbbbkkkbso",
+    "ohbbkkbbbbbbkkso",
+    "ohbbkkbbbbbbkkso",
+    "ohbbkkbbbkkkkbso",
+    "obbbbbbbbbbbbbso",
+    ".obssssssssssso.",
+    "..oooooooooooo.."
+  ],
+  "size": 16
+}

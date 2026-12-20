@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "discord",
+  "title": "Discord",
+  "tags": [
+    "chat",
+    "gaming",
+    "voice",
+    "server"
+  ],
+  "category": "chat",
+  "colors": {
+    "o": "#2A2F8F",
+    "b": "#5865F2",
+    "h": "#A8B0FF",
+    "s": "#4752C4",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    "...oo......oo...",
+    "..ohboooooohbo..",
+    ".ohbbhhhhhhbbbo.",
+    ".ohbbbbbbbbbbso.",
+    "ohbbbbbbbbbbbbbo",
+    "ohbbkkbbbbkkbbso",
+    "ohbbkkbbbbkkbbso",
+    "ohbbkkbbbbkkbbso",
+    "obbbbbssssbbbbso",
+    ".ohbbsoooobbbso.",
+    ".obsso....obsso.",
+    "..ooo......ooo..",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

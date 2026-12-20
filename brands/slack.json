@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "slack",
+  "title": "Slack",
+  "tags": [
+    "chat",
+    "work",
+    "team",
+    "hashtag"
+  ],
+  "category": "chat",
+  "colors": {
+    "o": "#E01E5A",
+    "k": "#36C5F0",
+    "a": "#2EB67D",
+    "s": "#ECB22E"
+  },
+  "base": [
+    "....kkk...a.....",
+    "....kkk..aaa....",
+    "....kkk..aaa....",
+    ".........aaa....",
+    ".kkkkk...aaa.aaa",
+    "kkkkkkk..aaa.aaa",
+    ".kkkkk....a..aaa",
+    "................",
+    "................",
+    "ooo..o....sssss.",
+    "ooo.ooo..sssssss",
+    "ooo.ooo...sssss.",
+    "....ooo.........",
+    "....ooo..sss....",
+    "....ooo..sss....",
+    ".....o...sss...."
+  ],
+  "size": 16
+}

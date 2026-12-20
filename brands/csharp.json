@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "csharp",
+  "title": "C#",
+  "tags": [
+    "c sharp",
+    "dotnet",
+    "microsoft",
+    "unity"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#2E0E36",
+    "b": "#68217A",
+    "h": "#B07CC0",
+    "s": "#511A60",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "......oooo......",
+    ".....ohhhbo.....",
+    "...oohbbbbboo...",
+    ".oohhbbbbbbhboo.",
+    "ohhbbkkkkbbbbhbo",
+    "ohbbkkbbkbbbbbso",
+    "ohbkkbbbbbkbkbso",
+    "ohbkkbbbbkkkkkso",
+    "ohbkkbbbbbkbkbso",
+    "ohbkkbbbbkkkkkso",
+    "ohbbkkbbkbkbkbso",
+    "obsbbkkkkbbbbsso",
+    ".oobsbbbbbbssoo.",
+    "...oobbbbbsoo...",
+    ".....obssso.....",
+    "......oooo......"
+  ],
+  "size": 16
+}

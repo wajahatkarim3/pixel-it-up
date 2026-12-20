@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "android",
+  "title": "Android",
+  "tags": [
+    "google",
+    "mobile",
+    "robot",
+    "bugdroid"
+  ],
+  "category": "big-tech",
+  "colors": {
+    "o": "#0B3D24",
+    "b": "#3DDC84",
+    "h": "#A6F2C8",
+    "s": "#2BB56A",
+    "k": "#0B3D24"
+  },
+  "base": [
+    "................",
+    "................",
+    "...o........o...",
+    "....o......o....",
+    ".....oooooo.....",
+    "....oohhhboo....",
+    "...ohhbbbbhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbkbbbbkbbbo.",
+    ".ohbbbbbbbbbbso.",
+    "ohbbbbbbbbbbbbbo",
+    "obssssssssssssso",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

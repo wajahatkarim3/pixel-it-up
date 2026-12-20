@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "gitlab",
+  "title": "GitLab",
+  "tags": [
+    "git",
+    "code",
+    "tanuki",
+    "devops"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#6B1D00",
+    "s": "#E24329",
+    "b": "#FC6D26",
+    "h": "#FCA326"
+  },
+  "base": [
+    "..o..........o..",
+    ".oso........oso.",
+    ".osso......osso.",
+    ".ossso....ossso.",
+    "ossssoooooosssso",
+    "ohbbbssssssbbbho",
+    "ohhbbbssssbbbhho",
+    ".ohhbbbssbbbhho.",
+    "..ohhbbssbbhho..",
+    "...ohbbssbbho...",
+    "....obbssbbo....",
+    ".....obssbo.....",
+    "......osso......",
+    ".......oo.......",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

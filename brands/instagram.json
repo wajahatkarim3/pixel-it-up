@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "instagram",
+  "title": "Instagram",
+  "tags": [
+    "social",
+    "photos",
+    "meta",
+    "camera",
+    "reels"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#4A1666",
+    "h": "#FEDA75",
+    "w": "#FA7E1E",
+    "b": "#D62976",
+    "s": "#962FBF",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "....oooooooo....",
+    "...obbbssssso...",
+    "..okkkkkkkkkko..",
+    ".okbbbbbbssssko.",
+    "owkbbbbbbbskskso",
+    "owkwbbkkkkbsskso",
+    "owkwwkbbbbkbskso",
+    "owkwwkbbbbkbbkso",
+    "owkwwkwbbbkbbkso",
+    "ohkwwkwwbbkbbkbo",
+    "ohkwwwkkkkbbbkbo",
+    "ohkhwwwwwwbbbkbo",
+    ".okhhwwwwwwbbko.",
+    "..okkkkkkkkkko..",
+    "...ohhhwwwwwo...",
+    "....oooooooo...."
+  ],
+  "size": 16
+}

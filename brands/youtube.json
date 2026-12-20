@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "youtube",
+  "title": "YouTube",
+  "tags": [
+    "video",
+    "google",
+    "play",
+    "stream"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#5A0000",
+    "b": "#FF0000",
+    "h": "#FF8080",
+    "s": "#CC0000",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "................",
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbkbbbbbbbo.",
+    "ohbbbbkkkbbbbbbo",
+    "ohbbbbkkkkkbbbso",
+    "ohbbbbkkkkkbbbso",
+    "obbbbbkkkbbbbbso",
+    ".obbbbkbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obssssssso...",
+    "....oooooooo....",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

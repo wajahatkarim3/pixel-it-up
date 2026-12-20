@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "canva",
+  "title": "Canva",
+  "tags": [
+    "design",
+    "graphics",
+    "templates"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#2A1466",
+    "h": "#00C4CC",
+    "b": "#4F7BEA",
+    "w": "#7D2AE8",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohhooo....",
+    "...ohhhhhhbbo...",
+    "..ohhhhhhbbbbo..",
+    ".ohhhhkkkkbbbbo.",
+    ".ohhhkkbbkkbbwo.",
+    ".ohhkkbbbbbbwwo.",
+    "ohhhkkbbbbbwwwwo",
+    "ohhhkkbbbbwwwwwo",
+    ".ohbkkbbbwwwwwo.",
+    ".obbbkkbwkkwwwo.",
+    ".obbbbkkkkwwwwo.",
+    "..obbbwwwwwwwo..",
+    "...obwwwwwwwo...",
+    "....ooowwooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

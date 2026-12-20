@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "google-play",
+  "title": "Google Play",
+  "tags": [
+    "store",
+    "android",
+    "apps",
+    "play"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#1F1F1F",
+    "b": "#4285F4",
+    "h": "#34A853",
+    "w": "#EA4335",
+    "s": "#FBBC04"
+  },
+  "base": [
+    "................",
+    "..oo............",
+    ".obho...........",
+    ".obbhoo.........",
+    ".obbbhhoo.......",
+    ".obbbbhhhoo.....",
+    ".obbbbbhhhsoo...",
+    ".obbbbbbhsssso..",
+    ".obbbbbbwsssso..",
+    ".obbbbbwwwsoo...",
+    ".obbbbwwwoo.....",
+    ".obbbwwoo.......",
+    ".obbwoo.........",
+    ".obwo...........",
+    "..oo............",
+    "................"
+  ],
+  "size": 16
+}

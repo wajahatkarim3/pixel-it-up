@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "zoom",
+  "title": "Zoom",
+  "tags": [
+    "video",
+    "meetings",
+    "calls",
+    "conference"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#0A2A7A",
+    "b": "#0B5CFF",
+    "h": "#7FA6FF",
+    "s": "#0847CC",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbbbbbbbbo.",
+    "ohbbbbbbbbbbbbbo",
+    "ohkkkkkkkbbbbbso",
+    "ohkkkkkkkkbbkbso",
+    "ohkkkkkkkkbkkbso",
+    "ohkkkkkkkkkkkbso",
+    "ohkkkkkkkkbkkbso",
+    "ohkkkkkkkkbbkbso",
+    "obbkkkkkkkbbbbso",
+    ".obbbbbbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obssssssso...",
+    "....oooooooo...."
+  ],
+  "size": 16
+}

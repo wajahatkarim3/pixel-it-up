@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "vscode",
+  "title": "VS Code",
+  "tags": [
+    "editor",
+    "code",
+    "microsoft",
+    "ide",
+    "visual studio code"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#0B3A5E",
+    "b": "#23A9F2",
+    "h": "#8ED3FA",
+    "s": "#0065A9"
+  },
+  "base": [
+    "...........oo...",
+    "..........ohso..",
+    ".o.......ohbsso.",
+    "oho.....ohbssso.",
+    "ohbo...ohbsohso.",
+    "obbbo.ohbsoohso.",
+    ".obbbohbso.ohso.",
+    "..ohbhbso..ohso.",
+    "..ohbsbso..ohso.",
+    ".ohbsobbbo.ohso.",
+    "ohbso.obbboohso.",
+    "ohso...obbbohso.",
+    "oso.....obbhsso.",
+    ".o.......obbsso.",
+    "..........obso..",
+    "...........oo..."
+  ],
+  "size": 16
+}

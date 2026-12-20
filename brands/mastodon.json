@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "mastodon",
+  "title": "Mastodon",
+  "tags": [
+    "social",
+    "fediverse",
+    "toot",
+    "decentralized"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#2A1F8F",
+    "b": "#6364FF",
+    "h": "#A9AAFF",
+    "s": "#4B44D6",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbbbbbbbbo.",
+    "ohbbkkkbbkkkbbbo",
+    "ohbkkkkkkkkkkbso",
+    "ohbkkbbkkbbkkbso",
+    "ohbkkbbkkbbkkbso",
+    "ohbkkbbkkbbkkbso",
+    "obbkkbbbbbbkkbso",
+    ".obbbbbbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...ohbbbbssso...",
+    "..ohsssssooo....",
+    "...oooooo.......",
+    "................"
+  ],
+  "size": 16
+}

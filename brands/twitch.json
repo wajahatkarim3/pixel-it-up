@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "twitch",
+  "title": "Twitch",
+  "tags": [
+    "stream",
+    "gaming",
+    "live",
+    "video"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#9146FF",
+    "w": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    "...ooooooooooooo",
+    "..oooooooooooooo",
+    ".oowwwwwwwwwwwoo",
+    ".oowwwwwwwwwwwoo",
+    ".oowwwoowwoowwoo",
+    ".oowwwoowwoowwoo",
+    ".oowwwoowwoowwoo",
+    ".oowwwwwwwwwwwoo",
+    ".oowwwwwwwwwwooo",
+    ".oowwwwwwwwwoooo",
+    ".ooooooooooooo..",
+    ".oooooooooooo...",
+    "....ooo.........",
+    "....oo..........",
+    "................"
+  ],
+  "size": 16
+}

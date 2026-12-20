@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "spotify",
+  "title": "Spotify",
+  "tags": [
+    "music",
+    "streaming",
+    "podcasts",
+    "playlist"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#0B3D1F",
+    "b": "#1ED760",
+    "h": "#8CF0B0",
+    "s": "#17B04E",
+    "k": "#000000"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbkkbbbbbo.",
+    ".ohbkkkkkkkkbso.",
+    ".ohkkbbbbbbkkso.",
+    "ohbkbbbbbbbbkbbo",
+    "obbbbbkkkkbbbbso",
+    ".ohbkkkkkkkkbso.",
+    ".ohbkbbbbbbkbso.",
+    ".obbbbbkkbbbbso.",
+    "..obbkkbbkkbso..",
+    "...obssbbssso...",
+    "....ooobsooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

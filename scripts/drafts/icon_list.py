@@ -1,7 +1,8 @@
-# Regenerates docs/ICON_LIST.md from the categories below. Done marks come from icons/*.json.
+# Regenerates docs/ICON_LIST.md from the categories below. Done marks come from icons/*.json and brands/*.json.
 #   python3 scripts/drafts/icon_list.py > docs/ICON_LIST.md   (run from the repo root)
 import os
 done={f[:-5] for f in os.listdir('icons') if f.endswith('.json')}
+bdone={f[:-5] for f in os.listdir('brands') if f.endswith('.json')}
 CORE={
 'Actions':'plus minus close check plus-circle minus-circle check-circle close-circle edit trash copy scissors save search zoom-in zoom-out filter share download upload cloud-download cloud-upload link print refresh eye eye-off bookmark recycle',
 'Arrows':'arrow-up arrow-down arrow-left arrow-right chevron-up chevron-down chevron-left chevron-right arrow-up-left arrow-up-right arrow-down-left arrow-down-right arrow-up-circle arrow-down-circle arrow-left-circle arrow-right-circle external-link login logout undo redo forward repeat shuffle sort maximize minimize',
@@ -49,7 +50,7 @@ LANGS='javascript typescript python java kotlin swift go rust c cpp csharp php r
 icons=[];brand=[]
 def sec(title,names,bucket):
     xs=names.split(); bucket.extend(xs)
-    return f"### {title} ({len(xs)})\n\n"+', '.join(f'**{n}**' if (n in done and bucket is icons) else n for n in xs)+"\n"
+    return f"### {title} ({len(xs)})\n\n"+', '.join(f'**{n}**' if ((n in done and bucket is icons) or (n in bdone and bucket is brand)) else n for n in xs)+"\n"
 core='\n'.join(sec(k,v,icons) for k,v in CORE.items())
 core_n=len(icons)
 more=sec('More UI',MORE_UI,icons)
@@ -60,7 +61,7 @@ br_n=len(brand)
 langs=sec('Languages & frameworks',LANGS,brand)
 for b in (icons,brand):
     d=sorted({n for n in b if b.count(n)>1}); assert not d, d
-total=len(icons)+len(brand); nd=len(done & set(icons)); assert nd==len(done)
+total=len(icons)+len(brand); nd=len(done & set(icons))+len(bdone & set(brand)); assert nd==len(done)+len(bdone)
 print(f'''# Icon list
 
 **Target: {total} icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **{nd}** (bold). Left: {total-nd}.
@@ -79,7 +80,8 @@ print(f'''# Icon list
 - **Characters** use emoji-yellow skin (no implied skin tone) and always-on eyes (`k`), because a character with its face switched off would have a blank head; they still blink on idle.
 - **Characters are original.** No third-party characters (Spider-Man, Batman, etc.): they are copyrighted and trademarked, and the MIT license cannot pass on rights we do not have. Hero types (caped hero, masked hero, speedster) are our own designs.
 - **Logos and language marks** are trademarks of their owners. They ship as a separate set (`@pixelitup/brands`, `<GithubLogo />`-style names, so `apple` the fruit and `apple` the logo never clash) with a notice: for referring to the brand only, removed on the owner's request.
-- **Batches** of ~20 with a preview sheet each (`scripts/drafts/static-icons.mjs`). Order: core UI by rank first, then the fun sets, then logos.
+- **Logos** keep official brand colours and simplify to the silhouette people recognise. No faces, no animation. Drawn in `scripts/drafts/brand-icons.mjs`; the hardest marks are traced from Simple Icons paths (CC0) at pixel size.
+- **Batches** of ~20 with a preview sheet each (`scripts/drafts/static-icons.mjs`, `scripts/drafts/brand-icons.mjs`). Order: core UI by rank first, then the fun sets, then logos.
 
 ## How core UI was picked
 

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "wechat",
+  "title": "WeChat",
+  "tags": [
+    "chat",
+    "weixin",
+    "messaging",
+    "china"
+  ],
+  "category": "chat",
+  "colors": {
+    "o": "#03592E",
+    "b": "#07C160",
+    "h": "#6EE7A8",
+    "s": "#05A350",
+    "w": "#FFFFFF",
+    "k": "#03592E"
+  },
+  "base": [
+    "................",
+    "...oooooo.......",
+    "..ohhhhhhoo.....",
+    ".ohbbbbbbbbo....",
+    "ohbkbbbbkbbso...",
+    "ohbbbbbbbbbso...",
+    "ohbbbbbbbooooo..",
+    ".ohbbbbbowwwwwo.",
+    "..osssssowwwwwwo",
+    "..osoooowkwwkwwo",
+    "..oo...owwwwwwwo",
+    ".......owwwwwwwo",
+    "........owwwwwo.",
+    ".........ooowwo.",
+    "............oo..",
+    "................"
+  ],
+  "size": 16
+}

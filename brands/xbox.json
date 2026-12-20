@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "xbox",
+  "title": "Xbox",
+  "tags": [
+    "games",
+    "microsoft",
+    "console",
+    "gaming"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#053B05",
+    "b": "#107C10",
+    "h": "#5DC25D",
+    "s": "#0B5C0B",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhbo...",
+    "..okkbbbbbbkko..",
+    ".ohbkkbbbbkkbbo.",
+    ".ohbbkkbbkkbbso.",
+    ".ohbbbkkkkbbbso.",
+    "ohbbbbbkkbbbbbbo",
+    "obbbbbkkkkbbbbso",
+    ".ohbbkkbbkkbbso.",
+    ".ohbkkbbbbkkbso.",
+    ".obkkbbbbbbkkso.",
+    "..obbbbbbbbbso..",
+    "...obssbbssso...",
+    "....ooobsooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

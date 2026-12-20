@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "microsoft",
+  "title": "Microsoft",
+  "tags": [
+    "windows",
+    "office",
+    "azure"
+  ],
+  "category": "big-tech",
+  "colors": {
+    "o": "#1F1F1F",
+    "b": "#F25022",
+    "h": "#7FBA00",
+    "w": "#00A4EF",
+    "s": "#FFB900"
+  },
+  "base": [
+    "oooooooooooooooo",
+    "obbbbbboohhhhhho",
+    "obbbbbboohhhhhho",
+    "obbbbbboohhhhhho",
+    "obbbbbboohhhhhho",
+    "obbbbbboohhhhhho",
+    "obbbbbboohhhhhho",
+    "oooooooooooooooo",
+    "oooooooooooooooo",
+    "owwwwwwoosssssso",
+    "owwwwwwoosssssso",
+    "owwwwwwoosssssso",
+    "owwwwwwoosssssso",
+    "owwwwwwoosssssso",
+    "owwwwwwoosssssso",
+    "oooooooooooooooo"
+  ],
+  "size": 16
+}

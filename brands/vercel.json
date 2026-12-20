@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "vercel",
+  "title": "Vercel",
+  "tags": [
+    "deploy",
+    "hosting",
+    "nextjs",
+    "triangle"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#000000"
+  },
+  "base": [
+    "................",
+    "................",
+    ".......oo.......",
+    ".......oo.......",
+    "......oooo......",
+    "......oooo......",
+    ".....oooooo.....",
+    "....oooooooo....",
+    "....oooooooo....",
+    "...oooooooooo...",
+    "...oooooooooo...",
+    "..oooooooooooo..",
+    "..oooooooooooo..",
+    ".oooooooooooooo.",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

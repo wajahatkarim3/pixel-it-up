@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "firebase",
+  "title": "Firebase",
+  "tags": [
+    "google",
+    "backend",
+    "database",
+    "flame"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#7A2E00",
+    "h": "#FFCA28",
+    "b": "#FFA000",
+    "a": "#F57C00"
+  },
+  "base": [
+    "....o...........",
+    "...oho..........",
+    "...ohho.........",
+    "...ohhho..o.....",
+    "..ohhhhhoobo....",
+    "..ohhhhhhobbo...",
+    "..ohhhhhhbbbbo..",
+    ".ohhhhhhhbbbbbo.",
+    ".ohhhhhhbbbbbbo.",
+    ".ohhhhhhbbbbbbbo",
+    ".ohhhhhbbbbbbbbo",
+    ".oahhhbbbbbbbbbo",
+    "..oaaaabbbbbbbo.",
+    "...oaaaaaaaaao..",
+    "....ooaaaaaoo...",
+    "......ooooo....."
+  ],
+  "size": 16
+}

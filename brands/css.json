@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "css",
+  "title": "CSS",
+  "tags": [
+    "css3",
+    "web",
+    "styles"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#0A2E4D",
+    "b": "#1572B6",
+    "w": "#33A9DC",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".oooooooooooooo.",
+    "obbbbbbbwwwwwwwo",
+    "obbbbbbbwwwwwwwo",
+    "obbbbkkkkkkwwwwo",
+    ".obbbbbbwkkwwwo.",
+    ".obbbbbkkkkwwwo.",
+    ".obbbbbbwkkwwwo.",
+    ".obbbbbbwkkwwwo.",
+    ".obbbbbbwkkwwwo.",
+    ".obbbkkkkkkwwwo.",
+    ".obbbbbbwwwwwwo.",
+    ".obbbbbbwwwwwwo.",
+    ".obbbbbbwwwwwwo.",
+    "..oobbbbwwwwoo..",
+    "....ooobwooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

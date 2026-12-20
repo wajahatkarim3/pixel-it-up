@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "dropbox",
+  "title": "Dropbox",
+  "tags": [
+    "files",
+    "storage",
+    "cloud",
+    "sync"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#0061FF"
+  },
+  "base": [
+    "...o........o...",
+    ".ooooo....ooooo.",
+    "ooooooo..ooooooo",
+    ".ooooo....ooooo.",
+    "...o........o...",
+    "................",
+    "...o........o...",
+    ".ooooo....ooooo.",
+    "ooooooo..ooooooo",
+    ".ooooo....ooooo.",
+    "...o........o...",
+    ".......oo.......",
+    ".....oooooo.....",
+    "...oooooooooo...",
+    ".....oooooo.....",
+    ".......oo......."
+  ],
+  "size": 16
+}

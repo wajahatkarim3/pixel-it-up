@@ -1,9 +1,10 @@
 /**
- * The one generator. Reads icons/*.json and writes every platform output.
+ * The one generator. Reads icons/*.json and brands/*.json and writes every platform output.
  *   pnpm gen
+ * Brand logos come from brands/*.json and go to svg/brands and packages/brands.
  * Never edit generated files by hand: change the icon JSON and run this again.
  */
-import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import {
   ANIM_STATES,
@@ -25,20 +26,26 @@ const write = (rel: string, text: string) => {
 };
 
 // ---------- load + validate everything, report all problems at once ----------
-const files = readdirSync(join(root, "icons"))
-  .filter((f) => f.endsWith(".json"))
-  .sort();
 const problems: string[] = [];
-const icons: CompiledIcon[] = [];
-for (const f of files) {
-  try {
-    const raw = JSON.parse(readFileSync(join(root, "icons", f), "utf8"));
-    if (raw.name + ".json" !== f) problems.push(`${f}: name "${raw.name}" must match the file name`);
-    icons.push(compileIcon(raw));
-  } catch (e) {
-    problems.push(e instanceof IconError ? e.message : `${f}: ${(e as Error).message}`);
+/** Compiles every icon in a folder. `id` turns the file name into the compiled name (brands get a -logo suffix). */
+function loadDir(dir: string, id = (name: string) => name): CompiledIcon[] {
+  if (!existsSync(join(root, dir))) return [];
+  const out: CompiledIcon[] = [];
+  for (const f of readdirSync(join(root, dir)).filter((f) => f.endsWith(".json")).sort()) {
+    try {
+      const raw = JSON.parse(readFileSync(join(root, dir, f), "utf8"));
+      if (raw.name + ".json" !== f) problems.push(`${dir}/${f}: name "${raw.name}" must match the file name`);
+      out.push(compileIcon({ ...raw, name: id(raw.name) }));
+    } catch (e) {
+      problems.push(e instanceof IconError ? `${dir}/${e.message}` : `${dir}/${f}: ${(e as Error).message}`);
+    }
   }
+  return out;
 }
+const icons = loadDir("icons");
+// Brand logos: brands/<name>.json -> "<name>-logo", so the apple fruit and the Apple logo never share a class or component name.
+const brands = loadDir("brands", (name) => `${name}-logo`);
+const brandFile = (icon: CompiledIcon) => icon.name.replace(/-logo$/, "");
 if (problems.length) {
   console.error(`\n${problems.length} icon file(s) have problems:\n\n${problems.join("\n\n")}\n`);
   process.exit(1);
@@ -56,6 +63,12 @@ for (const icon of icons) {
     if (icon.animations[state]) write(`svg/animated/${icon.name}-${state}.svg`, toSvg(icon, { play: state }) + "\n");
 }
 
+// Brand logos are static and have no face: mono and color only.
+for (const icon of brands) {
+  write(`svg/brands/${brandFile(icon)}.svg`, toSvg(icon, { play: "none" }) + "\n");
+  write(`svg/brands/color/${brandFile(icon)}.svg`, toSvg(icon, { mode: "color", play: "none" }) + "\n");
+}
+
 // The site serves these as static files (fetched on demand, not embedded in the page).
 rmSync(join(root, "apps/site/public/svg"), { recursive: true, force: true });
 cpSync(join(root, "svg"), join(root, "apps/site/public/svg"), { recursive: true });
@@ -70,17 +83,18 @@ const set = (m: CompiledMode["face"], icon: CompiledIcon, p = "") =>
     : { [`${p}s`]: m.static.map(tuple) };
 const modeData = (m: CompiledMode, icon: CompiledIcon) => ({ ...set(m, icon), ...(icon.hasFace ? set(m.face, icon, "f") : {}) });
 
+const iconData = (icon: CompiledIcon) => ({
+  name: icon.name,
+  title: icon.title,
+  grid: icon.size,
+  ...(icon.animated
+    ? { frames: icon.frameIds, states: ANIM_STATES.filter((s) => icon.animations[s]), css: icon.css }
+    : {}),
+  mono: modeData(icon.mono, icon),
+  color: modeData(icon.color, icon),
+});
 for (const icon of icons) {
-  const data = {
-    name: icon.name,
-    title: icon.title,
-    grid: icon.size,
-    ...(icon.animated
-      ? { frames: icon.frameIds, states: ANIM_STATES.filter((s) => icon.animations[s]), css: icon.css }
-      : {}),
-    mono: modeData(icon.mono, icon),
-    color: modeData(icon.color, icon),
-  };
+  const data = iconData(icon);
   write(
     `${RG}/icons/${icon.name}.ts`,
     banner(`icons/${icon.name}.json`) +
@@ -108,5 +122,37 @@ write(
     `  const Icon = icons[name];\n  return <Icon {...props} />;\n}\n`,
 );
 
+// ---------- packages/brands ----------
+const BG = "packages/brands/src/generated";
+rmSync(join(root, BG), { recursive: true, force: true });
+for (const icon of brands) {
+  const file = brandFile(icon);
+  write(
+    `${BG}/logos/${file}.ts`,
+    banner(`brands/${file}.json`) +
+      `import { createPixelIcon } from "@pixelitup/react";\n\n` +
+      `/** ${icon.title} logo. Trademark of its owner: for referring to ${icon.title} only. Tags: ${icon.tags.join(", ")}. */\n` +
+      `export const ${pascal(icon.name)} = /*#__PURE__*/ createPixelIcon(${JSON.stringify(iconData(icon))}, ${JSON.stringify(pascal(icon.name))});\n`,
+  );
+}
+write(
+  `${BG}/index.ts`,
+  banner("brands/*.json") +
+    brands.map((i) => `export { ${pascal(i.name)} } from "./logos/${brandFile(i)}";`).join("\n") +
+    `\nexport { BrandLogo } from "./dynamic";\n` +
+    `\nexport const brandNames = ${JSON.stringify(brands.map(brandFile))} as const;\n` +
+    `export type BrandName = (typeof brandNames)[number];\n`,
+);
+write(
+  `${BG}/dynamic.tsx`,
+  banner("brands/*.json") +
+    `import type { PixelIconProps } from "@pixelitup/react";\n` +
+    brands.map((i) => `import { ${pascal(i.name)} } from "./logos/${brandFile(i)}";`).join("\n") +
+    `\n\nconst logos = {\n${brands.map((i) => `  ${JSON.stringify(brandFile(i))}: ${pascal(i.name)},`).join("\n")}\n};\n\n` +
+    `/** Any brand logo by name. Imports every logo: prefer named imports (e.g. <GithubLogo />) when you know the brand. */\n` +
+    `export function BrandLogo({ name, ...props }: PixelIconProps & { name: keyof typeof logos }) {\n` +
+    `  const Logo = logos[name];\n  return <Logo {...props} />;\n}\n`,
+);
+
 const animated = icons.filter((i) => i.animated).length;
-console.log(`gen: ${icons.length} icons (${animated} animated) -> svg/, packages/react`);
+console.log(`gen: ${icons.length} icons (${animated} animated) + ${brands.length} brand logos -> svg/, packages/react, packages/brands`);

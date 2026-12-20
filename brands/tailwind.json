@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tailwind",
+  "title": "Tailwind CSS",
+  "tags": [
+    "css",
+    "utility",
+    "frontend"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#38BDF8"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".....oooooo.....",
+    "....oooooooo....",
+    "........oooooooo",
+    ".........oooooo.",
+    "..oooo....oooo..",
+    ".oooooo.........",
+    "oooooooo........",
+    "....oooooooo....",
+    ".....oooooo.....",
+    "................",
+    "................",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

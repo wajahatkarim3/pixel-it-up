@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "stripe",
+  "title": "Stripe",
+  "tags": [
+    "payments",
+    "checkout",
+    "billing"
+  ],
+  "category": "payments",
+  "colors": {
+    "o": "#2A1F8F",
+    "b": "#635BFF",
+    "h": "#A9A4FF",
+    "s": "#4B44D6",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    ".ohbbbbbbbbbbbo.",
+    "ohbbbbkkkkkbbbbo",
+    "ohbbbkkkkkkkbbso",
+    "ohbbbkkbbbbbbbso",
+    "ohbbbkkkkkkbbbso",
+    "ohbbbbkkkkkkbbso",
+    "ohbbbbbbbbbkkbso",
+    "ohbbkkkkkkkkkbso",
+    "ohbbbkkkkkkkbbso",
+    "ohbbbbbbbbbbbbso",
+    "obbbbbbbbbbbbbso",
+    ".obbbbbbbbbbbso.",
+    "..obssssssssso..",
+    "...oooooooooo..."
+  ],
+  "size": 16
+}

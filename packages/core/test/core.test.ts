@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
@@ -19,9 +19,12 @@ import {
   type Mode,
 } from "../src/index";
 
-const ICONS = join(__dirname, "../../../icons");
-const files = readdirSync(ICONS).filter((f) => f.endsWith(".json"));
-const load = (f: string) => JSON.parse(readFileSync(join(ICONS, f), "utf8"));
+const ROOT = join(__dirname, "../../..");
+const ICONS = join(ROOT, "icons");
+const list = (dir: string) => (existsSync(join(ROOT, dir)) ? readdirSync(join(ROOT, dir)).filter((f) => f.endsWith(".json")).map((f) => `${dir}/${f}`) : []);
+/** Every icon source: icons/ plus the brand logos in brands/. */
+const files = [...list("icons"), ...list("brands")];
+const load = (f: string) => JSON.parse(readFileSync(f.includes("/") ? join(ROOT, f) : join(ICONS, f), "utf8"));
 
 const keyed = (g: Grid, mode: Mode, face = false) => {
   const body = withoutFace(g, 16);
@@ -40,9 +43,17 @@ function paint(layers: Layer[], n: number, into: (string | null)[] = new Array(n
   return into;
 }
 
-describe("every icon in icons/", () => {
+describe("every icon in icons/ and brands/", () => {
   it("has a file name matching its name", () => {
-    for (const f of files) expect(load(f).name + ".json").toBe(f);
+    for (const f of files) expect(f.split("/")[1]).toBe(load(f).name + ".json");
+  });
+  it("brand logos are static and faceless", () => {
+    for (const f of list("brands")) {
+      const icon = compileIcon(load(f));
+      expect(icon.animated, f).toBe(false);
+      expect(icon.hasFace, f).toBe(false);
+      expect(icon.title, `${f} needs a title with the brand's own spelling`).toBe(load(f).title);
+    }
   });
 
   for (const f of files) {

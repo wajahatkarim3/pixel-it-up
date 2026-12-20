@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "linkedin",
+  "title": "LinkedIn",
+  "tags": [
+    "social",
+    "jobs",
+    "work",
+    "career"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#03294F",
+    "b": "#0A66C2",
+    "h": "#6FA8E0",
+    "s": "#08509A",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    ".ohbbbbbbbbbbbo.",
+    "ohbkkbbbbbbbbbbo",
+    "ohbkkbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "ohbkkbbkkbkkkbso",
+    "ohbkkbbkkkkkkkso",
+    "ohbkkbbkkkbbkkso",
+    "ohbkkbbkkbbbkkso",
+    "ohbkkbbkkbbbkkso",
+    "ohbkkbbkkbbbkkso",
+    "obbkkbbkkbbbkkso",
+    ".obbbbbbbbbbbso.",
+    "..obssssssssso..",
+    "...oooooooooo..."
+  ],
+  "size": 16
+}

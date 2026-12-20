@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "supabase",
+  "title": "Supabase",
+  "tags": [
+    "database",
+    "postgres",
+    "backend",
+    "bolt"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#3ECF8E",
+    "h": "#8BE5BC",
+    "s": "#249361"
+  },
+  "base": [
+    "..........o.....",
+    ".........oho....",
+    "........ohso....",
+    ".......ohbso....",
+    "......ohbbso....",
+    ".....ohbbbso....",
+    "...oohbbbbsooo..",
+    "..ohhbbbbbbhhbo.",
+    "..obsbbbbbbssso.",
+    "...oohbbbbsooo..",
+    "....ohbbbso.....",
+    "....ohbbso......",
+    "....ohbso.......",
+    "....ohso........",
+    "....oso.........",
+    ".....o.........."
+  ],
+  "size": 16
+}

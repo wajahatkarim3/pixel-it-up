@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "ruby",
+  "title": "Ruby",
+  "tags": [
+    "rails",
+    "gem",
+    "scripting"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#4A0A07",
+    "h": "#FF6A5E",
+    "b": "#CC342D",
+    "s": "#8B1A13",
+    "w": "#FFB3AD"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "....oooooooo....",
+    "...owwhhhhbbo...",
+    "..owwwhhhhbbbo..",
+    ".osssssssssssso.",
+    ".obbbbbbsssssso.",
+    "..obbbbbssssso..",
+    "...obbbbsssso...",
+    "....obbbssso....",
+    ".....obbsso.....",
+    "......obso......",
+    ".......oo.......",
+    "................",
+    "................"
+  ],
+  "size": 16
+}

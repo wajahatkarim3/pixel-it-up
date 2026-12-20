@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "figma",
+  "title": "Figma",
+  "tags": [
+    "design",
+    "ui",
+    "prototype",
+    "vector"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#F24E1E",
+    "h": "#FF7262",
+    "a": "#A259FF",
+    "w": "#1ABCFE",
+    "s": "#0ACF83"
+  },
+  "base": [
+    "....oooohhhh....",
+    "...ooooohhhhh...",
+    "...ooooohhhhh...",
+    "...ooooohhhhh...",
+    "....oooohhhh....",
+    "....aaaa.www....",
+    "...aaaaawwwww...",
+    "...aaaaawwwww...",
+    "...aaaaawwwww...",
+    "....aaaa.www....",
+    "....ssss........",
+    "...sssss........",
+    "...sssss........",
+    "...ssss.........",
+    "....ss..........",
+    "................"
+  ],
+  "size": 16
+}

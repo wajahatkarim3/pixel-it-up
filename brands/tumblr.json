@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tumblr",
+  "title": "Tumblr",
+  "tags": [
+    "social",
+    "blog",
+    "microblog"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#000814",
+    "b": "#001935",
+    "h": "#3C5A7A",
+    "s": "#000F20",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    ".ohbbbbbbbbbbbo.",
+    "ohbbbbbkkbbbbbbo",
+    "ohbbbbkkkbbbbbso",
+    "ohbbbkkkkkkkbbso",
+    "ohbbbbbkkbbbbbso",
+    "ohbbbbbkkbbbbbso",
+    "ohbbbbbkkbbbbbso",
+    "ohbbbbbkkbbbbbso",
+    "ohbbbbbkkbbkbbso",
+    "ohbbbbbbkkkkbbso",
+    "obbbbbbbbbbbbbso",
+    ".obbbbbbbbbbbso.",
+    "..obssssssssso..",
+    "...oooooooooo..."
+  ],
+  "size": 16
+}

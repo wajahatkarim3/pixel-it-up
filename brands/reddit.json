@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "reddit",
+  "title": "Reddit",
+  "tags": [
+    "social",
+    "forum",
+    "community",
+    "snoo"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#6B1D00",
+    "b": "#FF4500",
+    "h": "#FF9A73",
+    "s": "#D63A00",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhkk...",
+    "..ohbbbbbkkkko..",
+    ".ohbbbbbkbbbbbo.",
+    ".ohkbkkkkkkbkso.",
+    ".ohbkkkkkkkkbso.",
+    "ohbkkbbkkbbkkbbo",
+    "obbkkbbkkbbkkbso",
+    ".ohkkkkkkkkkkso.",
+    ".ohbkkkkkkkkbso.",
+    ".obbbkkkkkkbbso.",
+    "..obbbbbbbbbso..",
+    "...obssbbssso...",
+    "....ooobsooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

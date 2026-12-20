@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "html",
+  "title": "HTML",
+  "tags": [
+    "html5",
+    "web",
+    "markup"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#5A1A00",
+    "b": "#E34F26",
+    "w": "#F06529",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".oooooooooooooo.",
+    "obbbbbbbwwwwwwwo",
+    "obbbbbbbwwwwwwwo",
+    "obbbbkkkkkkwwwwo",
+    ".obbbkkbwwwwwwo.",
+    ".obbbkkkkkkwwwo.",
+    ".obbbbbbwkkwwwo.",
+    ".obbbbbbwkkwwwo.",
+    ".obbbbbbwkkwwwo.",
+    ".obbbkkkkkkwwwo.",
+    ".obbbbbbwwwwwwo.",
+    ".obbbbbbwwwwwwo.",
+    ".obbbbbbwwwwwwo.",
+    "..oobbbbwwwwoo..",
+    "....ooobwooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

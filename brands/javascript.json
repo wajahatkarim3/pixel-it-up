@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "javascript",
+  "title": "JavaScript",
+  "tags": [
+    "js",
+    "web",
+    "ecmascript",
+    "node"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#4A4000",
+    "b": "#F7DF1E",
+    "h": "#FFF27A",
+    "s": "#D9C200",
+    "k": "#000000"
+  },
+  "base": [
+    ".oooooooooooooo.",
+    "ohhhhhhhhhhhhhbo",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbkkbbkkkkso",
+    "ohbbbbkkbkkbbbso",
+    "ohbbbbkkbkkkbbso",
+    "ohbbbbkkbbkkkbso",
+    "ohbbbbkkbbbbkkso",
+    "ohkkbbkkbbbbkkso",
+    "ohbkkkkbbkkkkbso",
+    "ohbbbbbbbbbbbbso",
+    "obssssssssssssso",
+    ".oooooooooooooo."
+  ],
+  "size": 16
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "linux",
+  "title": "Linux",
+  "tags": [
+    "tux",
+    "penguin",
+    "kernel",
+    "os",
+    "open source"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#000000",
+    "w": "#FFFFFF",
+    "a": "#FCC624",
+    "s": "#D9A400"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    ".....oooooo.....",
+    ".....owoowo.....",
+    ".....oooooo.....",
+    ".....oaaaao.....",
+    "....ooosaooo....",
+    "....owwwwwwo....",
+    "...owwwwwwwwo...",
+    "...owwwwwwwwo...",
+    "..oowwwwwwwwoo..",
+    "..oowwwwwwwwoo..",
+    "..oowwwwwwwwoo..",
+    "...aaowwwwoaa...",
+    "..aaaaoooo.aaaa.",
+    "................"
+  ],
+  "size": 16
+}

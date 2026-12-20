@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "nodejs",
+  "title": "Node.js",
+  "tags": [
+    "node",
+    "javascript",
+    "backend",
+    "npm"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#1E3A14",
+    "b": "#5FA04E",
+    "h": "#A6D395",
+    "s": "#3E7A30",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "......oooo......",
+    ".....ohhhbo.....",
+    "...oohbbbbboo...",
+    ".oohhbbbbbbhboo.",
+    "ohhbbbbbbbbbbhbo",
+    "ohbbbkkbkkkkbbso",
+    "ohbbbkkbkbbbbbso",
+    "ohbbbkkbkkkkbbso",
+    "ohbbbkkbbbbkbbso",
+    "ohkkbkkbbbbkbbso",
+    "ohbkkkbbkkkkbbso",
+    "obsbbbbbbbbbbsso",
+    ".oobsbbbbbbssoo.",
+    "...oobbbbbsoo...",
+    ".....obssso.....",
+    "......oooo......"
+  ],
+  "size": 16
+}

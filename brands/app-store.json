@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "app-store",
+  "title": "App Store",
+  "tags": [
+    "apple",
+    "ios",
+    "store",
+    "apps"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#0A3D7A",
+    "b": "#1A8CF8",
+    "h": "#7CC4FF",
+    "s": "#1466D8",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbkkbbbbbo.",
+    "ohbbbbbkkbbbbbbo",
+    "ohbbbbkkkkbbbbso",
+    "ohbbbbkbbkbbbbso",
+    "ohbbbkkbbkkbbbso",
+    "ohbbbkbbbbkbbbso",
+    "ohbkkkkkkkkkkbso",
+    "ohbbbbbbbbbkbbso",
+    "obbbkbbbbbbkkbso",
+    ".obkbbbbbbbbkso.",
+    "..obbbbbbbbbso..",
+    "...obssssssso...",
+    "....oooooooo...."
+  ],
+  "size": 16
+}

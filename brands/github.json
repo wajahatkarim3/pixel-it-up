@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "github",
+  "title": "GitHub",
+  "tags": [
+    "git",
+    "code",
+    "octocat",
+    "repository"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#000000",
+    "b": "#24292F",
+    "h": "#57606A",
+    "s": "#1B1F23",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhbo...",
+    "..ohkbbbbbbkbo..",
+    ".ohbkkbbbbkkbbo.",
+    ".ohbkkkkkkkkbso.",
+    ".ohkkkkkkkkkkso.",
+    "ohbkkkkkkkkkkbbo",
+    "obbkkkkkkkkkkbso",
+    ".ohbkkkkkkkkbso.",
+    ".ohbbbkkkkbbbso.",
+    ".okbbbkkkkbbbso.",
+    "..okkkkkkkbbso..",
+    "...obskkkksso...",
+    "....ookkkkoo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

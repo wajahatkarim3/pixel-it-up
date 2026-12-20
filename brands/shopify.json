@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "shopify",
+  "title": "Shopify",
+  "tags": [
+    "store",
+    "ecommerce",
+    "shop",
+    "bag"
+  ],
+  "category": "payments",
+  "colors": {
+    "o": "#1E3A0F",
+    "b": "#95BF47",
+    "h": "#C8E39A",
+    "s": "#5E8E3E",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....ooooo......",
+    "....o.....o.....",
+    "..ooooooooooo...",
+    ".ohhhhhhhhhhso..",
+    ".ohbbbbbbbbsso..",
+    ".ohbbbkkkkbsso..",
+    "ohbbbkkbbbbsso..",
+    "ohbbbkkkbbbsso..",
+    "ohbbbbkkkkbssso.",
+    "ohbbbbbbbkkssso.",
+    "ohbbbbbbbkkssso.",
+    "hbbbbkkkkkbssso.",
+    "bssssssssssssso.",
+    "oooooooooooooo..",
+    "................"
+  ],
+  "size": 16
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "java",
+  "title": "Java",
+  "tags": [
+    "jvm",
+    "coffee",
+    "oracle",
+    "android"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#1E3A52",
+    "b": "#5382A1",
+    "h": "#9DBBD1",
+    "s": "#3A6585",
+    "a": "#E76F00"
+  },
+  "base": [
+    "................",
+    ".......a........",
+    "......a..a......",
+    "......a.a.......",
+    ".......a.a......",
+    "......a..a......",
+    "..ooooooooo.....",
+    ".ohhhhhhhhbooo..",
+    ".ohbbbbbbbsohbo.",
+    ".obbbbbbbbsoobo.",
+    "..ohbbbbbsoohso.",
+    "..obbbbbbbhsoo..",
+    ".ooohbbbbbsooo..",
+    "ohbbsssssssbbso.",
+    ".ooooooooooooo..",
+    "................"
+  ],
+  "size": 16
+}

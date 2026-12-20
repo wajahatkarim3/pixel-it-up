@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "kotlin",
+  "title": "Kotlin",
+  "tags": [
+    "android",
+    "jvm",
+    "jetbrains",
+    "kmp"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#7F52FF",
+    "k": "#C711E1",
+    "a": "#E44857"
+  },
+  "base": [
+    "................",
+    ".kkkoooooooooo..",
+    ".kkkkoooooooo...",
+    ".kkkkkoooooo....",
+    ".kkkkkkoooo.....",
+    ".kkkkkkkoo......",
+    ".akkkkkkk.......",
+    ".aakkkkk........",
+    ".aaakkkk........",
+    ".aaaakkkk.......",
+    ".aaaaakkkk......",
+    ".aaaaaakkkk.....",
+    ".aaaaaaakkkk....",
+    ".aaaaaaaakkkk...",
+    ".aaaaaaaaakkkk..",
+    "................"
+  ],
+  "size": 16
+}

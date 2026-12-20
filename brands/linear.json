@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "linear",
+  "title": "Linear",
+  "tags": [
+    "issues",
+    "project",
+    "tracker",
+    "planning"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#5E6AD2"
+  },
+  "base": [
+    "................",
+    "......oo.oo.....",
+    "...o.oo.oo.oo...",
+    "..o.oo.oo.oooo..",
+    "...oo.oo.ooooo..",
+    "..oo.oo.ooooooo.",
+    ".oo.oo.oooooooo.",
+    ".o.oo.ooooooooo.",
+    "..oo.oooooooooo.",
+    ".oo.ooooooooooo.",
+    ".o.oooooooooooo.",
+    "..oooooooooooo..",
+    "..oooooooooooo..",
+    "...oooooooooo...",
+    ".....oooooo.....",
+    "................"
+  ],
+  "size": 16
+}

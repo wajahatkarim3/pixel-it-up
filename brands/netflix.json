@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "netflix",
+  "title": "Netflix",
+  "tags": [
+    "movies",
+    "tv",
+    "streaming",
+    "video"
+  ],
+  "category": "apps",
+  "colors": {
+    "s": "#B1060F",
+    "o": "#E50914"
+  },
+  "base": [
+    "................",
+    "...ooo....sss...",
+    "...sooo...sss...",
+    "...ssooo..sss...",
+    "...ssooo..sss...",
+    "...sssooo.sss...",
+    "...sssooo.sss...",
+    "...sss.ooosss...",
+    "...sss.ooosss...",
+    "...sss..oooss...",
+    "...sss..oooss...",
+    "...sss...ooos...",
+    "...sss...ooos...",
+    "...sss....ooo...",
+    "...sss....ooo...",
+    "................"
+  ],
+  "size": 16
+}

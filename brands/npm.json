@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "npm",
+  "title": "npm",
+  "tags": [
+    "node",
+    "package",
+    "javascript",
+    "registry"
+  ],
+  "category": "developer-tools",
+  "colors": {
+    "o": "#5A1414",
+    "b": "#CB3837",
+    "h": "#E8807F",
+    "s": "#A32A29",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".oooooooooooooo.",
+    "ohhhhhhhhhhhhhbo",
+    "ohbbbbbbbbbbbbso",
+    "ohbkkkkkkkkkkbso",
+    "ohbkkkkkkkkkkbso",
+    "ohbkkkkkkkkkkbso",
+    "ohbkkkkkbbkkkbso",
+    "ohbkkkkkbbkkkbso",
+    "ohbkkkkkbbkkkbso",
+    "ohbkkkkkbbkkkbso",
+    "ohbkkkkkbbkkkbso",
+    "ohbkkkkkbbkkkbso",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "obssssssssssssso",
+    ".oooooooooooooo."
+  ],
+  "size": 16
+}

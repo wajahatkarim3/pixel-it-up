@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "threads",
+  "title": "Threads",
+  "tags": [
+    "social",
+    "meta",
+    "instagram"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#000000"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "...oooooooooo...",
+    "..ooo......ooo..",
+    ".oo..........oo.",
+    ".oo...oooo...oo.",
+    "oo...oo..oo...oo",
+    "oo...o....o...oo",
+    "oo...o....o...oo",
+    "oo...oo..ooo..oo",
+    ".oo...oooo.ooooo",
+    ".oo..........oo.",
+    "..ooo...........",
+    "...oooooooooo...",
+    ".....oooooo.....",
+    "................"
+  ],
+  "size": 16
+}

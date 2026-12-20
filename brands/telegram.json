@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "telegram",
+  "title": "Telegram",
+  "tags": [
+    "chat",
+    "messaging",
+    "plane"
+  ],
+  "category": "chat",
+  "colors": {
+    "o": "#0E4F7A",
+    "b": "#2AABEE",
+    "h": "#8AD4FA",
+    "s": "#229ED9",
+    "k": "#FFFFFF",
+    "w": "#C8DAEA"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbbbbbkkbo.",
+    ".ohbbbbbbkkkkso.",
+    ".ohbbbbkkkbkkso.",
+    "ohbbkkkkbbkkbbbo",
+    "obbkkkkbbkkbbbso",
+    ".ohbbbkwwkbbbso.",
+    ".ohbbbbwkkbbbso.",
+    ".obbbbbwbkbbbso.",
+    "..obbbbbbbbbso..",
+    "...obssbbssso...",
+    "....ooobsooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

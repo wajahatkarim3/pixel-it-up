@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "steam",
+  "title": "Steam",
+  "tags": [
+    "games",
+    "valve",
+    "store",
+    "pc gaming"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#000000",
+    "b": "#1B2838",
+    "h": "#2A475E",
+    "s": "#171A21",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhbo...",
+    "..ohbbbbbkkkbo..",
+    ".ohbbbbbkkbkkbo.",
+    ".ohbbbbbkbkbkso.",
+    ".ohbbbbbkbkbkso.",
+    "ohbbbbbbkkbkkbbo",
+    "obbbbbbkkkkkbbso",
+    ".ohbkkkkbbbbbso.",
+    ".ohbkbkbbbbbbso.",
+    ".obbkkkbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obssbbssso...",
+    "....ooobsooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

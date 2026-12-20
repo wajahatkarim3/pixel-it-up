@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "apple",
+  "title": "Apple",
+  "tags": [
+    "mac",
+    "iphone",
+    "ios",
+    "macos"
+  ],
+  "category": "big-tech",
+  "colors": {
+    "o": "#000000",
+    "b": "#3A3A3C",
+    "h": "#8E8E93",
+    "s": "#1D1D1F"
+  },
+  "base": [
+    "..........oo....",
+    ".........ohbo...",
+    "........ohbso...",
+    "........obso....",
+    "...oooo..oooo...",
+    "..ohhhboohhhbo..",
+    ".ohbbbbhhbbbbso.",
+    "ohbbbbbbbbbbso..",
+    "ohbbbbbbbbbso...",
+    "ohbbbbbbbbbso...",
+    "ohbbbbbbbbbbbo..",
+    "obbbbbbbbbbbbbo.",
+    ".ohbbbbssbbbbso.",
+    ".obbbbsoobbbbso.",
+    "..obsso..obsso..",
+    "...ooo....ooo..."
+  ],
+  "size": 16
+}

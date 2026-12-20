@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tiktok",
+  "title": "TikTok",
+  "tags": [
+    "social",
+    "video",
+    "short video",
+    "music"
+  ],
+  "category": "social",
+  "colors": {
+    "k": "#010101",
+    "w": "#25F4EE",
+    "s": "#FE2C55"
+  },
+  "base": [
+    "................",
+    ".......wkk......",
+    ".......wkkk.....",
+    ".......wkkkkk...",
+    ".......wkkskkk..",
+    ".......wkks.sks.",
+    ".......wkks...s.",
+    ".......wkks.....",
+    "...wkkkkkks.....",
+    "..wkkkkkkks.....",
+    ".wkkkssskks.....",
+    ".wkkss.wkks.....",
+    ".wkkk.wkkks.....",
+    "..wkkkkkkss.....",
+    "...wkkkkss......",
+    ".....ssss......."
+  ],
+  "size": 16
+}

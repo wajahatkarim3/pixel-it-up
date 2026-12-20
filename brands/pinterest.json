@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "pinterest",
+  "title": "Pinterest",
+  "tags": [
+    "social",
+    "pins",
+    "ideas",
+    "boards"
+  ],
+  "category": "social",
+  "colors": {
+    "o": "#5A000E",
+    "b": "#E60023",
+    "h": "#FF7A90",
+    "s": "#B8001C",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    ".......oo.......",
+    "....ooohbooo....",
+    "...ohhhbbhhbo...",
+    "..ohbkkkkkkbbo..",
+    ".ohbkkkkkkkkbbo.",
+    ".ohkkkbbbbkkkso.",
+    ".ohkkbbbbbbkkso.",
+    "ohbkkbbkkbbkkbbo",
+    "obbkkkbkkbkkkbso",
+    ".ohbkkbkkkkkbso.",
+    ".ohbbbbkkkkbbso.",
+    ".obbbbkkbbbbbso.",
+    "..obbbkkbbbbso..",
+    "...obkkbbssso...",
+    "....okkbsooo....",
+    ".......oo......."
+  ],
+  "size": 16
+}

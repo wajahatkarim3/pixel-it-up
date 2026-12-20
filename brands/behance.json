@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "behance",
+  "title": "Behance",
+  "tags": [
+    "design",
+    "portfolio",
+    "adobe",
+    "creative"
+  ],
+  "category": "apps",
+  "colors": {
+    "o": "#0A2F7A",
+    "b": "#1769FF",
+    "h": "#7FAEFF",
+    "s": "#0F4FCC",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    ".ohbbbbbbbbbbbo.",
+    "ohkkkkbbbkkkkbbo",
+    "ohkkbkkbbbbbbbso",
+    "ohkkbkkbbkkkkbso",
+    "ohkkkkbbkkbbkkso",
+    "ohkkbkkbkkkkkkso",
+    "ohkkbkkbkkbbbbso",
+    "ohkkbkkbkkbbkkso",
+    "ohkkkkbbbkkkkbso",
+    "ohbbbbbbbbbbbbso",
+    "obbbbbbbbbbbbbso",
+    ".obbbbbbbbbbbso.",
+    "..obssssssssso..",
+    "...oooooooooo..."
+  ],
+  "size": 16
+}

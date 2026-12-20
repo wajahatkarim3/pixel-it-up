@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "flutter",
+  "title": "Flutter",
+  "tags": [
+    "dart",
+    "google",
+    "mobile",
+    "cross-platform"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#47C5FB",
+    "k": "#0553B1"
+  },
+  "base": [
+    ".........ooooo..",
+    "........ooooo...",
+    ".......ooooo....",
+    "......ooooo.....",
+    ".....ooooo......",
+    "....ooooo.......",
+    "...ooooo........",
+    "..ooooo...ooooo.",
+    "..oooo...ooooo..",
+    "...oo...ooooo...",
+    ".......ooooo....",
+    "......ooooo.....",
+    ".......kkkk.....",
+    ".......kkkkk....",
+    "........kkkkk...",
+    ".........kkkkk.."
+  ],
+  "size": 16
+}

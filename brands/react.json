@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "react",
+  "title": "React",
+  "tags": [
+    "javascript",
+    "frontend",
+    "ui",
+    "meta"
+  ],
+  "category": "languages",
+  "colors": {
+    "o": "#61DAFB"
+  },
+  "base": [
+    "................",
+    "...oooo..oooo...",
+    "...o..oooo..o...",
+    "...o...oo...o...",
+    "...o..oooo..o...",
+    "..oooooooooooo..",
+    ".oo.oo....oo.oo.",
+    "oo..oo.oo.oo..oo",
+    "oo..oo.oo.oo..oo",
+    ".oo.oo....oo.oo.",
+    "..oooooooooooo..",
+    "...o..oooo..o...",
+    "...o...oo...o...",
+    "...o..oooo..o...",
+    "...oooo..oooo...",
+    "................"
+  ],
+  "size": 16
+}
