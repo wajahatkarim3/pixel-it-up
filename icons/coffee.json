@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "coffee",
+  "tags": [
+    "cup",
+    "mug",
+    "drink",
+    "cafe",
+    "break"
+  ],
+  "category": "objects",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FF6B4A",
+    "h": "#FFC2B0",
+    "s": "#E0472A",
+    "a": "#6B3A1E",
+    "w": "#C9D2DF",
+    "e": "#3B1D14",
+    "p": "#FFD1C2"
+  },
+  "base": [
+    "................",
+    ".....w..w.......",
+    "....w..w........",
+    ".....w..w.......",
+    "..oooooooooo....",
+    "..oaaaaaaaao....",
+    "..ohbbbbbbsooo..",
+    "..ohebbbbeso.o..",
+    "..ohebbbbeso.o..",
+    "..opbbbbbbpooo..",
+    "..ohbbbbbbso....",
+    "..obbbbbbbso....",
+    "...obssssso.....",
+    "....oooooo......",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..ohhbbbbbso.o.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

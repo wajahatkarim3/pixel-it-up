@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "store",
+  "tags": [
+    "shop",
+    "market",
+    "storefront",
+    "business"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#3B1D14",
+    "b": "#FFE3B8",
+    "h": "#FFF6E5",
+    "s": "#F2C38B",
+    "a": "#FF3B5C",
+    "w": "#FFFFFF",
+    "k": "#9A4A22",
+    "e": "#3B1D14",
+    "p": "#FF9F8A"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaawwaawwaawwo.",
+    ".oaawwaawwaawwo.",
+    ".oooooooooooooo.",
+    "..ohhhhhhhhhbo..",
+    "..ohbebbbbebso..",
+    "..ohbebbbbebso..",
+    "..ohpbssssbpso..",
+    "..ohbsoooohbso..",
+    "..ohbsokkohbso..",
+    "..obssokkobsso..",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

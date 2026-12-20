@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "hourglass",
+  "tags": [
+    "time",
+    "wait",
+    "loading",
+    "timer",
+    "sand"
+  ],
+  "category": "time",
+  "size": 16,
+  "colors": {
+    "o": "#3B2410",
+    "a": "#C77D45",
+    "w": "#E6F4FF",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00"
+  },
+  "base": [
+    "................",
+    "..oooooooooooo..",
+    "..oaaaaaaaaaao..",
+    "..oooooooooooo..",
+    "...owwwwwwwwo...",
+    "....obbbbbso....",
+    ".....obbbso.....",
+    "......ohso......",
+    "......ohso......",
+    ".....owbbwo.....",
+    "....owwbbwwo....",
+    "...ohssssssso...",
+    "..oooooooooooo..",
+    "..oaaaaaaaaaao..",
+    "..oooooooooooo..",
+    "................"
+  ]
+}

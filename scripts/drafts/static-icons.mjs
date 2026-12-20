@@ -1487,3 +1487,170 @@ save({ name: "receipt", tags: ["bill", "invoice", "purchase", "order"], category
     "................",
   ] });
 
+
+// ======================= batch 7 (2026-12-20) =======================
+const FACE_EYES = (x1, x2, y) => [[x1, y], [x1, y + 1], [x2, y], [x2, y + 1]];
+
+// ---------- store (face; the door is the mouth, like home) ----------
+faced({ name: "store", tags: ["shop", "market", "storefront", "business"], category: "commerce", size: 16,
+  colors: { o: "#3B1D14", b: "#FFE3B8", h: "#FFF6E5", s: "#F2C38B", a: "#FF3B5C", w: "#FFFFFF", k: "#9A4A22", e: "#3B1D14", p: "#FF9F8A" },
+  base: shade([
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    ".oaawwaawwaawwo.",
+    ".oaawwaawwaawwo.",
+    ".oooooooooooooo.",
+    "..obbbbbbbbbbo..",
+    "..obbebbbbebbo..",
+    "..obbebbbbebbo..",
+    "..obpbbbbbbpbo..",
+    "..obbboooobbbo..",
+    "..obbbokkobbbo..",
+    "..obbbokkobbbo..",
+    "..oooooooooooo..",
+    "................",
+    "................",
+  ]) }, 3100);
+
+// ---------- coffee (face) ----------
+faced({ name: "coffee", tags: ["cup", "mug", "drink", "cafe", "break"], category: "objects", size: 16,
+  colors: { o: "#3B1D14", b: "#FF6B4A", h: "#FFC2B0", s: "#E0472A", a: "#6B3A1E", w: "#C9D2DF", e: "#3B1D14", p: "#FFD1C2" },
+  base: shade([
+    "................",
+    ".....w..w.......",
+    "....w..w........",
+    ".....w..w.......",
+    "..oooooooooo....",
+    "..oaaaaaaaao....",
+    "..obbbbbbbbooo..",
+    "..obebbbbebo.o..",
+    "..obebbbbebo.o..",
+    "..opbbbbbbpooo..",
+    "..obbbbbbbbo....",
+    "..obbbbbbbbo....",
+    "...obbbbbbo.....",
+    "....oooooo......",
+    "................",
+    "................",
+  ]) }, 3000);
+
+// ---------- cake (face) ----------
+faced({ name: "cake", tags: ["birthday", "party", "dessert", "celebrate"], category: "objects", size: 16,
+  colors: { o: "#3B1D14", b: "#B5651D", h: "#D9924F", s: "#8A4A14", w: "#FFF6E5", a: "#FF9F1C", k: "#3B82F6", e: "#2A0A12", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    "................",
+    ".......aa.......",
+    ".......kk.......",
+    "...ooookkoooo...",
+    "..owwwwwwwwwwo..",
+    "..obwwbwwbwwbo..",
+    "..obbbbbbbbbbo..",
+    "..obbebbbbebbo..",
+    "..obbebbbbebbo..",
+    "..obpbbbbbbpbo..",
+    "..obbbbbbbbbbo..",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................",
+  ]) }, 3100);
+
+// ---------- puzzle (face): big round knobs (small ones read as an arrow) ----------
+{ const p = outline(paint((x, y) => ((x >= 2 && x <= 10 && y >= 5 && y <= 13) || Math.hypot(x - 6, y - 3.2) <= 2.1 || Math.hypot(x - 12.2, y - 9) <= 2.1 ? "b" : null)));
+  faced({ name: "puzzle", tags: ["piece", "plugin", "extension", "game"], category: "objects", size: 16, colors: { ...GREEN, e: "#0F3A2E", p: "#FF9FB5" },
+    base: shade(setCells(setCells(p, FACE_EYES(4, 8, 8), "e"), [[3, 10], [9, 10]], "p")) }, 3200); }
+
+// ---------- palette: kidney notch on the right plus a thumb hole (a plain oval reads as a cookie) ----------
+save({ name: "palette", tags: ["paint", "colors", "art", "design", "theme"], category: "design", size: 16,
+  colors: { o: "#3B2410", b: "#E0A96D", h: "#F5D3A8", s: "#B97A3F", a: "#FF3B5C", k: "#3B82F6", w: "#34D399" },
+  base: setCells(setCells(setCells(shade(outline(paint((x, y) => (Math.hypot(x - 14, y - 10.5) <= 2.6 || Math.hypot(x - 9, y - 10) <= 1.0 ? null : ((x - 7.5) / 6.8) ** 2 + ((y - 8) / 5.8) ** 2 <= 1 ? "b" : null)))),
+    cellsOf([[[3, 4], [7, 8]]]), "a"), cellsOf([[[5, 6], [3, 4]]]), "k"), cellsOf([[[9, 10], [3, 4]]]), "w") });
+
+// ---------- book (face) ----------
+faced({ name: "book", tags: ["read", "library", "docs", "learn"], category: "files", size: 16,
+  colors: { o: "#5A0F1E", b: "#FF3B5C", h: "#FFB3C1", s: "#D61F45", a: "#B91C3C", w: "#FFF6E5", e: "#2A0A12", p: "#FFC2CF" },
+  base: shade([
+    "................",
+    "................",
+    "..ooooooooooo...",
+    "..oaobbbbbbbo...",
+    "..oaobbbbbbbo...",
+    "..oaobebbbebo...",
+    "..oaobebbbebo...",
+    "..oaopbbbbbpo...",
+    "..oaobbbbbbbo...",
+    "..oaobbbbbbbo...",
+    "..oaobbbbbbbo...",
+    "..oaoooooooooo..".slice(0, 16),
+    "..oaowwwwwwwo...",
+    "..ooooooooooo...",
+    "................",
+    "................",
+  ].map((r, i) => (i === 11 ? "..oaooooooooo..." : r))) }, 3200);
+
+// ---------- hourglass ----------
+save({ name: "hourglass", tags: ["time", "wait", "loading", "timer", "sand"], category: "time", size: 16,
+  colors: { o: "#3B2410", a: "#C77D45", w: "#E6F4FF", b: "#FFC531", h: "#FFF0A8", s: "#E09A00" },
+  base: shade([
+    "................",
+    "..oooooooooooo..",
+    "..oaaaaaaaaaao..",
+    "..oooooooooooo..",
+    "...owwwwwwwwo...",
+    "....obbbbbbo....",
+    ".....obbbbo.....",
+    "......obbo......",
+    "......obbo......",
+    ".....owbbwo.....",
+    "....owwbbwwo....",
+    "...obbbbbbbbo...",
+    "..oooooooooooo..",
+    "..oaaaaaaaaaao..",
+    "..oooooooooooo..",
+    "................",
+  ]) });
+
+// ---------- umbrella ----------
+save({ name: "umbrella", tags: ["rain", "weather", "protection", "insurance"], category: "nature", size: 16, colors: { ...VIOLET, k: "#2B1F52" },
+  base: setCells(shade(outline(paint((x, y) => (y >= 1 && y <= 6 && Math.hypot(x - 7.5, y - 7) <= 6.3 ? "b" : null)))), [...cellsOf([[7, range(8, 12)]]), [6, 13], [5, 13], [4, 12]], "k") });
+
+// ---------- droplet (face) ----------
+{ const d = outline(paint((x, y) => (Math.hypot(x - 7.5, y - 9.5) <= 4.6 || (y >= 2 && y <= 9 && Math.abs(x - 7.5) <= (y - 1) * 0.58) ? "b" : null)));
+  faced({ name: "droplet", tags: ["water", "drop", "liquid", "humidity"], category: "nature", size: 16,
+    colors: { o: "#13233F", b: "#7CC4FA", h: "#CFE8FF", s: "#3B82F6", e: "#13233F", p: "#FF9FB5" },
+    base: shade(setCells(setCells(d, FACE_EYES(6, 9, 9), "e"), [[5, 11], [10, 11]], "p")) }, 3100); }
+
+// ---------- leaf (face): fuller, face on the centre line ----------
+{ const l = outline(paint((x, y) => { const u = (x - y) / Math.SQRT2, v = (x + y - 15) / Math.SQRT2; return (u / 6.6) ** 2 + (v / 3.9) ** 2 <= 1 ? "b" : null; }));
+  faced({ name: "leaf", tags: ["nature", "eco", "plant", "green"], category: "nature", size: 16, colors: { ...GREEN, e: "#0F3A2E", p: "#FF9FB5" },
+    base: shade(setCells(setCells(setCells(l, [[2, 13], [1, 14]], "o"), FACE_EYES(6, 9, 7), "e"), [[5, 9], [10, 9]], "p")) }, 3300); }
+
+// ---------- smile: the face is the drawing, so eyes and mouth are always on ----------
+save({ name: "smile", tags: ["happy", "emoji", "face", "feedback"], category: "status", size: 16, colors: { ...YELLOW, k: "#3A2200", a: "#FF9A7A" },
+  base: setCells(setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))),
+    [...FACE_EYES(5, 10, 5), [4, 9], [5, 10], [6, 11], [7, 11], [8, 11], [9, 11], [10, 10], [11, 9]], "k"), [[3, 8], [12, 8]], "a") });
+
+// ---------- headphones ----------
+save({ name: "headphones", tags: ["audio", "music", "listen", "support"], category: "media", size: 16, colors: { ...VIOLET, a: "#4B35A8" },
+  base: shade(outline(paint((x, y) => { if ((x >= 1 && x <= 3 || x >= 12 && x <= 14) && y >= 8 && y <= 13) return "a"; return y <= 8 && Math.abs(Math.hypot(x - 7.5, y - 8) - 5.8) <= 0.6 ? "b" : null; }))) });
+
+// ---------- crown (face on the band) ----------
+{ const c = outline(paint((x, y) => { if (x < 2 || x > 13 || y > 12) return null; const top = Math.min(3 + Math.abs(x - 2) * 1.6, 2 + Math.abs(x - 7.5) * 1.6, 3 + Math.abs(x - 13) * 1.6); return y >= top ? "b" : null; }));
+  faced({ name: "crown", tags: ["king", "queen", "premium", "vip", "royal"], category: "status", size: 16, colors: { ...YELLOW, a: "#FF3B5C" },
+    base: shade(setCells(setCells(setCells(c, [[2, 4], [7, 3], [8, 3], [13, 4]], "a"), FACE_EYES(5, 10, 9), "e"), [[4, 11], [11, 11]], "p")) }, 3000); }
+
+// ---------- align-left / align-center / align-right ----------
+{ const bars = (spans) => shade(outline(paint((x, y) => { const i = [2, 6, 10, 14].indexOf(y); return i >= 0 && x >= spans[i][0] && x <= spans[i][1] ? "b" : null; })));
+  save({ name: "align-left", tags: ["text", "paragraph", "format", "left"], category: "design", size: 16, colors: VIOLET, base: bars([[2, 13], [2, 9], [2, 13], [2, 9]]) });
+  save({ name: "align-center", tags: ["text", "paragraph", "format", "center"], category: "design", size: 16, colors: VIOLET, base: bars([[2, 13], [4, 11], [2, 13], [4, 11]]) });
+  save({ name: "align-right", tags: ["text", "paragraph", "format", "right"], category: "design", size: 16, colors: VIOLET, base: bars([[2, 13], [6, 13], [2, 13], [6, 13]]) }); }
+
+// ---------- arrow-*-circle: green disc with a white arrow ----------
+{ const right = cellsOf([[range(4, 8), [7, 8]], [9, range(5, 10)], [10, range(6, 9)], [11, [7, 8]]]);
+  const rotCw = ([x, y]) => [15 - y, x];
+  const dirs = { "arrow-right-circle": right, "arrow-down-circle": right.map(rotCw), "arrow-left-circle": right.map(([x, y]) => [15 - x, y]), "arrow-up-circle": right.map(rotCw).map(rotCw).map(rotCw) };
+  const tags = { "arrow-right-circle": ["next", "forward", "go"], "arrow-down-circle": ["download", "down", "scroll"], "arrow-left-circle": ["back", "previous", "return"], "arrow-up-circle": ["up", "upload", "top"] };
+  for (const [name, cells] of Object.entries(dirs)) save({ name, tags: tags[name], category: "arrows", size: 16, colors: { ...GREEN, k: "#FFFFFF" },
+    base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), cells, "k") }); }

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "arrow-up-circle",
+  "tags": [
+    "up",
+    "upload",
+    "top"
+  ],
+  "category": "arrows",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbkkbbbbo..",
+    ".ohbbbkkkkbbbbo.",
+    ".ohbbkkkkkkbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".obbbbbkkbbbbso.",
+    "..obbbbkkbbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

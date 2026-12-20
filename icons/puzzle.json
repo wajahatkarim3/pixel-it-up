@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "puzzle",
+  "tags": [
+    "piece",
+    "plugin",
+    "extension",
+    "game"
+  ],
+  "category": "objects",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "e": "#0F3A2E",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".....ooo........",
+    "....ohhbo.......",
+    "...ohbbbso......",
+    "..ooohbsooo.....",
+    ".ohhhbbbhhbo....",
+    ".ohbbbbbbbsoo...",
+    ".ohbbbbbbbsohoo.",
+    ".ohbebbbebbhbhbo",
+    ".ohbebbbebbbbbso",
+    ".ohpbbbbbpbsbsso",
+    ".ohbbbbbbbsosoo.",
+    ".ohbbbbbbbsoo...",
+    ".obsssssssso....",
+    "..ooooooooo.....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "8": ".ohbbbbbbbbhbhbo"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

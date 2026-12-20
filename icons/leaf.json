@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "leaf",
+  "tags": [
+    "nature",
+    "eco",
+    "plant",
+    "green"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "e": "#0F3A2E",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "........ooooo...",
+    "......oohhhhbo..",
+    ".....ohhbbbbso..",
+    "....ohbbbbbbso..",
+    "...ohbbbbbbbso..",
+    "...ohbebbebbso..",
+    "..ohbbebbebso...",
+    "..ohbpbbbbpso...",
+    "..ohbbbbbbso....",
+    "..ohbbbbsso.....",
+    "..obssssoo......",
+    "..oooooo........",
+    ".o..............",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "...ohbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "palette",
+  "tags": [
+    "paint",
+    "colors",
+    "art",
+    "design",
+    "theme"
+  ],
+  "category": "design",
+  "size": 16,
+  "colors": {
+    "o": "#3B2410",
+    "b": "#E0A96D",
+    "h": "#F5D3A8",
+    "s": "#B97A3F",
+    "a": "#FF3B5C",
+    "k": "#3B82F6",
+    "w": "#34D399"
+  },
+  "base": [
+    "................",
+    "................",
+    ".....oooooo.....",
+    "...ookkhhwwoo...",
+    "..ohhkkbbwwhbo..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbbbbbbbbbso.",
+    "ohbaabbbbbbbbbso",
+    "ohbaabbbbsbbsso.",
+    "obbbbbbbsobsoo..",
+    ".ohbbbbso.obo...",
+    ".obbbbbbbohso...",
+    "..obsbbbbhbso...",
+    "...oobssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

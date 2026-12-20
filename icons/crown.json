@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "crown",
+  "tags": [
+    "king",
+    "queen",
+    "premium",
+    "vip",
+    "royal"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    "................",
+    "..o....oo....o..",
+    ".oho..oaao..oho.",
+    ".oao..ohso..oao.",
+    ".ohboohbbboohso.",
+    ".ohsohbbbbbohso.",
+    ".ohbhbbbbbbhbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbbebbbbebbso.",
+    ".ohbpbbbbbbpbso.",
+    ".obssssssssssso.",
+    "..oooooooooooo..",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": ".ohbbbbbbbbbbso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

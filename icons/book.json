@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "book",
+  "tags": [
+    "read",
+    "library",
+    "docs",
+    "learn"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#B91C3C",
+    "w": "#FFF6E5",
+    "e": "#2A0A12",
+    "p": "#FFC2CF"
+  },
+  "base": [
+    "................",
+    "................",
+    "..ooooooooooo...",
+    "..oaohhhhhhbo...",
+    "..oaohbbbbbso...",
+    "..oaohebbbeso...",
+    "..oaohebbbeso...",
+    "..oaopbbbbbpo...",
+    "..oaohbbbbbso...",
+    "..oaohbbbbbso...",
+    "..oaobsssssso...",
+    "..oaooooooooo...",
+    "..oaowwwwwwwo...",
+    "..ooooooooooo...",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "..oaohhbbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3200],
+        ["blink", 120]
+      ]
+    }
+  }
+}

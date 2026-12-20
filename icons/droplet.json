@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "droplet",
+  "tags": [
+    "water",
+    "drop",
+    "liquid",
+    "humidity"
+  ],
+  "category": "nature",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#7CC4FA",
+    "h": "#CFE8FF",
+    "s": "#3B82F6",
+    "e": "#13233F",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    "......ohbo......",
+    "......ohso......",
+    ".....ohbbbo.....",
+    ".....ohbbso.....",
+    "....ohbbbbbo....",
+    "...ohbbbbbbbo...",
+    "...ohbbbbbbso...",
+    "..ohbbebbebbbo..",
+    "..obbbebbebbso..",
+    "...ohpbbbbpso...",
+    "...obbbbbbbso...",
+    "....obsbbsso....",
+    ".....oobsoo.....",
+    ".......oo......."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "..ohbbbbbbbbbo.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}
