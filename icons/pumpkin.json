@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "pumpkin",
+  "tags": [
+    "halloween",
+    "jack-o-lantern",
+    "autumn",
+    "fall"
+  ],
+  "category": "celebrations",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00",
+    "a": "#10B981",
+    "k": "#3B1D14"
+  },
+  "base": [
+    ".......oo.......",
+    "......oaao......",
+    "......oaao......",
+    "......oaao......",
+    "....oooooooo....",
+    "...ohhhhhhhbo...",
+    "..ohbkbbbbkbbo..",
+    ".ohbkkbbbbkkbbo.",
+    ".ohbbbbbbbbbbso.",
+    "ohbbbbbkkbbbbbso",
+    ".ohbbbbbbbbbbso.",
+    ".obbkbkbkbkkbso.",
+    "..obbkbkbkbbso..",
+    "...obssssssso...",
+    "....oooooooo....",
+    "................"
+  ]
+}

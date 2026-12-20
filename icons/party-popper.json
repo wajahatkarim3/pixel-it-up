@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "party-popper",
+  "tags": [
+    "celebrate",
+    "tada",
+    "party",
+    "confetti"
+  ],
+  "category": "celebrations",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "w": "#FF3B5C",
+    "k": "#3B82F6",
+    "a": "#8C73F0"
+  },
+  "base": [
+    "............w...",
+    ".........w.a....",
+    "........k..w..k.",
+    "................",
+    ".....oo...k..w..",
+    "....ohbo.......a",
+    "....ohwbo...k...",
+    "...ohwbbbo....w.",
+    "...owbbbwbo.....",
+    "..owbbbwbbso.a..",
+    "..ohbbwbsso.....",
+    ".ohbbwssoo......",
+    ".ohbwsoo........",
+    "ohswoo..........",
+    "osoo............",
+    ".o.............."
+  ]
+}

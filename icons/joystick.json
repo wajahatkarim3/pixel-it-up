@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "joystick",
+  "tags": [
+    "game",
+    "arcade",
+    "control",
+    "retro"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5",
+    "a": "#FF3B5C",
+    "k": "#2B1F52"
+  },
+  "base": [
+    ".......oo.......",
+    "......oaao......",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    ".....oaaaao.....",
+    "......oaao......",
+    "......okko......",
+    "......okko......",
+    "......okko.o....",
+    "..oooookkooaoo..",
+    ".ohhhhboohhbhbo.",
+    ".ohbbbbhhbbbbso.",
+    ".obbbbbbbbbbbso.",
+    "..obssssssssso..",
+    "...oooooooooo...",
+    "................"
+  ]
+}

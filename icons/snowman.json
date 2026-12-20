@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "snowman",
+  "tags": [
+    "winter",
+    "snow",
+    "christmas",
+    "cold"
+  ],
+  "category": "celebrations",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "a": "#FF3B5C",
+    "k": "#1F2937",
+    "w": "#FF9F1C"
+  },
+  "base": [
+    ".....okkkko.....",
+    ".....okkkko.....",
+    "....okkkkkko....",
+    ".....ohbbso.....",
+    "....ohkbbkbo....",
+    "....ohbwwbso....",
+    "....ohbbbbso....",
+    ".....aaaaaa.....",
+    "....ohbbbbso....",
+    "...ohbbbbbbbo...",
+    "...ohbbkbbbso...",
+    "...ohbbbbbbso...",
+    "...ohbbkbbbso...",
+    "...obbbbbbbso...",
+    "....obsbbsso....",
+    ".....oobsoo....."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "4": "....ohbbbbbo...."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

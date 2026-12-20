@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "kite",
+  "tags": [
+    "wind",
+    "fly",
+    "outdoor",
+    "play"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#FFC531",
+    "k": "#1F2937",
+    "w": "#3B82F6"
+  },
+  "base": [
+    ".......oo.......",
+    "......ohao......",
+    ".....ohbaao.....",
+    "....ohbbaaao....",
+    "....ohbbaaao....",
+    "...ohbbbaaaao...",
+    "..oaaaaabbbbso..",
+    "...oaaaabbbso...",
+    "....oaaabbso....",
+    "....oaaabbso....",
+    ".....oaabso.....",
+    "......oaso......",
+    ".......ok.......",
+    ".........kk.....",
+    ".........w.k....",
+    "...........wk..."
+  ]
+}

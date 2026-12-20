@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "lantern",
+  "tags": [
+    "festival",
+    "ramadan",
+    "light",
+    "decoration"
+  ],
+  "category": "celebrations",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FFC2CF",
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#FFC531",
+    "k": "#3B2410"
+  },
+  "base": [
+    ".......k........",
+    ".....ookooo.....",
+    "....oaaaaaao....",
+    "....oaaaaaao....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbebbebbbbo.",
+    ".ohbbbebbebbbso.",
+    ".ohbpbbbbbbpbso.",
+    ".obbbbbbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obbbbbbbso...",
+    "....oaaaaaao....",
+    "....oaaaaaao....",
+    ".....ooaaoo.....",
+    ".......oo......."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".ohbbbbbbbbbbbo."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

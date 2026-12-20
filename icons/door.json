@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "door",
+  "tags": [
+    "entrance",
+    "exit",
+    "room",
+    "open"
+  ],
+  "category": "home",
+  "size": 16,
+  "colors": {
+    "o": "#2E1608",
+    "b": "#C77D45",
+    "h": "#E8B07D",
+    "s": "#8F5226",
+    "a": "#8F5226",
+    "w": "#FFC531"
+  },
+  "base": [
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    "..ohbbbbbbbbso..",
+    "..ohbaaaaaabso..",
+    "..ohbabbbbabso..",
+    "..ohbabbbbabso..",
+    "..ohbaaaaaabso..",
+    "..ohbbbbbbbbso..",
+    "..ohbbbbbbwwso..",
+    "..ohbaaaaaabso..",
+    "..ohbabbbbabso..",
+    "..ohbabbbbabso..",
+    "..ohbaaaaaabso..",
+    "..ohbbbbbbbbso..",
+    "..obssssssssso..",
+    "...oooooooooo..."
+  ]
+}

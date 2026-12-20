@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "candle",
+  "tags": [
+    "light",
+    "birthday",
+    "flame",
+    "calm"
+  ],
+  "category": "celebrations",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FF9FB5",
+    "o": "#3B2410",
+    "b": "#FFF6E5",
+    "h": "#FFFFFF",
+    "s": "#F2C38B",
+    "a": "#FF7A1F",
+    "w": "#FFC531",
+    "k": "#3B2410"
+  },
+  "base": [
+    ".......oo.......",
+    "......oaao......",
+    ".....oaaaao.....",
+    ".....oawwao.....",
+    "......owwo......",
+    ".....ookkoo.....",
+    "....ohhbbhbo....",
+    "....ohbbbbbso...",
+    "....ohbbbbso....",
+    "....ohebbeso....",
+    "....ohebbeso....",
+    "....opbbbbpo....",
+    "....ohbbbbso....",
+    "....ohbbbbso....",
+    "....obssssso....",
+    ".....oooooo....."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": "....ohhbbbso...."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

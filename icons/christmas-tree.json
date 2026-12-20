@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "christmas-tree",
+  "tags": [
+    "xmas",
+    "holiday",
+    "pine",
+    "winter"
+  ],
+  "category": "celebrations",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "a": "#FFC531",
+    "k": "#8F5226",
+    "w": "#FF3B5C"
+  },
+  "base": [
+    ".......a........",
+    ".......aa.......",
+    "......ohbo......",
+    "......ohso......",
+    ".....ohbbbo.....",
+    "....ohwbbbbo....",
+    "...ohbbbbbbso...",
+    "....ohbbbbso....",
+    "..oohbbbbwbboo..",
+    ".ohbbbbbbbbbbso.",
+    "..oohbbwbbbsoo..",
+    ".oohbwbbbbwbboo.",
+    "ohbssssbbssssbso",
+    ".ooooookkoooooo.",
+    "......okko......",
+    ".......oo......."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "shirt",
+  "tags": [
+    "t-shirt",
+    "clothes",
+    "fashion",
+    "apparel"
+  ],
+  "category": "home",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "....oo.oo.oo....",
+    "...ohbohsohbo...",
+    "..ohbbboohbbbo..",
+    "oohbbbbhhbbbbbo.",
+    "hhbbbbbbbbbbbbbo",
+    "obbbbbbbbbbbbbso",
+    ".obsbbbbbbbssso.",
+    "..oohbbbbbsooo..",
+    "...ohbbbbbso....",
+    "...ohbbbbbso....",
+    "...ohbbbbbso....",
+    "...ohbbbbbso....",
+    "...obsssssso....",
+    "....ooooooo.....",
+    "................"
+  ]
+}

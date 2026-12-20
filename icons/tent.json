@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "tent",
+  "tags": [
+    "camping",
+    "outdoor",
+    "adventure",
+    "trip"
+  ],
+  "category": "home",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00",
+    "a": "#6B3A1E",
+    "k": "#4A2A00"
+  },
+  "base": [
+    ".......k........",
+    "........k.......",
+    ".......oo.......",
+    "......ohbo......",
+    ".....ohbbbo.....",
+    ".....ohbbso.....",
+    "....ohbbbbbo....",
+    "....ohbbbbso....",
+    "...ohbbaabbbo...",
+    "..ohbbbaabbbbo..",
+    "..ohbbaaaabbso..",
+    ".ohbbbaaaabbbbo.",
+    "ohbbbaaaaaabbbbo",
+    "obsssaaaaaasssso",
+    ".oooooooooooooo.",
+    "................"
+  ]
+}

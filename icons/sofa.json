@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "sofa",
+  "tags": [
+    "couch",
+    "living room",
+    "furniture",
+    "relax"
+  ],
+  "category": "home",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FF9FB5",
+    "o": "#0F3A36",
+    "b": "#2DD4BF",
+    "h": "#99F6E4",
+    "s": "#0D9488",
+    "a": "#99F6E4"
+  },
+  "base": [
+    "................",
+    "................",
+    "...oooooooooo...",
+    "..ohhhhhhhhhbo..",
+    "..ohbbbbbbbbso..",
+    "ooohbbebbebbsooo",
+    "hhhbbbebbebbbhhb",
+    "hbbbbpbbbbpbbbbs",
+    "hbbbbbbbbbbbbbbs",
+    "hbbaaaaaaaaaabbs",
+    "hbbaaaaaaaaaabbs",
+    "hbbaaaaaaaaaabbs",
+    "bssoooooooooohss",
+    "ooso........osoo",
+    "..o..........o..",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "ooohbbbbbbbbsooo"
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

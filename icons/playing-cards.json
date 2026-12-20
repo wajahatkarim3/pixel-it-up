@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "playing-cards",
+  "tags": [
+    "cards",
+    "poker",
+    "casino",
+    "game"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "w": "#FFFFFF",
+    "a": "#FF3B5C",
+    "k": "#1F2937"
+  },
+  "base": [
+    ".oooooooo.......",
+    "owwwwwwwwo......",
+    "owwwwwwwwo......",
+    "owwkwwooooooooo.",
+    "owkkkowwwwwwwwwo",
+    "owwkwowwwwwwwwwo",
+    "owwwwowwwwwwwwwo",
+    "owwwwowwwwwwwwwo",
+    "owwwwowwwawawwwo",
+    "owwwwowwaaaaawwo",
+    "owwwwowwwaaawwwo",
+    "owwwwowwwwawwwwo",
+    ".ooooowwwwwwwwwo",
+    ".....owwwwwwwwwo",
+    ".....owwwwwwwwwo",
+    "......ooooooooo."
+  ]
+}

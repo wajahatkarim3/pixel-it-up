@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "key-ring",
+  "tags": [
+    "keys",
+    "keychain",
+    "access",
+    "home"
+  ],
+  "category": "home",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "a": "#A9B4C6"
+  },
+  "base": [
+    "................",
+    "..aaaaa.........",
+    ".aa...aa........",
+    ".a.....a........",
+    ".a.....a........",
+    ".a.....a........",
+    ".aa..oaa........",
+    "..aoohoo........",
+    "..ohhbhbo.......",
+    ".ohbsssbbooooooo",
+    ".ohsooohbhhhhhhb",
+    ".ohsooohbsssbbss",
+    ".obbhhhbsooohsob",
+    "..obsbsso..obsos",
+    "...oosoo....oo.o",
+    ".....o.........."
+  ]
+}

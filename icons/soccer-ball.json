@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "soccer-ball",
+  "tags": [
+    "football",
+    "sport",
+    "goal",
+    "match"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "w": "#FFFFFF",
+    "k": "#1F2937"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....owwkkwwo....",
+    "...owwwkkwwwo...",
+    "..owwwwwwwwwwo..",
+    ".okkwwwwwwwwkko.",
+    ".okkwwwkkwwwkko.",
+    ".okkwwkkkkwwkko.",
+    ".owwwwkkkkwwwwo.",
+    ".owwwwwkkwwwwwo.",
+    ".owwwwwwwwwwwwo.",
+    "..owkkwwwwkkwo..",
+    "...okkwwwwkko...",
+    "....okwwwwko....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

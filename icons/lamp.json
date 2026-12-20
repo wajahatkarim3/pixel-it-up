@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "lamp",
+  "tags": [
+    "light",
+    "desk lamp",
+    "interior",
+    "furniture"
+  ],
+  "category": "home",
+  "size": 16,
+  "colors": {
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "a": "#8F5226",
+    "k": "#3B2410"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "....ohbbbbso....",
+    "...ohbebbebbo...",
+    "...ohbebbebso...",
+    "..ohbpbbbbpbbo..",
+    ".ohssssbbssssso.",
+    "..oooookkooooo..",
+    "......okko......",
+    "......okko......",
+    "....oookkooo....",
+    "...oaaaaaaaao...",
+    "...oaaaaaaaao...",
+    "....oooooooo....",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "4": "...ohbbbbbbbo..."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

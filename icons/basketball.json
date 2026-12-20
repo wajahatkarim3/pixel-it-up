@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "basketball",
+  "tags": [
+    "sport",
+    "hoop",
+    "nba",
+    "game"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF7A1F",
+    "h": "#FFB07A",
+    "s": "#D9541A",
+    "k": "#4A2A00"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhkhhbo....",
+    "...okbbkbbbko...",
+    "..ohbkbkbbkbbo..",
+    ".ohbbkbkbbkbbbo.",
+    ".ohbbkbkbbkbbso.",
+    ".okkkkkkkkkkkko.",
+    ".ohbbkbkbbkbbso.",
+    ".ohbbkbkbbkbbso.",
+    ".obbbkbkbbkbbso.",
+    "..obbkbkbbkbso..",
+    "...okbbkbbbko...",
+    "....obskssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

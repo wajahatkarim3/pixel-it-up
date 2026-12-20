@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "chess-knight",
+  "tags": [
+    "chess",
+    "horse",
+    "strategy",
+    "game"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#111827",
+    "b": "#5B6B82",
+    "h": "#8796AD",
+    "s": "#3F4A5C",
+    "a": "#3F4A5C",
+    "k": "#111827"
+  },
+  "base": [
+    ".......oo.......",
+    "......ohbo......",
+    ".....ohbbbo.....",
+    "....ohbbbbbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbkbbbbso...",
+    ".ohbbbbbbbbbbo..",
+    ".obsssbbbbbbso..",
+    "..oooohbbbbbso..",
+    "....ohbbbbbbso..",
+    "....obsssssso...",
+    "...oooooooooo...",
+    "..oaaaaaaaaaao..",
+    "..oaaaaaaaaaao..",
+    "..oaaaaaaaaaao..",
+    "...oooooooooo..."
+  ]
+}

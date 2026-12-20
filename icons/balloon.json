@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "balloon",
+  "tags": [
+    "party",
+    "birthday",
+    "celebrate",
+    "fun"
+  ],
+  "category": "celebrations",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FFC2CF",
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#D61F45",
+    "k": "#7C889C"
+  },
+  "base": [
+    "......oooo......",
+    ".....ohhhbo.....",
+    "....ohbbbbbo....",
+    "...ohbbbbbbbo...",
+    "...ohbbbbbbso...",
+    "..ohbbebbebbbo..",
+    "..ohbbebbebbso..",
+    "..obbpbbbbpbso..",
+    "...ohbbbbbbso...",
+    "...obbbbbbbso...",
+    "....obbbbbso....",
+    ".....obbbso.....",
+    "......oaao......",
+    ".......ko.......",
+    "........k.......",
+    ".......k........"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "..ohbbbbbbbbbo.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

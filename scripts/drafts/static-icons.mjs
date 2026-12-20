@@ -2933,3 +2933,95 @@ save({ name: "chalkboard", tags: ["blackboard", "school", "teach", "class"], cat
   obj("planet", ["saturn", "space", "astronomy", "orbit"], SC, { o: "#4A2A00", b: "#FF9F1C", h: "#FFD59A", s: "#E07B00", a: "#8C73F0" }, planet, [FACE_EYES(6, 9, 5), [[5, 7], [10, 7]]]); }
 save({ name: "binoculars", tags: ["search", "watch", "explore", "zoom"], category: SC, size: 16, colors: { o: "#111827", b: "#3F4A5C", h: "#5B6B82", s: "#2B3440", w: "#7CC4FA" },
   base: shade(outline(paint((x, y) => { for (const cx of [4, 11]) { const d = Math.hypot(x - cx, y - 10); if (d <= 3.1) return d <= 1.6 ? "w" : "b"; } if ((x >= 2 && x <= 5 || x >= 10 && x <= 13) && y >= 3 && y <= 8) return "b"; if (x >= 6 && x <= 9 && y >= 5 && y <= 6) return "b"; return null; }))) });
+
+// ======================= batch 22: home & life, celebrations, sports & games (2026-12-21) =======================
+const HM = "home", CB = "celebrations", SP = "sports";
+// ---------- home & life ----------
+obj("sofa", ["couch", "living room", "furniture", "relax"], HM, { o: "#0F3A36", b: "#2DD4BF", h: "#99F6E4", s: "#0D9488", a: "#99F6E4" },
+  outline(paint((x, y) => { if ((x <= 2 || x >= 13) && y >= 6 && y <= 12) return "b"; if (x >= 3 && x <= 12 && y >= 3 && y <= 8) return "b"; if (x >= 3 && x <= 12 && y >= 9 && y <= 11) return "a"; if ((x === 2 || x === 13) && y === 13) return "b"; return null; })),
+  [FACE_EYES(6, 9, 5), [[5, 7], [10, 7]]]);
+obj("lamp", ["light", "desk lamp", "interior", "furniture"], HM, { ...YELLOW, a: "#8F5226", k: "#3B2410" },
+  setCells(outline(paint((x, y) => { if (y >= 2 && y <= 7 && Math.abs(x - 7.5) <= 2.5 + (y - 2) * 0.6) return "b"; if ((x === 7 || x === 8) && y >= 8 && y <= 11) return "k"; if (y >= 12 && y <= 13 && x >= 4 && x <= 11) return "a"; return null; })), [], "k"),
+  [FACE_EYES(6, 9, 4), [[5, 6], [10, 6]]]);
+obj("door", ["entrance", "exit", "room", "open"], HM, { o: "#2E1608", b: "#C77D45", h: "#E8B07D", s: "#8F5226", a: "#8F5226", w: "#FFC531" },
+  setCells(setCells(outline(paint((x, y) => (x >= 3 && x <= 12 && y >= 1 && y <= 14 ? "b" : null))), [...cellsOf([[range(5, 10), [3, 6]], [[5, 10], [4, 5]], [range(5, 10), [9, 12]], [[5, 10], [10, 11]]])], "a"), [[10, 8], [11, 8]], "w"));
+save({ name: "bathtub", tags: ["bath", "bathroom", "relax", "spa"], category: HM, size: 16, colors: { o: "#1E2A44", w: "#FFFFFF", a: "#7CC4FA", k: "#A9B4C6" },
+  base: setCells(outline(paint((x, y) => { if (y >= 7 && y <= 11 && x >= 1 && x <= 14 && !((x === 1 || x === 14) && y === 11)) return "w"; if ((x === 3 || x === 12) && y === 12) return "k"; if ((x === 2 || x === 3) && y >= 3 && y <= 6) return "k"; if (y === 3 && x === 4) return "k";
+    for (const [cx, cy] of [[6, 5], [9, 4], [11, 6]]) if (Math.hypot(x - cx, y - cy) <= 1.2) return "a"; return null; })), [], "k") });
+obj("plant", ["houseplant", "pot", "green", "nature"], HM, { ...GREEN, a: "#E07B4A" },
+  outline(paint((x, y) => { if (y >= 9 && y <= 14 && Math.abs(x - 7.5) <= 4 - (y - 9) * 0.25) return "a"; const [u1] = uv(x, y); if (ell(x, y, 7.5, 3.5, 1.8, 3) || ell(x, y, 4.5, 6, 3, 1.8) || ell(x, y, 10.5, 6, 3, 1.8)) return "b"; return null; })),
+  [FACE_EYES(6, 9, 10), [[5, 12], [10, 12]]]);
+save({ name: "shirt", tags: ["t-shirt", "clothes", "fashion", "apparel"], category: HM, size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => ([[6, 2], [7, 3], [8, 3], [9, 2]].some(([a, c]) => a === x && c === y) ? null : inPoly([[5, 2], [11, 2], [15.5, 5.5], [13.5, 8.5], [11.5, 7.5], [11.5, 14.5], [4.5, 14.5], [4.5, 7.5], [2.5, 8.5], [0.5, 5.5]], x + 0.5, y + 0.5) ? "b" : null)))) });
+obj("suitcase", ["travel", "luggage", "trip", "bag"], HM, { o: "#0F3A36", b: "#2DD4BF", h: "#99F6E4", s: "#0D9488", a: "#0D9488" },
+  setCells(outline(paint((x, y) => ((x >= 1 && x <= 14 && y >= 4 && y <= 13) || (y === 2 && x >= 5 && x <= 10) || ((x === 5 || x === 10) && y === 3) ? "b" : null))), cellsOf([[[3, 12], range(4, 13)]]), "a"),
+  [FACE_EYES(6, 9, 7), [[5, 9], [10, 9]]]);
+save({ name: "tent", tags: ["camping", "outdoor", "adventure", "trip"], category: HM, size: 16, colors: { ...ORANGE, a: "#6B3A1E", k: "#4A2A00" },
+  base: setCells(shade(outline(paint((x, y) => { if (y < 2 || y > 13 || Math.abs(x - 7.5) > (y - 1.5) * 0.62) return null; return y >= 7 && Math.abs(x - 7.5) <= (y - 6) * 0.45 ? "a" : "b"; }))), [[7, 0], [8, 1]], "k") });
+obj("mailbox", ["mail", "post", "letters", "inbox"], HM, { ...BLUE, a: "#FF3B5C", k: "#8F5226" },
+  outline(paint((x, y) => { if ((x === 7 || x === 8) && y >= 11 && y <= 14) return "k"; if (x === 13 && y >= 3 && y <= 6) return "a"; if (x === 12 && y === 3) return "a";
+    if (x >= 2 && x <= 12 && y >= 6 && y <= 10) return "b"; if (y >= 3 && y <= 5 && Math.hypot(x - 7, y - 6) <= 5.2 && x >= 2 && x <= 12) return "b"; return null; })),
+  [FACE_EYES(5, 9, 6), [[4, 8], [10, 8]]]);
+// key-ring: the key icon moved down-right, with a silver ring through its bow (a diagonal key read as a magnifier)
+{ const k = readIcon("key");
+  save({ name: "key-ring", tags: ["keys", "keychain", "access", "home"], category: HM, size: 16, colors: { ...k.colors, a: "#A9B4C6" },
+    base: over(shift(k.base, 1, 3), paint((x, y) => (Math.abs(Math.hypot(x - 4, y - 4) - 3.2) <= 0.6 && !(x >= 3 && y >= 7) ? "a" : null))) }); }
+
+// ---------- celebrations ----------
+obj("balloon", ["party", "birthday", "celebrate", "fun"], CB, { ...RED, a: "#D61F45", k: "#7C889C", p: "#FFC2CF" },
+  setCells(outline(paint((x, y) => (ell(x, y, 7.5, 6, 4.8, 5.4) ? "b" : (x === 7 || x === 8) && y === 12 ? "a" : null))), [[7, 13], [8, 14], [7, 15]], "k"), [FACE_EYES(6, 9, 5), [[5, 7], [10, 7]]]);
+save({ name: "party-popper", tags: ["celebrate", "tada", "party", "confetti"], category: CB, size: 16, colors: { ...YELLOW, w: "#FF3B5C", k: "#3B82F6", a: "#8C73F0" },
+  base: setCells(setCells(setCells(shade(outline(paint((x, y) => (inPoly([[0.5, 15.5], [6, 4.5], [11.5, 10]], x + 0.5, y + 0.5) ? ((x + y) % 4 === 0 ? "w" : "b") : null)))),
+    [[11, 2], [13, 4], [9, 1], [14, 7], [12, 0]], "w"), [[10, 4], [12, 6], [14, 2], [8, 2]], "k"), [[13, 9], [11, 1], [15, 5]], "a") });
+save({ name: "christmas-tree", tags: ["xmas", "holiday", "pine", "winter"], category: CB, size: 16, colors: { ...GREEN, a: "#FFC531", k: "#8F5226", w: "#FF3B5C" },
+  base: setCells(setCells(shade(outline(paint((x, y) => { if ((x === 7 || x === 8) && (y === 13 || y === 14)) return "k"; for (const [top, bot, hw] of [[2, 6, 3.5], [5, 9, 5], [8, 12, 6.5]]) if (y >= top && y <= bot && Math.abs(x - 7.5) <= 0.5 + ((y - top) / (bot - top)) * hw) return "b"; return null; }))),
+    [[7, 1], [8, 1], [7, 0]], "a"), [[6, 5], [9, 8], [5, 11], [10, 11], [7, 10]], "w") });
+save({ name: "pumpkin", tags: ["halloween", "jack-o-lantern", "autumn", "fall"], category: CB, size: 16, colors: { o: "#4A2A00", b: "#FF9F1C", h: "#FFD59A", s: "#E07B00", a: "#10B981", k: "#3B1D14" },
+  base: setCells(setCells(shade(outline(paint((x, y) => ((x === 7 || x === 8) && y >= 1 && y <= 3 ? "a" : ell(x, y, 7.5, 9, 6.6, 5) ? "b" : null)))),
+    [[4, 7], [5, 7], [5, 6], [10, 7], [11, 7], [10, 6], [7, 9], [8, 9], [4, 11], [5, 12], [6, 11], [7, 12], [8, 11], [9, 12], [10, 11], [11, 11]], "k"), [], "k") });
+{ const g = setCells(setCells(setCells(outline(paint((x, y) => { if (y <= 2 && x >= 5 && x <= 10) return y === 2 ? "k" : x >= 6 && x <= 9 ? "k" : null; if (Math.hypot(x - 7.5, y - 5) <= 2.9 || Math.hypot(x - 7.5, y - 11) <= 4.2) return "b"; return null; })),
+    cellsOf([[range(5, 10), 7]]), "a"), [[6, 4], [9, 4], [7, 10], [7, 12]], "k"), [[7, 5], [8, 5]], "w");
+  const base = shade(g); save({ name: "snowman", tags: ["winter", "snow", "christmas", "cold"], category: CB, size: 16, colors: { o: "#1F2937", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", a: "#FF3B5C", k: "#1F2937", w: "#FF9F1C" }, base,
+    frames: { blink: { rows: diffRows(base, setCells(base, [[6, 4], [9, 4]], "b")) } }, animations: { idle: { seq: [["base", 3300], BLINK] } } }); }
+save({ name: "fireworks", tags: ["celebrate", "new year", "festival", "night"], category: CB, size: 16, colors: { a: "#FFC531", w: "#FF3B5C", k: "#8C73F0" },
+  base: paint((x, y) => { if (Math.hypot(x - 7.5, y - 7.5) <= 1) return "k"; for (let i = 0; i < 8; i++) { const t = (i * Math.PI) / 4, c = i % 2 ? "w" : "a", ex = 7.5 + Math.cos(t) * 6.6, ey = 7.5 + Math.sin(t) * 6.6;
+    if (Math.hypot(x - ex, y - ey) <= 0.8) return c; if (seg(x, y, 7.5 + Math.cos(t) * 2, 7.5 + Math.sin(t) * 2, 7.5 + Math.cos(t) * 5, 7.5 + Math.sin(t) * 5) <= 0.5) return c; } return null; }) });
+obj("candle", ["light", "birthday", "flame", "calm"], CB, { o: "#3B2410", b: "#FFF6E5", h: "#FFFFFF", s: "#F2C38B", a: "#FF7A1F", w: "#FFC531", k: "#3B2410" },
+  outline(paint((x, y) => { if (ell(x, y, 7.5, 2.6, 1.6, 2.2)) return y >= 3 && (x === 7 || x === 8) ? "w" : "a"; if ((x === 7 || x === 8) && y === 5) return "k"; if (x >= 5 && x <= 10 && y >= 6 && y <= 14) return "b"; if (x === 11 && y === 7) return "b"; return null; })),
+  [FACE_EYES(6, 9, 9), [[5, 11], [10, 11]]]);
+save({ name: "ring", tags: ["wedding", "engagement", "diamond", "love"], category: CB, size: 16, colors: { o: "#13233F", b: "#7CC4FA", h: "#CFE8FF", s: "#3B82F6", a: "#FFC531" },
+  base: shade(over(outline(paint((x, y) => (Math.abs(Math.hypot(x - 7.5, y - 10) - 4) <= 1 ? "a" : null))), outline(paint((x, y) => (y >= 2 && y <= 6 && Math.abs(x - 7.5) <= (y <= 3 ? 2.5 + (y - 2) : 3.5 - (y - 3) * 1.1) ? "b" : null))))) });
+save({ name: "confetti", tags: ["celebrate", "party", "festival", "fun"], category: CB, size: 16, colors: { a: "#FF3B5C", w: "#3B82F6", k: "#FFC531", b: "#34D399" },
+  base: setCells(setCells(setCells(setCells(rows(blank()), [[2, 2], [3, 3], [9, 4], [10, 5], [5, 11], [6, 12], [13, 13], [12, 12]], "a"), [[7, 1], [8, 1], [13, 3], [13, 4], [2, 8], [2, 9], [10, 10], [11, 10]], "w"),
+    [[5, 6], [6, 6], [12, 7], [12, 8], [3, 13], [4, 13], [9, 14], [8, 14]], "k"), [[11, 1], [10, 2], [6, 9], [7, 8], [14, 10], [1, 5]], "b") });
+obj("lantern", ["festival", "ramadan", "light", "decoration"], CB, { ...RED, a: "#FFC531", k: "#3B2410", p: "#FFC2CF" },
+  setCells(outline(paint((x, y) => { if (y >= 2 && y <= 3 && x >= 5 && x <= 10) return "a"; if (y >= 12 && y <= 13 && x >= 5 && x <= 10) return "a"; if (ell(x, y, 7.5, 7.5, 6, 4.5) && y >= 4 && y <= 11) return "b"; if ((x === 7 || x === 8) && y === 14) return "a"; return null; })), [[7, 0], [7, 1]], "k"),
+  [FACE_EYES(6, 9, 6), [[4, 8], [11, 8]]]);
+
+// ---------- sports & games ----------
+save({ name: "soccer-ball", tags: ["football", "sport", "goal", "match"], category: SP, size: 16, colors: { o: "#1F2937", w: "#FFFFFF", k: "#1F2937" },
+  base: outline(paint((x, y) => { const d = Math.hypot(x - 7.5, y - 7.5); if (d > 6.3) return null; if (Math.abs(x - 7.5) + Math.abs(y - 7.5) <= 2) return "k";
+    for (let i = 0; i < 5; i++) { const t = -Math.PI / 2 + (i * 2 * Math.PI) / 5; if (Math.hypot(x - (7.5 + Math.cos(t) * 5.4), y - (7.5 + Math.sin(t) * 5.4)) <= 1.4) return "k"; } return "w"; })) });
+save({ name: "basketball", tags: ["sport", "hoop", "nba", "game"], category: SP, size: 16, colors: { o: "#4A2A00", b: "#FF7A1F", h: "#FFB07A", s: "#D9541A", k: "#4A2A00" },
+  base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.1 && (x === 7 || y === 7 || Math.abs(Math.hypot(x + 2, y - 7.5) - 7.5) <= 0.5 || Math.abs(Math.hypot(x - 17, y - 7.5) - 7.5) <= 0.5) ? "k" : null))
+    .flatMap((r, y) => [...r].map((c, x) => (c === "k" ? [x, y] : null)).filter(Boolean)), "k") });
+save({ name: "baseball", tags: ["sport", "mlb", "ball", "game"], category: SP, size: 16, colors: { o: "#1F2937", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", a: "#FF3B5C" },
+  base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 5.9 && y % 2 === 0 && (Math.abs(Math.hypot(x + 0.5, y - 7.5) - 6) <= 0.6 || Math.abs(Math.hypot(x - 15.5, y - 7.5) - 6) <= 0.6) ? "a" : null))
+    .flatMap((r, y) => [...r].map((c, x) => (c === "a" ? [x, y] : null)).filter(Boolean)), "a") });
+save({ name: "dumbbell", tags: ["gym", "fitness", "workout", "weights"], category: SP, size: 16, colors: { o: "#111827", b: "#5B6B82", h: "#8796AD", s: "#3F4A5C", a: "#A9B4C6" },
+  base: shade(outline(paint((x, y) => { if (x >= 5 && x <= 10 && (y === 7 || y === 8)) return "a"; if ((x >= 2 && x <= 4) || (x >= 11 && x <= 13)) return y >= 3 && y <= 12 ? "b" : null; if ((x === 1 || x === 14) && y >= 5 && y <= 10) return "b"; return null; }))) });
+save({ name: "chess-knight", tags: ["chess", "horse", "strategy", "game"], category: SP, size: 16, colors: { o: "#111827", b: "#5B6B82", h: "#8796AD", s: "#3F4A5C", a: "#3F4A5C", k: "#111827" },
+  base: setCells(shade(outline(paint((x, y) => { if (y >= 12 && y <= 14 && x >= 3 && x <= 12) return "a"; return inPoly([[7, 1], [9, 1.5], [12, 4], [13, 8], [12, 11.5], [4, 11.5], [6, 8], [4.5, 8.5], [2.5, 8], [2.5, 6], [5.5, 3]], x + 0.5, y + 0.5) ? "b" : null; }))), [[6, 5]], "k") });
+save({ name: "playing-cards", tags: ["cards", "poker", "casino", "game"], category: SP, size: 16, colors: { o: "#1F2937", w: "#FFFFFF", a: "#FF3B5C", k: "#1F2937" },
+  base: over(outline(setCells(paint((x, y) => (x >= 1 && x <= 8 && y >= 1 && y <= 11 ? "w" : null)), [[3, 3], [2, 4], [3, 4], [4, 4], [3, 5]], "k")),
+    outline(setCells(paint((x, y) => (x >= 6 && x <= 14 && y >= 4 && y <= 14 ? "w" : null)), [[9, 8], [11, 8], [8, 9], [9, 9], [10, 9], [11, 9], [12, 9], [9, 10], [10, 10], [11, 10], [10, 11]], "a"))) });
+save({ name: "joystick", tags: ["game", "arcade", "control", "retro"], category: SP, size: 16, colors: { ...VIOLET, a: "#FF3B5C", k: "#2B1F52" },
+  base: shade(over(outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 10 && y <= 13 && !((x === 2 || x === 13) && y === 13) ? "b" : (x === 11 && y === 9) ? "a" : null))),
+    outline(paint((x, y) => (Math.hypot(x - 7.5, y - 3) <= 2.3 ? "a" : (x === 7 || x === 8) && y >= 5 && y <= 9 ? "k" : null))))) });
+save({ name: "sword", tags: ["weapon", "fight", "knight", "battle"], category: SP, size: 16, colors: { o: "#1F2937", b: "#E3E9F2", h: "#FFFFFF", s: "#A9B4C6", a: "#FFC531", k: "#8F5226" },
+  base: shade(outline(paint((x, y) => { if (seg(x, y, 13.5, 1.5, 6, 9) <= 0.8) return "b"; if (seg(x, y, 3.5, 7.5, 7.5, 11.5) <= 0.7) return "a"; if (seg(x, y, 5, 10, 2.5, 12.5) <= 0.6) return "k"; if (Math.hypot(x - 2, y - 13) <= 0.9) return "a"; return null; }))) });
+save({ name: "bow", tags: ["archery", "arrow", "target", "aim"], category: SP, size: 16, colors: { o: "#2E1608", b: "#C77D45", h: "#E8B07D", s: "#8F5226", k: "#1F2937", w: "#A9B4C6", a: "#FF3B5C" },
+  base: setCells(setCells(over(paint((x, y) => (x === 5 && y >= 1 && y <= 14 ? "k" : y === 7 && x >= 3 && x <= 13 ? "w" : null)),
+    shade(outline(paint((x, y) => (y >= 1 && y <= 14 && x <= 6 && Math.abs(Math.hypot(x - 12, y - 7.5) - 9.6) <= 0.7 ? "b" : null))))), [[14, 7], [13, 6], [13, 8]], "a"), [[3, 6], [3, 8]], "a") });
+save({ name: "kite", tags: ["wind", "fly", "outdoor", "play"], category: SP, size: 16, colors: { ...RED, a: "#FFC531", k: "#1F2937", w: "#3B82F6" },
+  base: setCells(setCells(shade(outline(paint((x, y) => (Math.abs(x - 7.5) / 5.2 + Math.abs(y - 6) / 5.8 <= 1 ? ((x < 7.5) === (y < 6) ? "b" : "a") : null)))), [[8, 12], [9, 13], [10, 13], [11, 14], [12, 15]], "k"), [[9, 14], [11, 15]], "w") });

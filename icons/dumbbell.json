@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "dumbbell",
+  "tags": [
+    "gym",
+    "fitness",
+    "workout",
+    "weights"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#111827",
+    "b": "#5B6B82",
+    "h": "#8796AD",
+    "s": "#3F4A5C",
+    "a": "#A9B4C6"
+  },
+  "base": [
+    "................",
+    "................",
+    "..ooo......ooo..",
+    ".ohhbo....ohhbo.",
+    ".ohbso....ohbso.",
+    "ohbbso....ohbbbo",
+    "ohbbsoooooohbbso",
+    "ohbbbaaaaaabbbso",
+    "ohbbbaaaaaabbbso",
+    "ohbbsoooooohbbso",
+    "obbbso....ohbbso",
+    ".ohbso....ohbso.",
+    ".obsso....obsso.",
+    "..ooo......ooo..",
+    "................",
+    "................"
+  ]
+}

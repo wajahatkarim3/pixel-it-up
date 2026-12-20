@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **412** (bold). Left: 115.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **442** (bold). Left: 85.
 
 | Group | Icons |
 |---|---|
@@ -136,15 +136,15 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Home & life (10)
 
-sofa, lamp, door, bathtub, plant, shirt, suitcase, tent, mailbox, key-ring
+**sofa**, **lamp**, **door**, **bathtub**, **plant**, **shirt**, **suitcase**, **tent**, **mailbox**, **key-ring**
 
 ### Celebrations (10)
 
-balloon, party-popper, christmas-tree, pumpkin, snowman, fireworks, candle, ring, confetti, lantern
+**balloon**, **party-popper**, **christmas-tree**, **pumpkin**, **snowman**, **fireworks**, **candle**, **ring**, **confetti**, **lantern**
 
 ### Sports & games (10)
 
-soccer-ball, basketball, baseball, dumbbell, chess-knight, playing-cards, joystick, sword, bow, kite
+**soccer-ball**, **basketball**, **baseball**, **dumbbell**, **chess-knight**, **playing-cards**, **joystick**, **sword**, **bow**, **kite**
 
 ## Brand logos (60)
 

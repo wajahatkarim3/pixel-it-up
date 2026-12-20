@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "mailbox",
+  "tags": [
+    "mail",
+    "post",
+    "letters",
+    "inbox"
+  ],
+  "category": "home",
+  "size": 16,
+  "colors": {
+    "e": "#1F2937",
+    "p": "#FF9FB5",
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "a": "#FF3B5C",
+    "k": "#8F5226"
+  },
+  "base": [
+    "................",
+    "................",
+    "...ooooooooooo..",
+    "..ohhhhhhhhhaao.",
+    "..ohbbbbbbbsoao.",
+    ".ohbbbbbbbbbhao.",
+    ".ohbbebbbebbbao.",
+    ".ohbbebbbebbso..",
+    ".ohbpbbbbbpbso..",
+    ".ohbbbbbbbbbso..",
+    ".obssssbbsssso..",
+    "..oooookkoooo...",
+    "......okko......",
+    "......okko......",
+    "......okko......",
+    ".......oo......."
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": ".ohbbbbbbbbbbao."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

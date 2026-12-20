@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "ring",
+  "tags": [
+    "wedding",
+    "engagement",
+    "diamond",
+    "love"
+  ],
+  "category": "celebrations",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#7CC4FA",
+    "h": "#CFE8FF",
+    "s": "#3B82F6",
+    "a": "#FFC531"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohsbbbbsso...",
+    "....oobbbsoo....",
+    ".....oobsoo.....",
+    "....oaaooaao....",
+    "...oaaaaaaaao...",
+    "..oaaaooooaaao..",
+    "..oaao....oaao..",
+    "..oaao....oaao..",
+    "..oaao....oaao..",
+    "..oaaaooooaaao..",
+    "...oaaaaaaaao...",
+    "....oaaaaaao....",
+    ".....oooooo....."
+  ]
+}

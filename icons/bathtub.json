@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bathtub",
+  "tags": [
+    "bath",
+    "bathroom",
+    "relax",
+    "spa"
+  ],
+  "category": "home",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "w": "#FFFFFF",
+    "a": "#7CC4FA",
+    "k": "#A9B4C6"
+  },
+  "base": [
+    "................",
+    "................",
+    "..ooo....o......",
+    ".okkkoo.oao.....",
+    ".okkooaoaaao....",
+    ".okkoaaaoaoao...",
+    ".okkooaoooaaaoo.",
+    "owwwwwwwwwwwwwwo",
+    "owwwwwwwwwwwwwwo",
+    "owwwwwwwwwwwwwwo",
+    "owwwwwwwwwwwwwwo",
+    ".owwwwwwwwwwwwo.",
+    "..okooooooooko..",
+    "...o........o...",
+    "................",
+    "................"
+  ]
+}

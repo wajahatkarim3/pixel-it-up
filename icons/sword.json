@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "sword",
+  "tags": [
+    "weapon",
+    "fight",
+    "knight",
+    "battle"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#E3E9F2",
+    "h": "#FFFFFF",
+    "s": "#A9B4C6",
+    "a": "#FFC531",
+    "k": "#8F5226"
+  },
+  "base": [
+    ".............oo.",
+    "............ohbo",
+    "...........ohbso",
+    "..........ohbso.",
+    ".........ohbso..",
+    "........ohbso...",
+    ".......ohbso....",
+    "....o.ohbso.....",
+    "...oaohbso......",
+    "....oabso.......",
+    "....okao........",
+    "...okooao.......",
+    "..oko..o........",
+    ".oao............",
+    "..o.............",
+    "................"
+  ]
+}

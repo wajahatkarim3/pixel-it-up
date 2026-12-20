@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "baseball",
+  "tags": [
+    "sport",
+    "mlb",
+    "ball",
+    "game"
+  ],
+  "category": "sports",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohaabbbbaabo..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbabbbbabbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbaabbaabbso.",
+    ".ohbbbbbbbbbbso.",
+    ".obbbabbbbabbso.",
+    "..obbbbbbbbbso..",
+    "...oabbbbbbao...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}
