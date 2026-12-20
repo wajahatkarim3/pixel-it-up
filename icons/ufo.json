@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "ufo",
+  "tags": [
+    "alien",
+    "space",
+    "saucer",
+    "sci-fi"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#A9B4C6",
+    "h": "#E3E9F2",
+    "s": "#7C889C",
+    "w": "#B7F5C8",
+    "a": "#FFC531",
+    "e": "#1F2937",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "......oooo......",
+    ".....owwwwo.....",
+    "....owewwewo....",
+    "...oowewwewoo...",
+    ".oohhwwwwwwhboo.",
+    "ohhbbbbbbbbbbhbo",
+    "obsabbbbbbbbasso",
+    ".oobssassasssoo.",
+    "...oooooooooo...",
+    "................",
+    "................",
+    "................",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "....owwwwwwo...."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 2900],
+        ["blink", 120]
+      ]
+    }
+  }
+}

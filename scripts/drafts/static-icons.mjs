@@ -2515,3 +2515,80 @@ save({ name: "braces", tags: ["code", "json", "curly", "object"], category: "dev
     for (const [x, y] of left) { g[y][x] = "a"; g[y][15 - x] = "k"; } return rows(g); })() });
 save({ name: "voicemail", tags: ["voice message", "audio", "recording", "tape"], category: "communication", size: 16, colors: BLUE,
   base: shade(outline(paint((x, y) => (Math.abs(Math.hypot(x - 4, y - 7.5) - 2.4) <= 0.5 || Math.abs(Math.hypot(x - 11, y - 7.5) - 2.4) <= 0.5 || (y === 10 && x >= 4 && x <= 11) ? "b" : null)))) });
+
+// ======================= batch 15: vehicles (2026-12-20) =======================
+/** wheels: dark 3x3 discs with a light hub, outlined, pasted over the body */
+const wheels = (pts, r = 1.6) => outline(paint((x, y) => { for (const [cx, cy] of pts) { const d = Math.hypot(x - cx, y - cy); if (d <= r) return d < 0.5 ? "w" : "k"; } return null; }));
+const vehicle = (body, wheelPts, extras = {}, r) => { let g = shade(outline(paint(body))); for (const [role, cells] of Object.entries(extras)) g = setCells(g, cells, role); return wheelPts.length ? over(g, wheels(wheelPts, r)) : g; };
+const carBody = (x, y) => { if (y >= 8 && y <= 11 && x >= 1 && x <= 14 && !((x === 1 || x === 14) && y === 8)) return "b"; const half = y === 4 ? [5, 9] : y === 5 ? [4, 10] : y >= 6 && y <= 7 ? [3, 11] : null; return half && x >= half[0] && x <= half[1] ? "b" : null; };
+const carWindows = cellsOf([[[5, 6], [5, 6, 7]], [[8, 9], [5, 6, 7]]]);
+const VEH = { k: "#1F2937", w: "#CFE8FF" };
+
+save({ name: "car", tags: ["auto", "drive", "vehicle", "transport"], category: "vehicles", size: 16, colors: { ...RED, ...VEH, a: "#FFC531" },
+  base: vehicle(carBody, [[4, 12], [11, 12]], { w: carWindows, a: [[14, 9]] }) });
+save({ name: "taxi", tags: ["cab", "ride", "uber", "transport"], category: "vehicles", size: 16, colors: { ...YELLOW, ...VEH, a: "#1F2937" },
+  base: vehicle((x, y) => carBody(x, y) || (y === 3 && x >= 6 && x <= 8 ? "a" : null), [[4, 12], [11, 12]], { w: carWindows, a: [[2, 9], [4, 9], [6, 9], [8, 9], [10, 9], [12, 9]] }) });
+save({ name: "police-car", tags: ["police", "cop", "emergency", "patrol"], category: "vehicles", size: 16, colors: { ...BLUE, ...VEH, a: "#FF3B5C", s: "#1D5FD1" },
+  base: vehicle((x, y) => carBody(x, y) || (y === 3 && (x === 6 || x === 8) ? "a" : null), [[4, 12], [11, 12]], { w: [...carWindows, ...cellsOf([[range(2, 13), 9]])] }) });
+
+const vanBody = (x, y) => (x >= 1 && x <= 14 && y >= 4 && y <= 11 && !(x === 14 && y === 4) ? "b" : null);
+save({ name: "ambulance", tags: ["emergency", "hospital", "medical", "rescue"], category: "vehicles", size: 16, colors: { o: "#1F2937", b: "#F4F7FB", h: "#FFFFFF", s: "#C9D2DF", ...VEH, a: "#FF3B5C" },
+  base: vehicle((x, y) => vanBody(x, y) || (y === 3 && (x === 3 || x === 4) ? "a" : null), [[4, 12], [11, 12]], { w: cellsOf([[range(11, 13), [5, 6]]]), a: cellsOf([[6, range(5, 9)], [range(4, 8), 7]]) }) });
+save({ name: "van", tags: ["delivery", "minivan", "vehicle", "transport"], category: "vehicles", size: 16, colors: { ...ORANGE, ...VEH },
+  base: vehicle(vanBody, [[4, 12], [11, 12]], { w: cellsOf([[range(2, 4), [5, 6]], [range(6, 8), [5, 6]], [range(11, 13), [5, 6]]]) }) });
+save({ name: "truck", tags: ["delivery", "shipping", "cargo", "lorry"], category: "vehicles", size: 16, colors: { ...BLUE, ...VEH, a: "#FFC531" },
+  base: vehicle((x, y) => (x >= 1 && x <= 9 && y >= 3 && y <= 11 ? "a" : x >= 10 && x <= 14 && y >= 6 && y <= 11 && !(x === 14 && y === 6) ? "b" : null), [[4, 12], [12, 12]], { w: cellsOf([[range(11, 13), [7, 8]]]) }) });
+save({ name: "fire-truck", tags: ["fire", "emergency", "rescue", "firefighter"], category: "vehicles", size: 16, colors: { ...RED, ...VEH, a: "#FFC531" },
+  base: vehicle((x, y) => (x >= 1 && x <= 14 && y >= 6 && y <= 11 && !(x === 14 && y === 6) ? "b" : x >= 11 && x <= 14 && y >= 4 && y <= 5 && !(x === 14 && y === 4) ? "b" : null), [[3, 12], [7, 12], [12, 12]],
+    { a: [[2, 5], [4, 5], [6, 5], [8, 5], [2, 4], [4, 4], [6, 4], [8, 4], [3, 4], [5, 4], [7, 4]], w: cellsOf([[[12, 13], [5, 6]]]) }) });
+save({ name: "bus", tags: ["transit", "school bus", "public transport", "commute"], category: "vehicles", size: 16, colors: { ...YELLOW, ...VEH, a: "#1F2937" },
+  base: vehicle((x, y) => (x >= 1 && x <= 14 && y >= 3 && y <= 11 ? "b" : null), [[4, 12], [11, 12]], { w: cellsOf([[[2, 3, 5, 6, 8, 9], [5, 6]], [range(11, 13), [5, 6, 7]]]), a: cellsOf([[range(1, 14), 9]]) }) });
+save({ name: "tram", tags: ["streetcar", "trolley", "transit", "city"], category: "vehicles", size: 16, colors: { ...RED, ...VEH },
+  base: vehicle((x, y) => (x >= 1 && x <= 14 && y >= 4 && y <= 11 ? "b" : null), [[4, 12], [11, 12]], { w: cellsOf([[[2, 3, 5, 6, 9, 10, 12, 13], [6, 7]]]), o: [[6, 3], [7, 2], [8, 1], [9, 1], [10, 1], [8, 2]] }, 1.4) });
+save({ name: "train", tags: ["railway", "locomotive", "steam", "travel"], category: "vehicles", size: 16, colors: { ...GREEN, ...VEH, a: "#FF3B5C" },
+  base: vehicle((x, y) => { if (x >= 2 && x <= 9 && y >= 6 && y <= 10) return "b"; if (x >= 10 && x <= 13 && y >= 3 && y <= 10) return "a"; if ((x === 3 || x === 4) && y >= 3 && y <= 5) return "a"; if (x >= 1 && x <= 13 && y === 11) return "b"; return null; },
+    [[4, 12], [8, 12], [12, 12]], { w: cellsOf([[[11, 12], [5, 6]]]) }, 1.4) });
+
+// ---------- two-wheelers and small rides ----------
+save({ name: "bike", tags: ["bicycle", "cycling", "ride", "sport"], category: "vehicles", size: 16, colors: { a: "#FF3B5C", k: "#1F2937" },
+  base: paint((x, y) => { if (Math.abs(Math.hypot(x - 3.5, y - 10.5) - 2.8) <= 0.5 || Math.abs(Math.hypot(x - 11.5, y - 10.5) - 2.8) <= 0.5) return "k";
+    if (seg(x, y, 3.5, 10.5, 7, 10.5) <= 0.5 || seg(x, y, 7, 10.5, 10, 6) <= 0.5 || seg(x, y, 10, 6, 5.5, 6) <= 0.5 || seg(x, y, 5.5, 6, 3.5, 10.5) <= 0.5 || seg(x, y, 10, 6, 11.5, 10.5) <= 0.5) return "a";
+    if ((y === 4 && (x === 4 || x === 5 || x === 6)) || (x === 10 && y === 5) || (x === 11 && y === 4) || (x === 12 && y === 4)) return "k"; return null; }) });
+save({ name: "motorcycle", tags: ["motorbike", "ride", "bike", "speed"], category: "vehicles", size: 16, colors: { ...RED, ...VEH, a: "#FFC531" },
+  base: vehicle((x, y) => (x >= 5 && x <= 10 && y >= 7 && y <= 9 ? "b" : (x >= 4 && x <= 7 && y === 6) ? "b" : null), [[3, 11], [12, 11]], { k: [[11, 6], [12, 5], [12, 4], [13, 4]], a: [[11, 7]] }, 2.3) });
+save({ name: "scooter", tags: ["kick scooter", "ride", "micro mobility"], category: "vehicles", size: 16, colors: { ...BLUE, ...VEH, a: "#A9B4C6" },
+  base: over(shade(outline(paint((x, y) => ((y === 10 || y === 11) && x >= 2 && x <= 11 ? "b" : x === 11 && y >= 3 && y <= 9 ? "a" : y === 2 && x >= 9 && x <= 13 ? "a" : null)))), wheels([[3, 13], [12, 13]], 1.3)) });
+save({ name: "skateboard", tags: ["skate", "board", "sport", "street"], category: "vehicles", size: 16, colors: { ...VIOLET, ...VEH, a: "#A9B4C6" },
+  base: over(shade(outline(paint((x, y) => ((y === 9 || y === 10) && x >= 2 && x <= 13) || ((x === 1 || x === 14) && y === 8) ? "b" : y === 11 && ((x >= 3 && x <= 5) || (x >= 10 && x <= 12)) ? "a" : null))), outline(paint((x, y) => ([[4, 13], [11, 13]].some(([cx, cy]) => Math.hypot(x - cx, y - cy) <= 1.1) ? "k" : null)))) });
+save({ name: "tractor", tags: ["farm", "agriculture", "field", "harvest"], category: "vehicles", size: 16, colors: { ...GREEN, ...VEH, a: "#FFC531" },
+  base: over(setCells(shade(outline(paint((x, y) => (x >= 6 && x <= 14 && y >= 6 && y <= 10 ? "b" : x >= 3 && x <= 8 && y >= 2 && y <= 6 ? "b" : x === 11 && y >= 3 && y <= 5 ? "k" : null)))),
+    cellsOf([[[4, 5, 6, 7], [3, 4]]]), "w"), outline(paint((x, y) => { const d1 = Math.hypot(x - 4.5, y - 10.5), d2 = Math.hypot(x - 12, y - 12.5); if (d1 <= 3.4) return d1 <= 1.1 ? "a" : "k"; if (d2 <= 1.9) return d2 < 0.6 ? "a" : "k"; return null; }))) });
+
+// ---------- air and water ----------
+save({ name: "plane", tags: ["airplane", "flight", "travel", "trip"], category: "vehicles", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => { if ((x === 7 || x === 8) && y >= 1 && y <= 14) return "b"; if (y >= 6 && y <= 8 && Math.abs(x - 7.5) <= 6.5 - (y - 6) * 1.2 + (y - 6) * 0 && y - 6 <= (7.5 - Math.abs(x - 7.5)) * 0.6 + 0.5) return "b";
+    if (y >= 12 && y <= 13 && Math.abs(x - 7.5) <= 3) return "b"; return null; }))) });
+save({ name: "helicopter", tags: ["chopper", "flight", "rescue", "air"], category: "vehicles", size: 16, colors: { ...RED, ...VEH },
+  base: setCells(setCells(shade(outline(paint((x, y) => (((x - 6.5) / 4.5) ** 2 + ((y - 8) / 3) ** 2 <= 1 ? "b" : x >= 10 && x <= 13 && y >= 7 && y <= 8 ? "b" : null)))),
+    cellsOf([[range(8, 10), [6, 7]]]), "w"), [...cellsOf([[range(1, 12), 3], [6, 4], [14, range(5, 8)], [range(3, 10), 13]]), [4, 12], [9, 12]], "k") });
+save({ name: "ship", tags: ["boat", "cruise", "cargo", "sea"], category: "vehicles", size: 16, colors: { ...RED, w: "#FFFFFF", a: "#FFC531", k: "#13233F" },
+  base: setCells(shade(outline(paint((x, y) => { if (y >= 9 && y <= 12 && x >= 1 + (y - 9) && x <= 14 - (y - 9)) return "b"; if (x >= 3 && x <= 11 && y >= 6 && y <= 8) return "w"; if ((x === 8 || x === 9) && y >= 3 && y <= 5) return "a"; return null; }))),
+    [[4, 7], [6, 7], [8, 7], [10, 7]], "k") });
+save({ name: "sailboat", tags: ["boat", "sail", "sea", "yacht"], category: "vehicles", size: 16, colors: { o: "#13233F", b: "#C77D45", h: "#E8B07D", s: "#8F5226", w: "#FFFFFF", k: "#13233F" },
+  base: setCells(shade(outline(paint((x, y) => { if (y >= 11 && y <= 13 && x >= 2 + (y - 11) && x <= 13 - (y - 11)) return "b"; if (x >= 8 && x <= 13 && y >= 2 && y <= 10 && x <= 8 + (y - 1) * 0.6) return "w";
+    if (x >= 3 && x <= 6 && y >= 5 && y <= 10 && x >= 7 - (y - 4) * 0.6) return "w"; return x === 7 && y >= 1 && y <= 10 ? "k" : null; }))), [], "k") });
+save({ name: "submarine", tags: ["sub", "underwater", "ocean", "navy"], category: "vehicles", size: 16, colors: { ...YELLOW, w: "#CFE8FF", k: "#1F2937" },
+  base: setCells(setCells(shade(outline(paint((x, y) => ((((x - 7) / 6.4) ** 2 + ((y - 9.5) / 2.8) ** 2 <= 1) || (x >= 5 && x <= 8 && y >= 5 && y <= 7) ? "b" : null)))),
+    [[7, 3], [7, 4], [8, 3], [14, 8], [15, 7], [14, 11], [15, 12], [14, 9], [14, 10]], "k"), [[3, 9], [6, 9], [9, 9]], "w") });
+
+// ---------- faced: rocket, hot-air-balloon, ufo ----------
+{ const r = outline(paint((x, y) => { if (x >= 5 && x <= 10 && y >= 4 && y <= 11) return "b"; if (y >= 1 && y <= 3 && Math.abs(x - 7.5) <= (y - 0.5) * 1.1) return "b";
+    if ((x === 3 || x === 4 || x === 11 || x === 12) && y >= 9 && y <= 12 && (x === 4 || x === 11 || y >= 10)) return "a"; return null; }));
+  faced({ name: "rocket", tags: ["launch", "startup", "space", "fast", "ship"], category: "vehicles", size: 16, colors: { o: "#1F2937", b: "#E6ECF5", h: "#FFFFFF", s: "#B9C6DE", a: "#FF3B5C", k: "#FF9F1C", e: "#1F2937", p: "#FF9FB5" },
+    base: shade(setCells(setCells(setCells(r, [[7, 13], [8, 13], [7, 14]], "k"), FACE_EYES(6, 9, 6), "e"), [[5, 8], [10, 8]], "p")) }, 3000); }
+{ const bl = outline(paint((x, y) => { if (Math.hypot(x - 7.5, y - 6) <= 5.5) return (x === 4 || x === 11) ? "a" : "b"; if (x >= 6 && x <= 9 && y >= 12 && y <= 14) return "k"; return null; }));
+  faced({ name: "hot-air-balloon", tags: ["balloon", "travel", "adventure", "flight"], category: "vehicles", size: 16, colors: { ...RED, a: "#FFC531", k: "#8F5226", e: "#2A0A12", p: "#FFC2CF" },
+    base: shade(setCells(setCells(setCells(bl, [[5, 11], [10, 11]], "o"), FACE_EYES(6, 9, 5), "e"), [[5, 7], [10, 7]], "p")) }, 3100); }
+{ const u = outline(paint((x, y) => { if (y <= 7 && Math.hypot(x - 7.5, y - 7) <= 3.4) return "w"; if (((x - 7.5) / 7) ** 2 + ((y - 8.5) / 2.3) ** 2 <= 1) return "b"; return null; }));
+  faced({ name: "ufo", tags: ["alien", "space", "saucer", "sci-fi"], category: "vehicles", size: 16, colors: { ...SILVER, w: "#B7F5C8", a: "#FFC531", e: "#1F2937", p: "#FF9FB5" },
+    base: shade(setCells(setCells(u, [[3, 9], [6, 10], [9, 10], [12, 9]], "a"), FACE_EYES(6, 9, 5), "e")) }, 2900); }

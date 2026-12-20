@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **290** (bold). Left: 237.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **313** (bold). Left: 214.
 
 | Group | Icons |
 |---|---|
@@ -103,7 +103,7 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Vehicles (23)
 
-car, bus, train, bike, plane, truck, rocket, taxi, ambulance, fire-truck, police-car, motorcycle, scooter, van, tractor, helicopter, ship, sailboat, submarine, tram, skateboard, hot-air-balloon, ufo
+**car**, **bus**, **train**, **bike**, **plane**, **truck**, **rocket**, **taxi**, **ambulance**, **fire-truck**, **police-car**, **motorcycle**, **scooter**, **van**, **tractor**, **helicopter**, **ship**, **sailboat**, **submarine**, **tram**, **skateboard**, **hot-air-balloon**, **ufo**
 
 ### Characters: jobs (20)
 

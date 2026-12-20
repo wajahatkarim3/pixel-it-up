@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "ship",
+  "tags": [
+    "boat",
+    "cruise",
+    "cargo",
+    "sea"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "w": "#FFFFFF",
+    "a": "#FFC531",
+    "k": "#13233F"
+  },
+  "base": [
+    "................",
+    "................",
+    "........oo......",
+    ".......oaao.....",
+    ".......oaao.....",
+    "...oooooaaoo....",
+    "..owwwwwwwwwo...",
+    "..owkwkwkwkwo...",
+    ".oowwwwwwwwwooo.",
+    "ohhbbbbbbbbbhhso",
+    ".obbbbbbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obssssssso...",
+    "....oooooooo....",
+    "................",
+    "................"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "train",
+  "tags": [
+    "railway",
+    "locomotive",
+    "steam",
+    "travel"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "k": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    "................",
+    "...oo.....oooo..",
+    "..oaao...oaaaao.",
+    "..oaao...oaaaao.",
+    "..oaaoooooawwao.",
+    ".ohbbhhhhhawwao.",
+    ".ohbbbbbbbaaaao.",
+    ".ohbbbbbbbaaaao.",
+    ".ohbbbbbbbaaaao.",
+    ".ohbobbbobaaoao.",
+    "ohsokosokosokoo.",
+    ".ookwkokwkokwko.",
+    "...oko.oko.oko..",
+    "....o...o...o...",
+    "................"
+  ]
+}

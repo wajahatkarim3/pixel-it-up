@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "scooter",
+  "tags": [
+    "kick scooter",
+    "ride",
+    "micro mobility"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#A9B4C6"
+  },
+  "base": [
+    "................",
+    ".........ooooo..",
+    "........oaaaaao.",
+    ".........ooaoo..",
+    "..........oao...",
+    "..........oao...",
+    "..........oao...",
+    "..........oao...",
+    "..........oao...",
+    "..oooooooooao...",
+    ".ohhhhhhhhhso...",
+    ".obosssssssso...",
+    "..okooooooooko..",
+    ".okwko....okwko.",
+    "..oko......oko..",
+    "...o........o..."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "sailboat",
+  "tags": [
+    "boat",
+    "sail",
+    "sea",
+    "yacht"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#C77D45",
+    "h": "#E8B07D",
+    "s": "#8F5226",
+    "w": "#FFFFFF",
+    "k": "#13233F"
+  },
+  "base": [
+    ".......o........",
+    "......oko.......",
+    "......okwo......",
+    "......okwwo.....",
+    "......okwwo.....",
+    "......okwwwo....",
+    ".....owkwwwwo...",
+    ".....owkwwwwo...",
+    "....owwkwwwwwo..",
+    "...owwwkwwwwwo..",
+    "..oowwwkwwwwwwo.",
+    ".ohhbbbbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obssssssso...",
+    "....oooooooo....",
+    "................"
+  ]
+}

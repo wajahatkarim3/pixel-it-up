@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "hot-air-balloon",
+  "tags": [
+    "balloon",
+    "travel",
+    "adventure",
+    "flight"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "a": "#FFC531",
+    "k": "#8F5226",
+    "e": "#2A0A12",
+    "p": "#FFC2CF"
+  },
+  "base": [
+    "......oooo......",
+    "....oohhhboo....",
+    "...oahbbbbhao...",
+    "..ohabbbbbbabo..",
+    "..ohabbbbbbaso..",
+    "..ohabebbebaso..",
+    ".ohbabebbebabso.",
+    "..ohapbbbbpaso..",
+    "..ohabbbbbbaso..",
+    "..obabbbbbbaso..",
+    "...oasbbbbsao...",
+    "....oohbbsoo....",
+    ".....okkkko.....",
+    ".....okkkko.....",
+    ".....okkkko.....",
+    "......oooo......"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "5": "..ohabbbbbbaso.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3100],
+        ["blink", 120]
+      ]
+    }
+  }
+}

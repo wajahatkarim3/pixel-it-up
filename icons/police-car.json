@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "police-car",
+  "tags": [
+    "police",
+    "cop",
+    "emergency",
+    "patrol"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    "................",
+    "......o.o.......",
+    ".....oaoao......",
+    "....ohbhbbo.....",
+    "...ohwwbwwbo....",
+    "..ohbwwbwwbbo...",
+    "..ohbwwbwwbsoo..",
+    ".ohbbbbbbbbbhbo.",
+    "ohwwwwwwwwwwwwbo",
+    "ohbooobbbbooobso",
+    "obokkkossokkkoso",
+    ".ookwkooookwkoo.",
+    "..okkko..okkko..",
+    "...ooo....ooo...",
+    "................"
+  ]
+}

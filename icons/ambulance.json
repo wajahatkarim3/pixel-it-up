@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "ambulance",
+  "tags": [
+    "emergency",
+    "hospital",
+    "medical",
+    "rescue"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#F4F7FB",
+    "h": "#FFFFFF",
+    "s": "#C9D2DF",
+    "k": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#FF3B5C"
+  },
+  "base": [
+    "................",
+    "................",
+    "...oo...........",
+    ".ooaaooooooooo..",
+    "ohhbbhhhhhhhhbo.",
+    "ohbbbbabbbbwwwbo",
+    "ohbbbbabbbbwwwso",
+    "ohbbaaaaabbbbbso",
+    "ohbbbbabbbbbbbso",
+    "ohbbbbabbbbbbbso",
+    "ohbooobbbbooobso",
+    "obokkkossokkkoso",
+    ".ookwkooookwkoo.",
+    "..okkko..okkko..",
+    "...ooo....ooo...",
+    "................"
+  ]
+}

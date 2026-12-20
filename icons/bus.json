@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bus",
+  "tags": [
+    "transit",
+    "school bus",
+    "public transport",
+    "commute"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FFC531",
+    "h": "#FFF0A8",
+    "s": "#E09A00",
+    "e": "#3A2200",
+    "p": "#FF9A7A",
+    "k": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#1F2937"
+  },
+  "base": [
+    "................",
+    "................",
+    ".oooooooooooooo.",
+    "ohhhhhhhhhhhhhbo",
+    "ohbbbbbbbbbbbbso",
+    "ohwwbwwbwwbwwwso",
+    "ohwwbwwbwwbwwwso",
+    "ohbbbbbbbbbwwwso",
+    "ohbbbbbbbbbbbbso",
+    "oaaaaaaaaaaaaaao",
+    "ohbooobbbbooobso",
+    "obokkkossokkkoso",
+    ".ookwkooookwkoo.",
+    "..okkko..okkko..",
+    "...ooo....ooo...",
+    "................"
+  ]
+}

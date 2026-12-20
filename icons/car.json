@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "car",
+  "tags": [
+    "auto",
+    "drive",
+    "vehicle",
+    "transport"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "k": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#FFC531"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".....ooooo......",
+    "....ohhhhbo.....",
+    "...ohwwbwwbo....",
+    "..ohbwwbwwbbo...",
+    "..ohbwwbwwbsoo..",
+    ".ohbbbbbbbbbhbo.",
+    "ohbbbbbbbbbbbbao",
+    "ohbooobbbbooobso",
+    "obokkkossokkkoso",
+    ".ookwkooookwkoo.",
+    "..okkko..okkko..",
+    "...ooo....ooo...",
+    "................"
+  ]
+}

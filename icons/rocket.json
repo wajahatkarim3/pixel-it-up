@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "rocket",
+  "tags": [
+    "launch",
+    "startup",
+    "space",
+    "fast",
+    "ship"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#1F2937",
+    "b": "#E6ECF5",
+    "h": "#FFFFFF",
+    "s": "#B9C6DE",
+    "a": "#FF3B5C",
+    "k": "#FF9F1C",
+    "e": "#1F2937",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    ".......oo.......",
+    "......ohbo......",
+    ".....ohbbbo.....",
+    "....ohbbbbbo....",
+    "....ohbbbbso....",
+    "....ohbbbbso....",
+    "....ohebbeso....",
+    "....ohebbeso....",
+    "....opbbbbpo....",
+    "...oabbbbbbao...",
+    "..oaabbbbbbaao..",
+    "..oaassssssaao..",
+    "..oaaooooooaao..",
+    "...oo..kk..oo...",
+    ".......k........",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "6": "....ohhbbbso...."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3000],
+        ["blink", 120]
+      ]
+    }
+  }
+}

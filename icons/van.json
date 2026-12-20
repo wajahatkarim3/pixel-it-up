@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "van",
+  "tags": [
+    "delivery",
+    "minivan",
+    "vehicle",
+    "transport"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#4A2A00",
+    "b": "#FF9F1C",
+    "h": "#FFD59A",
+    "s": "#E07B00",
+    "k": "#1F2937",
+    "w": "#CFE8FF"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".ooooooooooooo..",
+    "ohhhhhhhhhhhhbo.",
+    "ohwwwbwwwbbwwwbo",
+    "ohwwwbwwwbbwwwso",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "ohbbbbbbbbbbbbso",
+    "ohbooobbbbooobso",
+    "obokkkossokkkoso",
+    ".ookwkooookwkoo.",
+    "..okkko..okkko..",
+    "...ooo....ooo...",
+    "................"
+  ]
+}

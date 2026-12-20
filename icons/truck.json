@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "truck",
+  "tags": [
+    "delivery",
+    "shipping",
+    "cargo",
+    "lorry"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#FFC531"
+  },
+  "base": [
+    "................",
+    "................",
+    ".ooooooooo......",
+    "oaaaaaaaaao.....",
+    "oaaaaaaaaao.....",
+    "oaaaaaaaaaoooo..",
+    "oaaaaaaaaahhhbo.",
+    "oaaaaaaaaabwwwbo",
+    "oaaaaaaaaabwwwso",
+    "oaaaaaaaaabbbbso",
+    "oaaoooaaaaboooso",
+    "oaokkkoaaaokkkoo",
+    ".ookwkoooookwko.",
+    "..okkko...okkko.",
+    "...ooo.....ooo..",
+    "................"
+  ]
+}

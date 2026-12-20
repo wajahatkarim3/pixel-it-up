@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "helicopter",
+  "tags": [
+    "chopper",
+    "flight",
+    "rescue",
+    "air"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "k": "#1F2937",
+    "w": "#CFE8FF"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    ".kkkkkkkkkkkk...",
+    "......k.........",
+    "....oooooo....k.",
+    "...ohhhhwwwoook.",
+    "..ohbbbbwwwhhbk.",
+    ".ohbbbbbbbbsssk.",
+    "..obbbbbbbsooo..",
+    "...obssssso.....",
+    "....oooooo......",
+    "....k....k......",
+    "...kkkkkkkk.....",
+    "................",
+    "................"
+  ]
+}

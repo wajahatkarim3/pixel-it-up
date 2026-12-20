@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "skateboard",
+  "tags": [
+    "skate",
+    "board",
+    "sport",
+    "street"
+  ],
+  "category": "vehicles",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5",
+    "k": "#1F2937",
+    "w": "#CFE8FF",
+    "a": "#A9B4C6"
+  },
+  "base": [
+    "................",
+    "................",
+    "................",
+    "................",
+    "................",
+    "................",
+    "................",
+    ".o............o.",
+    "oboooooooooooobo",
+    ".ohhhhhhhhhhhbo.",
+    ".obbbbssssbbbso.",
+    "..oaoaooooaoao..",
+    "...oko....oko...",
+    "..okkko..okkko..",
+    "...oko....oko...",
+    "....o......o...."
+  ]
+}
