@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "check-circle",
+  "tags": [
+    "done",
+    "success",
+    "complete",
+    "verified"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohbbbbbbbbbo..",
+    ".ohbbbbbbbkkbbo.",
+    ".ohbbbbbbkkbbso.",
+    ".ohbkbbbkkbbbso.",
+    ".ohbkkbkkbbbbso.",
+    ".ohbbkkkbbbbbso.",
+    ".obbbbkbbbbbbso.",
+    "..obbbbbbbbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

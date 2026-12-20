@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "bar-chart",
+  "tags": [
+    "chart",
+    "stats",
+    "analytics",
+    "graph"
+  ],
+  "category": "charts",
+  "size": 16,
+  "colors": {
+    "o": "#0F3A2E",
+    "b": "#34D399",
+    "h": "#A7F3D0",
+    "s": "#10B981"
+  },
+  "base": [
+    "................",
+    "............oo..",
+    "...........ohbo.",
+    "...........ohso.",
+    ".......oo..ohso.",
+    "......ohbo.ohso.",
+    "......ohso.ohso.",
+    "......ohso.ohso.",
+    "..oo..ohso.ohso.",
+    ".ohbo.ohso.ohso.",
+    ".ohso.ohso.ohso.",
+    ".ohso.ohso.ohso.",
+    ".ohso.ohso.ohso.",
+    ".obso.obso.obso.",
+    "..oo...oo...oo..",
+    "................"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "info",
+  "tags": [
+    "information",
+    "about",
+    "details",
+    "help"
+  ],
+  "category": "status",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbkkbbbo...",
+    "..ohbbbkkbbbbo..",
+    ".ohbbbbbbbbbbbo.",
+    ".ohbbbkkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".obbbbbkkbbbbso.",
+    "..obbbkkkkbbso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

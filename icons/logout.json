@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "logout",
+  "tags": [
+    "sign out",
+    "exit",
+    "log out",
+    "leave"
+  ],
+  "category": "arrows",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45"
+  },
+  "base": [
+    "................",
+    "..ooo...........",
+    ".ohbso..........",
+    ".oboo...........",
+    ".obo.......o....",
+    ".obo......oho...",
+    ".obo.oooooohbo..",
+    ".oboohhhhhhbbbo.",
+    ".oboobsssssbbso.",
+    ".obo.oooooohso..",
+    ".obo......oso...",
+    ".obo.......o....",
+    ".oboo...........",
+    ".obbso..........",
+    "..ooo...........",
+    "................"
+  ]
+}

@@ -1,6 +1,6 @@
 # Icon list
 
-**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **114** (bold). Left: 413.
+**Target: 527 icons** (launch headline "500+"), all before launch (decided 2026-12-20). Done: **134** (bold). Left: 393.
 
 | Group | Icons |
 |---|---|
@@ -25,11 +25,11 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Actions (29)
 
-**plus**, **minus**, **close**, **check**, **plus-circle**, minus-circle, check-circle, close-circle, **edit**, **trash**, **copy**, **scissors**, save, **search**, **zoom-in**, **zoom-out**, **filter**, **share**, **download**, **upload**, **cloud-download**, **cloud-upload**, **link**, **print**, **refresh**, **eye**, **eye-off**, **bookmark**, recycle
+**plus**, **minus**, **close**, **check**, **plus-circle**, minus-circle, **check-circle**, **close-circle**, **edit**, **trash**, **copy**, **scissors**, **save**, **search**, **zoom-in**, **zoom-out**, **filter**, **share**, **download**, **upload**, **cloud-download**, **cloud-upload**, **link**, **print**, **refresh**, **eye**, **eye-off**, **bookmark**, recycle
 
 ### Arrows (27)
 
-**arrow-up**, **arrow-down**, **arrow-left**, **arrow-right**, **chevron-up**, **chevron-down**, **chevron-left**, **chevron-right**, arrow-up-left, arrow-up-right, arrow-down-left, arrow-down-right, arrow-up-circle, arrow-down-circle, arrow-left-circle, arrow-right-circle, external-link, login, logout, undo, redo, forward, **repeat**, shuffle, sort, **maximize**, minimize
+**arrow-up**, **arrow-down**, **arrow-left**, **arrow-right**, **chevron-up**, **chevron-down**, **chevron-left**, **chevron-right**, arrow-up-left, arrow-up-right, arrow-down-left, arrow-down-right, arrow-up-circle, arrow-down-circle, arrow-left-circle, arrow-right-circle, **external-link**, **login**, **logout**, undo, redo, forward, **repeat**, shuffle, sort, **maximize**, minimize
 
 ### Media (27)
 
@@ -37,15 +37,15 @@ Icon names from 10 popular sets (Feather 287, Heroicons 324, Pixelarticons 704, 
 
 ### Interface (21)
 
-**home**, **settings**, **menu**, **more-horizontal**, more-vertical, grid, list, list-ordered, sidebar, layout, table, **sliders**, toggle, **checkbox**, picture-in-picture, **loader**, slash, asterisk, infinity, copyright, question-mark
+**home**, **settings**, **menu**, **more-horizontal**, **more-vertical**, **grid**, **list**, list-ordered, sidebar, layout, table, **sliders**, toggle, **checkbox**, picture-in-picture, **loader**, slash, asterisk, infinity, copyright, question-mark
 
 ### Devices (20)
 
-smartphone, **tablet**, laptop, monitor, keyboard, mouse, **cpu**, hard-drive, server, **database**, **wifi**, wifi-off, bluetooth, **battery**, battery-low, battery-charging, plug, power, usb, watch
+**smartphone**, **tablet**, laptop, monitor, keyboard, mouse, **cpu**, hard-drive, server, **database**, **wifi**, wifi-off, bluetooth, **battery**, battery-low, battery-charging, plug, **power**, usb, watch
 
 ### Commerce (18)
 
-**cart**, **bag**, handbag, **credit-card**, **wallet**, **dollar**, coin, money, bank, receipt, store, **gift**, **tag**, ticket, barcode, **qr-code**, **box**, **briefcase**
+**cart**, **bag**, handbag, **credit-card**, **wallet**, **dollar**, coin, money, bank, **receipt**, store, **gift**, **tag**, ticket, barcode, **qr-code**, **box**, **briefcase**
 
 ### Weather & nature (19)
 
@@ -53,15 +53,15 @@ smartphone, **tablet**, laptop, monitor, keyboard, mouse, **cpu**, hard-drive, s
 
 ### Status & feedback (16)
 
-**bell**, **bell-off**, info, warning, **help**, **flag**, **heart**, **star**, star-half, **thumbs-up**, **thumbs-down**, smile, award, **trophy**, crown, sparkles
+**bell**, **bell-off**, **info**, **warning**, **help**, **flag**, **heart**, **star**, star-half, **thumbs-up**, **thumbs-down**, smile, award, **trophy**, crown, sparkles
 
 ### Files (14)
 
-**file**, **file-text**, files, **folder**, folder-open, folder-plus, folder-minus, **archive**, clipboard, **paperclip**, book, book-open, note, presentation
+**file**, **file-text**, files, **folder**, folder-open, folder-plus, folder-minus, **archive**, **clipboard**, **paperclip**, book, book-open, note, presentation
 
 ### Design & text (12)
 
-brush, palette, **crop**, layers, eraser, text, bold, italic, underline, align-left, align-center, align-right
+brush, palette, **crop**, **layers**, eraser, text, bold, italic, underline, align-left, align-center, align-right
 
 ### Fun & objects (12)
 
@@ -69,7 +69,7 @@ brush, palette, **crop**, layers, eraser, text, bold, italic, underline, align-l
 
 ### Communication (11)
 
-**mail**, mail-open, **chat**, **send**, **phone**, **at**, inbox, **rss**, megaphone, contacts, news
+**mail**, mail-open, **chat**, **send**, **phone**, **at**, **inbox**, **rss**, megaphone, contacts, news
 
 ### Maps & places (10)
 
@@ -81,7 +81,7 @@ brush, palette, **crop**, layers, eraser, text, bold, italic, underline, align-l
 
 ### Charts & math (8)
 
-bar-chart, pie-chart, trending-up, activity, target, **calculator**, percent, divide
+**bar-chart**, pie-chart, **trending-up**, activity, target, **calculator**, percent, divide
 
 ### Time (6)
 
@@ -89,7 +89,7 @@ bar-chart, pie-chart, trending-up, activity, target, **calculator**, percent, di
 
 ### Security (6)
 
-**lock**, unlock, **key**, **shield**, shield-check, fingerprint
+**lock**, **unlock**, **key**, **shield**, shield-check, fingerprint
 
 ### People (5)
 

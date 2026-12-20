@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "list",
+  "tags": [
+    "bullets",
+    "items",
+    "todo",
+    "menu"
+  ],
+  "category": "interface",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5",
+    "a": "#FF9F1C"
+  },
+  "base": [
+    "................",
+    ".oo...ooooooooo.",
+    "oaao.ohhhhhhhhbo",
+    "oaao.obsssssssso",
+    ".oo...ooooooooo.",
+    "................",
+    ".oo...ooooooooo.",
+    "oaao.ohhhhhhhhbo",
+    "oaao.obsssssssso",
+    ".oo...ooooooooo.",
+    "................",
+    ".oo...ooooooooo.",
+    "oaao.ohhhhhhhhbo",
+    "oaao.obsssssssso",
+    ".oo...ooooooooo.",
+    "................"
+  ]
+}

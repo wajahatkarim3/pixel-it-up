@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "clipboard",
+  "tags": [
+    "paste",
+    "notes",
+    "checklist",
+    "board"
+  ],
+  "category": "files",
+  "size": 16,
+  "colors": {
+    "o": "#2E1608",
+    "a": "#C77D45",
+    "k": "#A9B4C6",
+    "w": "#FFFFFF",
+    "e": "#1E2A44",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    "......oooo......",
+    "...ooookkoooo...",
+    "..oaaokkkkoaao..",
+    "..oaaooooooaao..",
+    "..oawwwwwwwwao..",
+    "..oawwwwwwwwao..",
+    "..oawwewwewwao..",
+    "..oawwewwewwao..",
+    "..oawpwwwwpwao..",
+    "..oawwwwwwwwao..",
+    "..oawwwwwwwwao..",
+    "..oawwwwwwwwao..",
+    "..oaaaaaaaaaao..",
+    "..oooooooooooo..",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "7": "..oawwwwwwwwao.."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

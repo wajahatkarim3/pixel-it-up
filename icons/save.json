@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "save",
+  "tags": [
+    "floppy",
+    "disk",
+    "store",
+    "keep"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1",
+    "a": "#A9B4C6",
+    "k": "#13233F",
+    "w": "#FFFFFF",
+    "e": "#13233F",
+    "p": "#FF9FB5"
+  },
+  "base": [
+    "................",
+    ".ooooooooooooo..",
+    ".ohhaaaaaahhhbo.",
+    ".ohbaaaakabbbso.",
+    ".ohbaaaakabbbso.",
+    ".ohbaaaaaabbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohbbbbbbbbbbso.",
+    ".ohwwwwwwwwwwso.",
+    ".ohwwewwwwewwso.",
+    ".ohwwewwwwewwso.",
+    ".ohwpwwwwwwpwso.",
+    ".ohwwwwwwwwwwso.",
+    ".obwwwwwwwwwwso.",
+    ".oooooooooooooo.",
+    "................"
+  ],
+  "frames": {
+    "blink": {
+      "rows": {
+        "9": ".ohwwwwwwwwwwso."
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "seq": [
+        ["base", 3300],
+        ["blink", 120]
+      ]
+    }
+  }
+}

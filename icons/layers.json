@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "layers",
+  "tags": [
+    "stack",
+    "levels",
+    "design",
+    "depth"
+  ],
+  "category": "design",
+  "size": 16,
+  "colors": {
+    "o": "#2B1F52",
+    "b": "#8C73F0",
+    "h": "#C9B8FF",
+    "s": "#6A4FD8",
+    "e": "#2B1F52",
+    "p": "#FF9FB5",
+    "a": "#6A4FD8",
+    "k": "#4B35A8"
+  },
+  "base": [
+    "................",
+    ".......oo.......",
+    ".....oohboo.....",
+    "...oohhbbhboo...",
+    ".oohbbbbbbbbsoo.",
+    "...oobsbbssoo...",
+    ".....oobsoo.....",
+    ".......oo.......",
+    ".aa..........aa.",
+    "...aa......aa...",
+    ".....aa..aa.....",
+    ".kk....aa....kk.",
+    "...kk......kk...",
+    ".....kk..kk.....",
+    ".......kk.......",
+    "................"
+  ]
+}

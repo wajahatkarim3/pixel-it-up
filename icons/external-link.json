@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "external-link",
+  "tags": [
+    "open",
+    "new tab",
+    "link out",
+    "launch"
+  ],
+  "category": "arrows",
+  "size": 16,
+  "colors": {
+    "o": "#13233F",
+    "b": "#3B82F6",
+    "h": "#9CC3FF",
+    "s": "#1D5FD1"
+  },
+  "base": [
+    "................",
+    "..........oooo..",
+    ".........ohbhbo.",
+    "..ooooo...oobso.",
+    ".ohbbbso..obobo.",
+    ".oboooo..obooso.",
+    ".obo....obo..o..",
+    ".obo...obo......",
+    ".obo..obo..o....",
+    ".obo...o..oho...",
+    ".obo......obo...",
+    ".obo......obo...",
+    ".oboooooooobo...",
+    ".obbbbbbbbbso...",
+    "..oooooooooo....",
+    "................"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "close-circle",
+  "tags": [
+    "cancel",
+    "error",
+    "remove",
+    "x"
+  ],
+  "category": "actions",
+  "size": 16,
+  "colors": {
+    "o": "#5A0F1E",
+    "b": "#FF3B5C",
+    "h": "#FFB3C1",
+    "s": "#D61F45",
+    "k": "#FFFFFF"
+  },
+  "base": [
+    "................",
+    ".....oooooo.....",
+    "....ohhhhhbo....",
+    "...ohbbbbbbbo...",
+    "..ohkbbbbbbkbo..",
+    ".ohbbkbbbbkbbbo.",
+    ".ohbbbkbbkbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbbkkbbbbso.",
+    ".ohbbbkbbkbbbso.",
+    ".obbbkbbbbkbbso.",
+    "..obkbbbbbbkso..",
+    "...obbbbbbbso...",
+    "....obssssso....",
+    ".....oooooo.....",
+    "................"
+  ]
+}

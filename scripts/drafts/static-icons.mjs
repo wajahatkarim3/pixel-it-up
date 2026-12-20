@@ -1305,3 +1305,185 @@ save({ name: "wrench", tags: ["tool", "fix", "settings", "repair"], category: "o
 // ---------- minus ----------
 save({ name: "minus", tags: ["remove", "subtract", "less", "collapse"], category: "actions", size: 16, colors: BLUE,
   base: shade(outline(paint((x, y) => (x >= 2 && x <= 13 && y >= 6 && y <= 9 ? "b" : null)))) });
+
+// ======================= batch 6 (2026-12-20) =======================
+const disc = (colors, marks) => save({ ...marks, size: 16, colors: { ...colors, k: "#FFFFFF" },
+  base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), marks.cells, "k") });
+const CHECK2 = [[4, 7], [5, 8], [6, 9], [7, 8], [8, 7], [9, 6], [10, 5], [4, 8], [5, 9], [6, 10], [7, 9], [8, 8], [9, 7], [10, 6], [11, 5]];
+
+// ---------- info / check-circle / close-circle: discs with a white mark ----------
+{ const { cells: _, ...rest } = {};
+  save({ name: "info", tags: ["information", "about", "details", "help"], category: "status", size: 16, colors: { ...BLUE, k: "#FFFFFF" },
+    base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), cellsOf([[[7, 8], [3, 4]], [[7, 8], range(6, 11)], [6, 6], [[6, 9], 11]]), "k") });
+  save({ name: "check-circle", tags: ["done", "success", "complete", "verified"], category: "actions", size: 16, colors: { ...GREEN, k: "#FFFFFF" },
+    base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), CHECK2, "k") });
+  save({ name: "close-circle", tags: ["cancel", "error", "remove", "x"], category: "actions", size: 16, colors: { ...RED, k: "#FFFFFF" },
+    base: setCells(shade(outline(paint((x, y) => (Math.hypot(x - 7.5, y - 7.5) <= 6.3 ? "b" : null)))), range(4, 11).flatMap((i) => [[i, i], [i, 15 - i]]), "k") }); }
+
+// ---------- warning ----------
+save({ name: "warning", tags: ["alert", "caution", "danger", "error"], category: "status", size: 16, colors: { ...YELLOW, k: "#3A2200" },
+  base: setCells(shade(outline(paint((x, y) => (y >= 2 && y <= 13 && Math.abs(x - 7.5) <= (y - 1) * 0.6 ? "b" : null)))), cellsOf([[[7, 8], range(5, 9)], [[7, 8], [11, 12]]]), "k") });
+
+// ---------- external-link ----------
+save({ name: "external-link", tags: ["open", "new tab", "link out", "launch"], category: "arrows", size: 16, colors: BLUE,
+  base: shade(outline(stroke(cellsOf([[range(2, 6), 4], [2, range(4, 13)], [range(2, 11), 13], [11, range(9, 13)], [range(10, 13), 2], [13, range(2, 5)]])
+    .concat([[7, 8], [8, 7], [9, 6], [10, 5], [11, 4], [12, 3]])))) });
+
+// ---------- more-vertical ----------
+save({ name: "more-vertical", tags: ["ellipsis", "options", "dots", "kebab"], category: "interface", size: 16, colors: VIOLET,
+  base: shade(rot90(readIcon("more-horizontal").base.map((r) => r.replace(/[hs]/g, "b")))) });
+
+// ---------- login / logout ----------
+{ const arrowAt = (x0) => cellsOf([[range(x0, x0 + 5), [7, 8]], [x0 + 6, range(5, 10)], [x0 + 7, range(6, 9)], [x0 + 8, [7, 8]]]);
+  save({ name: "login", tags: ["sign in", "enter", "log in", "account"], category: "arrows", size: 16, colors: GREEN,
+    base: shade(outline(stroke([...arrowAt(1), ...cellsOf([[range(11, 13), 2], [13, range(2, 13)], [range(11, 13), 13]])]))) });
+  save({ name: "logout", tags: ["sign out", "exit", "log out", "leave"], category: "arrows", size: 16, colors: RED,
+    base: shade(outline(stroke([...arrowAt(5), ...cellsOf([[range(2, 4), 2], [2, range(2, 13)], [range(2, 4), 13]])]))) }); }
+
+// ---------- unlock (face): the lock with its shackle lifted and the right leg free ----------
+{ const lock = readIcon("lock");
+  const top = ["................", ".....oooooo.....", "....oaaaaaao....", "...oaaooooaao...", "...oao....oao...", "...oao....ooo...", "...oao.........."];
+  const base = [...top.slice(1), ...lock.base.slice(6)];
+  faced({ name: "unlock", tags: ["open", "unlocked", "access", "unsecure"], category: "security", size: 16, colors: lock.colors, base: [top[0], ...base.slice(0, 15)] }, 2900); }
+
+// ---------- power: 2px strokes, no outline ----------
+save({ name: "power", tags: ["on off", "shutdown", "switch", "start"], category: "devices", size: 16, colors: { a: "#FF3B5C", k: "#B91C3C" },
+  base: paint((x, y) => { const d = Math.hypot(x - 7.5, y - 8); const ring = d >= 4.6 && d <= 6.3 && !(y < 7 && Math.abs(x - 7.5) <= 2.6); const bar = (x === 7 || x === 8) && y >= 1 && y <= 8;
+    if (!ring && !bar) return null; return ring && x + y > 16 ? "k" : bar && x === 8 ? "k" : "a"; }) });
+
+// ---------- smartphone (face on the screen) ----------
+faced({ name: "smartphone", tags: ["phone", "mobile", "device", "iphone", "android"], category: "devices", size: 16,
+  colors: { o: "#1F2937", b: "#5B6B82", h: "#8796AD", s: "#3F4A5C", w: "#CFE8FF", k: "#1F2937", e: "#1F2937", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    "...oooooooooo...",
+    "...obbbbbbbbo...",
+    "...obbbkkbbbo...",
+    "...obwwwwwwbo...",
+    "...obwwwwwwbo...",
+    "...obwewwewbo...",
+    "...obwewwewbo...",
+    "...obpwwwwpbo...",
+    "...obwwwwwwbo...",
+    "...obwwwwwwbo...",
+    "...obwwwwwwbo...",
+    "...obbbbbbbbo...",
+    "...obbbkkbbbo...",
+    "...oooooooooo...",
+    "................",
+  ]) }, 3200);
+
+// ---------- clipboard (face on the paper) ----------
+faced({ name: "clipboard", tags: ["paste", "notes", "checklist", "board"], category: "files", size: 16,
+  colors: { o: "#2E1608", a: "#C77D45", k: "#A9B4C6", w: "#FFFFFF", e: "#1E2A44", p: "#FF9FB5" },
+  base: [
+    "................",
+    "......oooo......",
+    "...ooookkoooo...",
+    "..oaaokkkkoaao..",
+    "..oaaooooooaao..",
+    "..oawwwwwwwwao..",
+    "..oawwwwwwwwao..",
+    "..oawwewwewwao..",
+    "..oawwewwewwao..",
+    "..oawpwwwwpwao..",
+    "..oawwwwwwwwao..",
+    "..oawwwwwwwwao..",
+    "..oawwwwwwwwao..",
+    "..oaaaaaaaaaao..",
+    "..oooooooooooo..",
+    "................",
+  ] }, 3300);
+
+// ---------- inbox (face on the tray front) ----------
+faced({ name: "inbox", tags: ["mail", "messages", "tray", "received"], category: "communication", size: 16,
+  colors: { ...BLUE, w: "#E6F4FF", e: "#0B1730", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    "................",
+    "...oooooooooo...",
+    "...owwwwwwwwo...",
+    "..owwwwwwwwwwo..",
+    "..owwwwwwwwwwo..",
+    ".owwwwwwwwwwwwo.",
+    ".ooooowwwwooooo.",
+    ".obbbboooobbbbo.",
+    ".obbbebbbbebbbo.",
+    ".obbbebbbbebbbo.",
+    ".obbpbbbbbbpbbo.",
+    ".oooooooooooooo.",
+    "................",
+    "................",
+    "................",
+  ]) }, 3100);
+
+// ---------- save (floppy, face on the label) ----------
+faced({ name: "save", tags: ["floppy", "disk", "store", "keep"], category: "actions", size: 16,
+  colors: { ...BLUE, a: "#A9B4C6", k: "#13233F", w: "#FFFFFF", e: "#13233F", p: "#FF9FB5" },
+  base: shade([
+    "................",
+    ".ooooooooooooo..",
+    ".obbaaaaaabbbbo.",
+    ".obbaaaakabbbbo.",
+    ".obbaaaakabbbbo.",
+    ".obbaaaaaabbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obbbbbbbbbbbbo.",
+    ".obwwwwwwwwwwbo.",
+    ".obwwewwwwewwbo.",
+    ".obwwewwwwewwbo.",
+    ".obwpwwwwwwpwbo.",
+    ".obwwwwwwwwwwbo.",
+    ".obwwwwwwwwwwbo.",
+    ".oooooooooooooo.",
+    "................",
+  ]) }, 3300);
+
+// ---------- list ----------
+save({ name: "list", tags: ["bullets", "items", "todo", "menu"], category: "interface", size: 16, colors: { ...VIOLET, a: "#FF9F1C" },
+  base: shade(outline(paint((x, y) => { const row = [2, 3, 7, 8, 12, 13].includes(y); if (!row) return null; if (x >= 1 && x <= 2) return "a"; if (x >= 6 && x <= 14) return "b"; return null; }))) });
+
+// ---------- grid ----------
+save({ name: "grid", tags: ["layout", "apps", "tiles", "dashboard"], category: "interface", size: 16, colors: BLUE,
+  base: shade(outline(paint((x, y) => (((x >= 2 && x <= 5) || (x >= 10 && x <= 13)) && ((y >= 2 && y <= 5) || (y >= 10 && y <= 13)) ? "b" : null)))) });
+
+// ---------- layers: one 2:1 plane on top, two chevron edges below (stacked full planes read as a pine cone) ----------
+{ const plane = (cy, role) => { const g = blank(); for (let k = -3; k <= 3; k++) { const y = cy + k, a = 1 + 2 * Math.abs(k), z = 14 - 2 * Math.abs(k);
+      for (let x = a; x <= z; x++) g[y][x] = x <= a + 1 || x >= z - 1 ? "o" : role; } return rows(g); };
+  const chevron = (y0) => range(0, 3).flatMap((k) => [[1 + 2 * k, y0 + k], [2 + 2 * k, y0 + k], [13 - 2 * k, y0 + k], [14 - 2 * k, y0 + k]]);
+  const top = plane(4, "b");
+  const lines = setCells(setCells(rows(blank()), chevron(8), "a"), chevron(11), "k");
+  save({ name: "layers", tags: ["stack", "levels", "design", "depth"], category: "design", size: 16, colors: { ...VIOLET, a: "#6A4FD8", k: "#4B35A8" },
+    base: shade(over(lines, top)) }); }
+
+// ---------- bar-chart ----------
+save({ name: "bar-chart", tags: ["chart", "stats", "analytics", "graph"], category: "charts", size: 16, colors: GREEN,
+  base: shade(outline(paint((x, y) => (((x === 2 || x === 3) && y >= 9 && y <= 13) || ((x === 7 || x === 8) && y >= 5 && y <= 13) || ((x === 12 || x === 13) && y >= 2 && y <= 13) ? "b" : null)))) });
+
+// ---------- trending-up: zigzag with a solid triangular head ----------
+save({ name: "trending-up", tags: ["growth", "increase", "chart", "stocks"], category: "charts", size: 16, colors: GREEN,
+  base: shade(outline(over(paint((x, y) => (seg(x, y, 1, 12, 5, 8) <= 0.6 || seg(x, y, 5, 8, 8, 11) <= 0.6 || seg(x, y, 8, 11, 11.5, 6.5) <= 0.6 ? "b" : null)),
+    stroke(cellsOf([[range(9, 13), 3], [range(10, 13), 4], [range(11, 13), 5], [[12, 13], 6], [13, 7]]))))) });
+
+// ---------- receipt: no face (a white sheet with a zigzag edge and a face reads as a ghost) ----------
+save({ name: "receipt", tags: ["bill", "invoice", "purchase", "order"], category: "commerce", size: 16,
+  colors: { o: "#1E2A44", w: "#FFFFFF", k: "#7C889C", a: "#34D399" },
+  base: [
+    "................",
+    "...oooooooooo...",
+    "...owwwwwwwwo...",
+    "...owkkkkkwwo...",
+    "...owwwwwwwwo...",
+    "...owkkkwkkwo...",
+    "...owwwwwwwwo...",
+    "...owkkkkwkwo...",
+    "...owwwwwwwwo...",
+    "...owkkwkkkwo...",
+    "...owwwwwwwwo...",
+    "...owaaaaaawo...",
+    "...owwwwwwwwo...",
+    "...oowwoowwoo...",
+    ".....oo..oo.....",
+    "................",
+  ] });
+

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/icon.schema.json",
+  "name": "receipt",
+  "tags": [
+    "bill",
+    "invoice",
+    "purchase",
+    "order"
+  ],
+  "category": "commerce",
+  "size": 16,
+  "colors": {
+    "o": "#1E2A44",
+    "w": "#FFFFFF",
+    "k": "#7C889C",
+    "a": "#34D399"
+  },
+  "base": [
+    "................",
+    "...oooooooooo...",
+    "...owwwwwwwwo...",
+    "...owkkkkkwwo...",
+    "...owwwwwwwwo...",
+    "...owkkkwkkwo...",
+    "...owwwwwwwwo...",
+    "...owkkkkwkwo...",
+    "...owwwwwwwwo...",
+    "...owkkwkkkwo...",
+    "...owwwwwwwwo...",
+    "...owaaaaaawo...",
+    "...owwwwwwwwo...",
+    "...oowwoowwoo...",
+    ".....oo..oo.....",
+    "................"
+  ]
+}
