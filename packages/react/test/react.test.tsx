@@ -125,5 +125,5 @@ describe("static render of animated icons", () => {
       checked++;
     }
     expect(checked).toBeGreaterThan(400);
-  });
+  }, 60_000); // renders 427 icons x 4 looks: ~2 s locally, ~8 s on a CI runner
 });
