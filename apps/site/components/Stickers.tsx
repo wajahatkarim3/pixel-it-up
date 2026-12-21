@@ -21,6 +21,20 @@ const SPOTS = [
   { x: 68, y: 84, size: 72 },
   { x: 29, y: 86, size: 72 },
 ];
+/**
+ * Phones and tablets (up to 900 px): the copy fills the width, so stickers sit in a band above it and a band below it (px from the hero's top or
+ * bottom edge, see .hero padding in globals.css), small enough to never cover a word.
+ */
+const SPOTS_PHONE = [
+  { x: 4, top: 14, size: 56 },
+  { x: 44, top: 4, size: 44 },
+  { x: 78, top: 16, size: 56 },
+  { x: 8, bottom: 26, size: 60 },
+  { x: 44, bottom: 12, size: 48 },
+  { x: 76, bottom: 30, size: 60 },
+];
+type Spot = { x: number; size: number; y?: number; top?: number; bottom?: number };
+const PHONE = "(max-width: 900px)";
 const tilt = () => Math.round(Math.random() * 24 - 12);
 const shuffle = <T,>(a: T[]) => {
   const b = [...a];
@@ -44,6 +58,10 @@ export function Stickers() {
   const seq = useRef(100);
   const busy = useRef(new Set<number>());
   const drag = useRef<{ el: HTMLElement; i: number; sx: number; sy: number; ox: number; oy: number; moved: boolean } | null>(null);
+  const [phone, setPhone] = useState(false);
+  const spots: Spot[] = phone ? SPOTS_PHONE : SPOTS;
+  const nSpots = useRef(SPOTS.length);
+  nSpots.current = spots.length;
 
   const swap = (i: number) => {
     setSlots((s) => s.map((x, j) => (j === i ? { ...x, out: true } : x)));
@@ -57,11 +75,19 @@ export function Stickers() {
   };
 
   useEffect(() => {
+    const mq = window.matchMedia(PHONE);
+    const on = () => setPhone(mq.matches);
+    on();
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
+
+  useEffect(() => {
     setSlots(shuffle(POOL).slice(0, SPOTS.length).map((name, i) => ({ name, key: i, tilt: tilt() })));
     let t: ReturnType<typeof setTimeout>;
     const tick = () => {
       t = setTimeout(() => {
-        const free = SPOTS.map((_, i) => i).filter((i) => !busy.current.has(i));
+        const free = Array.from({ length: nSpots.current }, (_, i) => i).filter((i) => !busy.current.has(i));
         if (!document.hidden && free.length) swap(free[Math.floor(Math.random() * free.length)]!);
         tick();
       }, 4000 + Math.random() * 2000);
@@ -105,13 +131,14 @@ export function Stickers() {
 
   return (
     <div className="stickers" aria-hidden="true" onClick={dropAt}>
-      {slots.map((s, i) => {
-        const spot = SPOTS[i]!;
+      {slots.slice(0, spots.length).map((s, i) => {
+        const spot = spots[i]!;
+        const place = spot.bottom !== undefined ? { bottom: spot.bottom } : spot.top !== undefined ? { top: spot.top } : { top: `${spot.y}%` };
         return (
           <div
             key={i}
             className="sticker pxu-group"
-            style={{ left: `${spot.x}%`, top: `${spot.y}%`, animationDelay: `${-i * 0.7}s` }}
+            style={{ left: `${spot.x}%`, ...place, animationDelay: `${-i * 0.7}s` }}
             onPointerDown={down(i)}
             onPointerMove={move}
             onPointerUp={up}

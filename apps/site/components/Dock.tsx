@@ -3,7 +3,7 @@
 import { PixelIcon } from "@pixelitup/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { INK, useLook } from "./Look";
 import { Tip } from "./Tip";
 import { useIconSheet } from "./IconSheet";
@@ -24,6 +24,9 @@ const COLORS = [
 /** Floating controls at the bottom of every page, after Trazo's dock: colour, face, theme, random, search. */
 export function Dock() {
   const { look, set } = useLook();
+  // Phones: the swatches fold into one button that opens them above the dock.
+  const [pick, setPick] = useState(false);
+  const choose = (p: Parameters<typeof set>[0]) => (set(p), setPick(false));
   const path = usePathname();
   const onCatalog = path === "/icons" || path === "/icons/";
 
@@ -50,12 +53,21 @@ export function Dock() {
         <span>pixel it up</span>
       </Link>
 
-      <div className="dock-pill dock-swatches" role="radiogroup" aria-label="Icon colour">
+      <button
+        className="dock-round dock-colour"
+        onClick={() => setPick((p) => !p)}
+        aria-expanded={pick}
+        aria-label="Icon colour"
+      >
+        <span className={look.palette ? "sw sw-orig" : "sw"} style={look.palette ? undefined : { background: look.color === INK ? "var(--ink-0)" : look.color }} />
+      </button>
+
+      <div className={pick ? "dock-pill dock-swatches open" : "dock-pill dock-swatches"} role="radiogroup" aria-label="Icon colour">
         <button
           role="radio"
           aria-checked={look.palette}
           className={look.palette ? "sw sw-orig on tipped" : "sw sw-orig tipped"}
-          onClick={() => set({ palette: true })}
+          onClick={() => choose({ palette: true })}
           aria-label="Original colours"
         >
           <Tip title="Original colours" sub="Each icon's own palette" />
@@ -69,7 +81,7 @@ export function Dock() {
               aria-checked={on}
               className={on ? "sw on tipped" : "sw tipped"}
               style={{ background: c === INK ? "var(--ink-0)" : c }}
-              onClick={() => set({ palette: false, color: c })}
+              onClick={() => choose({ palette: false, color: c })}
               aria-label={`${label}, one colour`}
             >
               <Tip title={label} sub="One colour" />

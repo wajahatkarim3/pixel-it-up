@@ -43,7 +43,9 @@ export default function Home() {
             </Link>
             <InstallBox />
           </div>
-          <p className="fine">free & open source · MIT · click anywhere for a sticker · recolour from the dock below</p>
+          <p className="fine">
+            free & open source · MIT<span className="fine-hint"> · click anywhere for a sticker · recolour from the dock below</span>
+          </p>
         </div>
       </header>
 

@@ -96,7 +96,7 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
 .sub { margin: 18px 0 0; font: clamp(28px, 3.6vw, 42px)/1 var(--disp); color: var(--gold); letter-spacing: 0.02em; }
 .lede { margin: 20px auto 30px; max-width: 470px; font-size: 17px; color: var(--ink-1); }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.install { font: 15px/1 var(--mono); letter-spacing: 0; padding: 14px 8px 14px 18px; gap: 10px; }
+.install { font: 15px/1 var(--mono); letter-spacing: 0; padding: 14px 8px 14px 18px; gap: 10px; white-space: nowrap; }
 .install .prompt { color: var(--ink-2); user-select: none; }
 .install .copy { padding: 6px 10px; border-radius: 999px; background: var(--paper); font: 14px/1 var(--disp); letter-spacing: 0.04em; color: var(--ink-1); }
 .fine { margin: 22px 0 0; font: 13px/1 var(--mono); letter-spacing: 0.06em; color: var(--ink-2); }
@@ -376,7 +376,7 @@ html.dark .m-phone { border-color: #34342f; }
 .tab { border: 0; background: none; padding: 7px 11px; border-radius: 999px; font: 16px/1 var(--disp); letter-spacing: 0.04em; color: var(--ink-2); }
 .tab.on { background: var(--paper); color: var(--ink-0); }
 .code-tabs { margin-top: 22px; flex-wrap: wrap; }
-.code { margin: 8px 0 16px; padding: 16px 18px; background: var(--night); color: #f4f4f1; border: 1px solid var(--rule); border-radius: 16px; font: 13px/1.6 var(--mono); white-space: pre-wrap; word-break: break-all; max-height: 220px; overflow: auto; }
+.code { margin: 8px 0 16px; padding: 16px 18px; background: var(--night); color: #f4f4f1; border: 1px solid var(--rule); border-radius: 16px; font: 13px/1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; max-height: 220px; overflow: auto; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .actions .pill { padding: 10px 16px; font-size: 16px; }
 .icon-page { max-width: 1180px; margin: 0 auto; padding: 10px 24px 40px; }
@@ -440,6 +440,8 @@ html.dark .m-phone { border-color: #34342f; }
 .sw.on { outline: 2px solid var(--ink-0); outline-offset: 2px; }
 .sw-orig { background: conic-gradient(#ff3b5c, #ffc531, #22b573, #22b8e6, #a259ff, #ff3b5c); }
 .dock-round { justify-content: center; width: 52px; padding: 0; transition: transform 0.35s var(--spring); }
+.dock-colour { display: none; }
+.dock-colour .sw { pointer-events: none; }
 .dock-round:hover { transform: translateY(-2px); }
 .dock-round.on { outline: 2px solid var(--ink-0); outline-offset: -4px; }
 .dock-cta { text-decoration: none; gap: 9px; padding: 0 8px 0 18px; background: var(--solid); color: var(--on-solid); border-color: var(--solid); font: 19px/1 var(--disp); letter-spacing: 0.04em; }
@@ -467,6 +469,9 @@ html.dark .m-phone { border-color: #34342f; }
 html.dark .made-by .sk-dark { display: block; }
 
 @media (max-width: 900px) {
+  /* Hero: stickers sit in a band above and below the copy (components/Stickers.tsx, SPOTS_PHONE). */
+  .hero { min-height: 0; padding: 84px 16px 120px; }
+  .fine-hint { display: none; }
   .bento { grid-template-columns: 1fr; }
   .detail { grid-template-columns: 1fr; }
   .favs-grid { grid-template-columns: repeat(4, 1fr); }
@@ -480,8 +485,11 @@ html.dark .made-by .sk-dark { display: block; }
   .sp-tile { width: 80px; height: 80px; }
   .footer-top { grid-template-columns: 1fr 1fr; }
   .footer-pitch { grid-column: 1 / -1; }
-  .dock-brand, .dock-cta span { display: none; }
-  .dock-swatches { overflow-x: auto; max-width: 52vw; }
+  .dock-brand, .dock-cta span, .dock-cta kbd { display: none; }
+  .dock-cta { padding: 0 15px; }
+  .dock-colour { display: inline-flex; }
+  .dock-swatches { display: none; position: absolute; left: 50%; bottom: calc(100% + 10px); translate: -50% 0; flex-wrap: wrap; justify-content: center; width: max-content; max-width: calc(100vw - 32px); height: auto; padding: 9px; }
+  .dock-swatches.open { display: flex; }
   .stage { min-height: 240px; }
   .pg-top { grid-template-columns: 1fr; }
   .pg-hint { margin-left: 0; }
@@ -498,7 +506,27 @@ html.dark .made-by .sk-dark { display: block; }
   .dock { gap: 5px; bottom: 10px; }
   .dock-pill, .dock-round { height: 46px; }
   .dock-round { width: 46px; }
-  .dock-swatches { max-width: 40vw; }
   .nav-pill > a:not(.pill):not(.star-btn) { display: none; }
-  .sticker { opacity: 0.55; }
+  .kicker { margin-bottom: 20px; font-size: 11.5px; letter-spacing: 0.02em; }
+  .lede { margin: 16px auto 24px; font-size: 16px; }
+  .fine { margin-top: 18px; font-size: 12px; }
+  /* Favourites: 4 across, one-line names. */
+  .favs-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .favs .card { min-width: 0; gap: 6px; padding: 8px 4px; border-radius: 14px; }
+  .favs .card-icon { min-height: 0; }
+  .favs .card svg { width: 40px; height: 40px; }
+  .favs .card-name { max-width: 100%; font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* Catalog header: the nav already has the GitHub button. */
+  .sec-cta .round-btn { display: none; }
+  /* Docs props table: name and default on one line, the description under them. */
+  .props, .props tbody { display: block; }
+  .props thead { display: none; }
+  .props tr { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .props td { padding: 0; border-top: 0; }
+  .props td:nth-child(2) { color: var(--ink-2); }
+  .props td:nth-child(3) { grid-column: 1 / -1; margin-top: 6px; }
+  /* Footer wordmark fits the screen. */
+  .footer-mark { height: 28vw; padding-top: 16px; }
+  .footer-mark span { font-size: 22vw; -webkit-text-stroke-width: 1.5px; }
+  .footer-mark .fm { scale: 0.55; transform-origin: 50% 100%; }
 }
