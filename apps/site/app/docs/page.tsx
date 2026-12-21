@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/og";
 import Link from "next/link";
 import { CopyButton } from "@/components/CopyButton";
 import { Glyph } from "@/components/Glyph";
 import { InstallBox } from "@/components/InstallBox";
 
+const DESCRIPTION = "Install Pixel It Up, use the icons in React or as SVG, and the props: size, color, palette, face, animate.";
+
 export const metadata: Metadata = {
   title: "Docs",
-  description: "Install Pixel It Up, use the icons in React or as SVG, and the props: size, color, palette, face, animate.",
+  description: DESCRIPTION,
+  alternates: { canonical: "/docs/" },
+  openGraph: { type: "website", siteName: "Pixel It Up", title: "Docs · Pixel It Up", description: DESCRIPTION, images: [ogImage("site", "Pixel It Up: animated pixel icons for React and SVG")], url: "/docs/" },
 };
 
 const icon = (name: string) => ({ name, kind: "icon" as const });

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Glyph } from "@/components/Glyph";
 import { IconDetail } from "@/components/IconDetail";
 import { findEntry, loadCatalog } from "@/lib/icons";
+import { ogImage } from "@/lib/og";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => loadCatalog().entries.map((e) => ({ slug: e.slug }));
@@ -14,14 +15,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const e = findEntry((await params).slug);
   if (!e) return {};
   const what = e.kind === "brand" ? "logo" : "icon";
-  return {
-    title: `${e.title} pixel ${what}`,
-    description:
-      e.kind === "brand"
-        ? `${e.title} logo as 16×16 pixel art, in brand colours or one colour. Free React component and SVG. Trademark of its owner.`
-        : `Free ${e.states.length ? "animated " : ""}pixel-art ${e.title.toLowerCase()} icon for React and SVG${e.face ? ", with an optional face" : ""}. ${e.tags.join(", ")}.`,
-    alternates: { canonical: `/icons/${e.slug}/` },
-  };
+  const title = `${e.title} pixel ${what}`;
+  const description =
+    e.kind === "brand"
+      ? `${e.title} logo as 16×16 pixel art, in brand colours or one colour. Free React component and SVG. Trademark of its owner.`
+      : `Free ${e.states.length ? "animated " : ""}pixel-art ${e.title.toLowerCase()} icon for React and SVG${e.face ? ", with an optional face" : ""}. ${e.tags.join(", ")}.`;
+  const url = `/icons/${e.slug}/`;
+  return { title, description, alternates: { canonical: url }, openGraph: { type: "website", siteName: "Pixel It Up", title, description, url, images: [ogImage(e.slug, `${e.title} ${what}, 16×16 pixel art`)] } };
 }
 
 export default async function IconPage({ params }: Props) {
