@@ -9,7 +9,19 @@ import { INK, useLook, type Look } from "./Look";
 
 type Play = "auto" | "none" | "idle" | "hover" | "active";
 type Tab = "react" | "dynamic" | "svg";
-const PLAY_LABEL: Record<Play, string> = { auto: "auto", none: "static", idle: "idle", hover: "hover", active: "press" };
+const PLAY_LABEL: Record<Play, string> = { auto: "auto", none: "off", idle: "idle", hover: "hover", active: "press" };
+
+/** One line under the animation buttons: what the chosen option does, in plain words. */
+function playHint(entry: Entry, play: Play) {
+  const idle = entry.blink ? "blinks every few seconds" : "its idle loop plays on its own";
+  if (play === "auto") {
+    const parts = [entry.states.includes("idle") && idle, entry.states.includes("hover") && "animates when you hover it", entry.states.includes("active") && "animates while you press it"].filter(Boolean);
+    return `auto, the default: ${parts.join(", ")}.`;
+  }
+  if (play === "none") return "off: no animation, animate={false}.";
+  const what = play === "idle" ? (entry.blink ? "the blink" : "the idle loop") : play === "hover" ? "the hover animation" : "the press animation";
+  return `${PLAY_LABEL[play]}: plays ${what} over and over, animate="${play}".`;
+}
 
 function propsFor(look: Look, play: Play, face: boolean) {
   const p: string[] = [];
@@ -23,7 +35,7 @@ function propsFor(look: Look, play: Play, face: boolean) {
 
 /** Big preview, animation states, code and downloads for one icon. Used as the catalog sheet and on /icons/<slug>. */
 export function IconDetail({ entry, onClose }: { entry: Entry; onClose?: () => void }) {
-  const { look } = useLook();
+  const { look, set } = useLook();
   const animated = entry.states.length > 0;
   const [play, setPlay] = useState<Play>(animated ? "auto" : "none");
   const [tab, setTab] = useState<Tab>("react");
@@ -79,7 +91,15 @@ export function IconDetail({ entry, onClose }: { entry: Entry; onClose?: () => v
                 </button>
               ))}
             </div>
-            {play === "auto" && <p className="hint">auto: {entry.states.includes("hover") ? "hover the icon to play" : "loops by itself"}.</p>}
+            <p className="hint">{playHint(entry, play)}</p>
+            {entry.blink && entry.face && !face && play !== "none" && (
+              <p className="hint">
+                The animation is an eye blink, so it needs the face.{" "}
+                <button className="link-btn" onClick={() => set({ face: true })}>
+                  turn face on
+                </button>
+              </p>
+            )}
           </>
         )}
         {brand && <p className="hint">Trademark of its owner. Use it only to refer to {entry.title}.</p>}

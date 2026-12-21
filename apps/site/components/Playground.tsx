@@ -10,10 +10,11 @@ export interface PlayIcon {
   component: string;
   states: string[];
   face: boolean;
+  blink: boolean;
 }
 
 type Play = "auto" | "idle" | "hover" | "active" | "none";
-const PLAY_LABEL: Record<Play, string> = { auto: "auto", idle: "idle", hover: "hover", active: "press", none: "static" };
+const PLAY_LABEL: Record<Play, string> = { auto: "auto", idle: "idle", hover: "hover", active: "press", none: "off" };
 const SIZES = [16, 24, 32, 48, 64];
 // "palette" = the icon's own colours; null = currentColor; anything else = a mono colour.
 const COLORS: [string | null, string][] = [
@@ -97,7 +98,16 @@ export function Playground({ icons }: { icons: PlayIcon[] }) {
             {icon.states.length ? <Seg items={plays} value={p} label={(x) => PLAY_LABEL[x]} onPick={setPlay} /> : <span className="hint">this icon is static</span>}
           </Row>
           {p === "auto" && icon.states.length > 0 && (
-            <p className="hint pg-hint">{icon.states.includes("hover") ? "auto: hover the box to play hover" : "auto: the idle loop plays by itself"}{icon.states.includes("active") ? ", press it to play press." : "."}</p>
+            <p className="hint pg-hint">
+              {[
+                icon.states.includes("idle") && (icon.blink ? (icon.face && !showFace ? "blinks, once the face is on" : "blinks every few seconds") : "the idle loop plays on its own"),
+                icon.states.includes("hover") && "hover the box to play hover",
+                icon.states.includes("active") && "press it to play press",
+              ]
+                .filter(Boolean)
+                .join(", ")}
+              .
+            </p>
           )}
         </div>
       </div>

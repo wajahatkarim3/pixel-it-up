@@ -24,7 +24,7 @@ const PLAY = ["heart", "bell", "trash", "send", "download", "star", "cat", "astr
 const playIcons = (): PlayIcon[] =>
   PLAY.map((n) => findEntry(n))
     .filter((e) => e !== undefined)
-    .map(({ name, component, states, face }) => ({ name, component, states, face }));
+    .map(({ name, component, states, face, blink }) => ({ name, component, states, face, blink }));
 
 function Code({ children }: { children: string }) {
   return (

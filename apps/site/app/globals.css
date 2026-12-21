@@ -276,6 +276,7 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
 .detail-body h2 { font-size: 46px; line-height: 0.9; padding-right: 40px; }
 .tags { margin: 8px 0 18px; color: var(--ink-2); font: 13px/1.4 var(--mono); }
 .hint { margin: 10px 0 0; color: var(--ink-2); font: 13px/1.4 var(--mono); }
+.link-btn { padding: 0; border: 0; background: none; font: inherit; color: var(--ink-0); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 .tabs { display: flex; gap: 4px; }
 .tab { border: 0; background: none; padding: 7px 11px; border-radius: 999px; font: 16px/1 var(--disp); letter-spacing: 0.04em; color: var(--ink-2); }
 .tab.on { background: var(--paper); color: var(--ink-0); }
