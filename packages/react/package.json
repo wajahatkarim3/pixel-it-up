@@ -1,6 +1,6 @@
 {
   "name": "@pixelitup/react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Animated pixel-art icons for React. Zero dependencies, works in Server Components.",
   "license": "MIT",
   "author": "Wajahat Karim (https://wajahatkarim.com)",
@@ -23,7 +23,8 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
-    }
+    },
+    "./package.json": "./package.json"
   },
   "files": [
     "dist",

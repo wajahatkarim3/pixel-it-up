@@ -3,28 +3,28 @@ name: Release
 # Publishes @pixelitup/react and @pixelitup/brands to npm when a version tag is pushed:
 #   1. bump "version" in packages/react/package.json and packages/brands/package.json (same number)
 #   2. commit, then: git tag v0.1.0 && git push origin v0.1.0
-# Needs the NPM_TOKEN repository secret (an npm automation token for the @pixelitup scope).
-# Provenance (the "built and signed on GitHub Actions" badge on npm) only works once the repo is public.
+# Auth is npm trusted publishing (OIDC): each package's npm settings trust this repo and this file,
+# so there is no token to store or rotate. Provenance (the "built and signed on GitHub Actions" badge)
+# turns on once the repo is public.
 on:
   push:
     tags: ["v*"]
 
 permissions:
   contents: read
-  id-token: write # npm provenance
+  id-token: write # trusted publishing and provenance
 
 jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: pnpm
-          registry-url: https://registry.npmjs.org
 
       - run: pnpm install --frozen-lockfile
 
@@ -45,5 +45,4 @@ jobs:
       - name: Publish to npm
         run: pnpm -r --filter @pixelitup/react --filter @pixelitup/brands publish --access public --no-git-checks
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
           NPM_CONFIG_PROVENANCE: ${{ github.event.repository.private == false }}
