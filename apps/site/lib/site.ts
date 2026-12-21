@@ -25,6 +25,23 @@ export const NOWKIT = "https://kit.shipkaro.dev";
  * GitHub star count, fetched once per build (static export: refreshed on each deploy, never per visitor).
  * null while the repo is private or the API is unreachable; the button then shows no count.
  */
+/** npm package whose downloads the nav shows. */
+export const NPM_PACKAGE = "@pixelitup/react";
+/** The downloads pill stays hidden below this many a month, so a brand-new package doesn't show "4 downloads". */
+export const DOWNLOADS_MIN = 100;
+
+/** Last month's npm downloads of the React package, fetched once per build. null when npm can't be reached. */
+export async function npmDownloads(): Promise<number | null> {
+  try {
+    const r = await fetch(`https://api.npmjs.org/downloads/point/last-month/${NPM_PACKAGE}`, { cache: "force-cache" });
+    if (!r.ok) return null;
+    const n = (await r.json()).downloads;
+    return typeof n === "number" ? n : null;
+  } catch {
+    return null;
+  }
+}
+
 export async function githubStars(): Promise<number | null> {
   try {
     const r = await fetch("https://api.github.com/repos/wajahatkarim3/pixel-it-up", {

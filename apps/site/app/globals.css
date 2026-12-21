@@ -69,6 +69,9 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
 .nav-pill > a:not(.pill):not(.star-btn) { padding: 6px 10px; text-decoration: none; font-weight: 600; font-size: 14px; color: var(--ink-1); }
 .nav-pill > a:not(.pill):not(.star-btn):hover { color: var(--ink-0); }
 .star-btn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 8px 7px 13px; border-radius: 999px; background: var(--solid); color: var(--on-solid); text-decoration: none; font: 16px/1 var(--disp); letter-spacing: 0.04em; transition: transform 0.35s var(--spring); }
+.npm-pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-1); text-decoration: none; font: 13px/1 var(--mono); }
+.npm-pill:hover { color: var(--ink-0); }
+@media (max-width: 600px) { .npm-pill { display: none; } }
 .star-btn:hover { transform: translateY(-1px); }
 .star-count { padding: 4px 8px; border-radius: 999px; background: rgba(127, 127, 127, 0.3); font: 12px/1 var(--mono); letter-spacing: 0; }
 .sec-cta { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 22px; }

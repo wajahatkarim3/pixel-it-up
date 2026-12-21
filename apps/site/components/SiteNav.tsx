@@ -1,6 +1,6 @@
 import { PixelIcon } from "@pixelitup/react";
 import Link from "next/link";
-import { StarButton } from "./StarButton";
+import { DownloadsPill, StarButton } from "./StarButton";
 
 export function SiteNav() {
   return (
@@ -13,6 +13,7 @@ export function SiteNav() {
         <Link href="/icons/">icons</Link>
         <Link href="/icons/#brands">logos</Link>
         <Link href="/docs/">docs</Link>
+        <DownloadsPill />
         <StarButton />
       </div>
     </nav>

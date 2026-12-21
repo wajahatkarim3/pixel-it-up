@@ -34,6 +34,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${disp.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        {/* shipkaro.dev's Vercel Web Analytics (served at the domain root, not under /pixels): page views land in the
+            shipkaro-dev project next to the rest of the site. No cookies. On pixel-it-up.vercel.app it 404s, harmlessly. */}
+        <script defer src="/_vercel/insights/script.js" />
       </head>
       <body>
         <LookProvider>
