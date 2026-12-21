@@ -2,6 +2,7 @@
   "$schema": "../schema/icon.schema.json",
   "name": "rocket",
   "tags": [
+    "spaceship",
     "launch",
     "startup",
     "space",
