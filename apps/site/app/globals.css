@@ -305,6 +305,24 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
 .doc-code { position: relative; }
 .doc-code .code { max-height: none; padding-right: 90px; }
 .doc-copy { position: absolute; top: 10px; right: 10px; padding: 7px 12px; font-size: 14px; box-shadow: none; }
+.doc-code .prompt { color: rgba(244, 244, 241, 0.45); user-select: none; }
+.pm .tabs { margin-bottom: 2px; }
+.pm .tab.on { background: var(--card); box-shadow: inset 0 0 0 1px var(--rule); }
+.pg { margin-top: 18px; }
+.pg-top { display: grid; grid-template-columns: 240px 1fr; gap: 0; border: 1px solid var(--rule); border-radius: 20px; overflow: hidden; background: var(--card); }
+.pg-stage { min-height: 0; height: 100%; min-height: 240px; }
+.pg-size { position: absolute; left: 12px; bottom: 10px; font: 12px/1 var(--mono); color: var(--ink-2); }
+.pg-controls { display: flex; flex-direction: column; gap: 12px; padding: 18px 20px; min-width: 0; }
+.pg-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.pg-label { width: 64px; font: 17px/1 var(--disp); letter-spacing: 0.04em; color: var(--ink-2); }
+.pg-row .hint { margin: 0; }
+.pg-hint { margin: 0 0 0 78px; }
+.pg-icons { display: flex; flex-wrap: wrap; gap: 4px; }
+.pg-icon { display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 1px solid transparent; border-radius: 12px; background: none; color: var(--ink-0); }
+.pg-icon:hover { background: var(--paper); }
+.pg-icon.on { background: var(--paper); border-color: var(--ink-2); }
+.pg-swatches { display: flex; gap: 8px; flex-wrap: wrap; padding: 2px; }
+.sw-ink { background: var(--ink-0); }
 .props { width: 100%; border-collapse: collapse; font-size: 15px; }
 .props th { text-align: left; font: 16px/1 var(--disp); letter-spacing: 0.04em; color: var(--ink-2); padding: 0 12px 10px 0; }
 .props td { padding: 12px 12px 12px 0; border-top: 1px solid var(--rule); vertical-align: top; color: var(--ink-1); }
@@ -368,6 +386,8 @@ html.dark .made-by .sk-dark { display: block; }
   .dock-brand, .dock-cta span { display: none; }
   .dock-swatches { overflow-x: auto; max-width: 52vw; }
   .stage { min-height: 240px; }
+  .pg-top { grid-template-columns: 1fr; }
+  .pg-hint { margin-left: 0; }
 }
 @media (max-width: 600px) {
   .grid { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }

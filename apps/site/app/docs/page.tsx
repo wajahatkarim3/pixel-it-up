@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import { ogImage } from "@/lib/og";
 import Link from "next/link";
+import { zipUrl } from "@/lib/svg";
 import { CopyButton } from "@/components/CopyButton";
 import { Glyph } from "@/components/Glyph";
-import { InstallBox } from "@/components/InstallBox";
+import { Playground, type PlayIcon } from "@/components/Playground";
+import { PmTabs } from "@/components/PmTabs";
+import { findEntry } from "@/lib/icons";
 
 const DESCRIPTION = "Install Pixel It Up, use the icons in React or as SVG, and the props: size, color, palette, face, animate.";
 
@@ -15,6 +18,13 @@ export const metadata: Metadata = {
 };
 
 const icon = (name: string) => ({ name, kind: "icon" as const });
+
+// Icons in the playground: a mix of hover, press, idle-only, faces and one static icon.
+const PLAY = ["heart", "bell", "trash", "send", "download", "star", "cat", "astronaut", "rocket", "settings"];
+const playIcons = (): PlayIcon[] =>
+  PLAY.map((n) => findEntry(n))
+    .filter((e) => e !== undefined)
+    .map(({ name, component, states, face }) => ({ name, component, states, face }));
 
 function Code({ children }: { children: string }) {
   return (
@@ -45,7 +55,8 @@ export default function DocsPage() {
 
       <section id="install">
         <h2>install</h2>
-        <InstallBox />
+        <PmTabs pkg="@pixelitup/react" />
+        <p>React 18 or newer. No other dependencies, no CSS file to import.</p>
       </section>
 
       <section id="use">
@@ -87,6 +98,12 @@ export default function DocsPage() {
         </table>
       </section>
 
+      <section id="playground">
+        <h2>try the props</h2>
+        <p>Pick an icon and change its props. The code under it updates as you go.</p>
+        <Playground icons={playIcons()} />
+      </section>
+
       <section id="animation">
         <h2>animation</h2>
         <p>
@@ -107,9 +124,8 @@ export default function DocsPage() {
       <section id="logos">
         <h2>brand logos</h2>
         <p>Logos for apps, companies and languages live in their own package, with the same props.</p>
-        <Code>{`npm i @pixelitup/brands
-
-import { GithubLogo } from "@pixelitup/brands";
+        <PmTabs pkg="@pixelitup/brands" />
+        <Code>{`import { GithubLogo } from "@pixelitup/brands";
 
 <GithubLogo size={32} palette />`}</Code>
         <p className="docs-note">
@@ -123,6 +139,10 @@ import { GithubLogo } from "@pixelitup/brands";
         <p>
           Not using React? Every icon page has SVG downloads: one colour, colour, with a face, and animated. An animated SVG plays its idle loop anywhere, even as an{" "}
           <code>&lt;img&gt;</code>; hover and press need the SVG inline in the page. Find an icon in the <Link href="/icons/">catalog</Link>.
+        </p>
+        <p>
+          Want them all? The catalog has a ZIP for every tab, next to the search box: one colour, colour, faces and animated SVGs, plus the logos.
+          Or grab <a href={zipUrl("all")}>everything in one ZIP</a>.
         </p>
       </section>
     </main>
