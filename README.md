@@ -182,11 +182,9 @@ Every logo is a trademark of its owner, and Pixel It Up is not affiliated with a
 
 ## 📱 Made for sole
 
-<a href="https://heysole.app"><img src=".github/readme/sole.webp" alt="sole's to-do list open in the MacBook notch" width="100%"/></a>
+<a href="https://heysole.app"><img src=".github/readme/sole-card.webp" alt="sole: a to-do app that lives in your MacBook's notch, with a pixel buddy that eats every task you finish" width="100%"/></a>
 
-Pixel It Up started in [**sole**](https://heysole.app), a to-do app that lives in your MacBook's notch.
-One task at a time, and a pixel buddy that eats every task you finish. Its buddies are drawn in the same
-style as these icons.
+Pixel It Up started in sole. Its buddies are drawn in the same pixel style as these icons.
 
 👉 **[heysole.app](https://heysole.app)**
 
@@ -202,6 +200,14 @@ more fun, here is how you can help:
 - **[Become a sponsor](https://twitter.com/WajahatKarim)**: send me a message on X, and your product gets a spot on the [website](https://shipkaro.dev/pixels) and in this README.
 
 ### 🌟 Official Sponsors
+
+<p align="center">
+  <a href="https://kit.shipkaro.dev"><img src=".github/readme/sponsor-nowkit.png" alt="NowKit" width="64" height="64"/></a>
+  &nbsp;&nbsp;
+  <a href="https://heysole.app"><img src=".github/readme/sponsor-sole.png" alt="sole" width="64" height="64"/></a>
+  &nbsp;&nbsp;
+  <a href="https://twitter.com/WajahatKarim"><img src=".github/readme/sponsor-add.png" alt="Become a sponsor" title="Become a sponsor" width="64" height="64"/></a>
+</p>
 
 - **[NowKit](https://kit.shipkaro.dev)**: Mobile app starter kits.
 - **[sole](https://heysole.app)**: A to-do app that lives in your MacBook's notch.
