@@ -31,7 +31,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${disp.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
+    // data-scroll-behavior: globals.css scrolls smoothly, and without this Next can't jump to the top of a new page
+    // (every link kept the old scroll position, so pages opened near their footer). Next turns smooth off while it navigates.
+    <html lang="en" className={`${disp.variable} ${sans.variable} ${mono.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         {/* shipkaro.dev's Vercel Web Analytics (served at the domain root, not under /pixels): page views land in the

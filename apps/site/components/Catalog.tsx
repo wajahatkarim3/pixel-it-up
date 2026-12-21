@@ -33,6 +33,18 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
     if (hash === "search") document.getElementById("icon-search")?.focus();
     else if (tabs.some((t) => t.id === hash)) setTabState(hash);
   }, [tabs]);
+  // A link to /icons/#brands while already here (footer, back/forward): switch tabs and scroll up to the results.
+  const onHash = useRef(() => {});
+  onHash.current = () => {
+    const hash = location.hash.slice(1);
+    if (hash === "search") document.getElementById("icon-search")?.focus();
+    else if (tabs.some((t) => t.id === hash)) (setQuery(""), setTab(hash));
+  };
+  useEffect(() => {
+    const on = () => onHash.current();
+    window.addEventListener("hashchange", on);
+    return () => window.removeEventListener("hashchange", on);
+  }, []);
 
   const shown = useMemo(() => {
     const hit = (e: Entry) => !q || [e.slug, e.title, e.section, ...e.tags].some((s) => s.toLowerCase().includes(q));
@@ -56,7 +68,12 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
           </a>
         </div>
       </div>
-      <div ref={top} />
+      {/* Scroll targets for /icons/#brands etc.: Next and the browser scroll a link's hash to the element with that id. */}
+      <div ref={top} className="tab-anchors">
+        {tabs.map((t) => (
+          <span key={t.id} id={t.id} />
+        ))}
+      </div>
 
       <div className="toolbar">
         <div className="search-row">

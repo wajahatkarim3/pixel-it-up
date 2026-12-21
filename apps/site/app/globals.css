@@ -143,6 +143,7 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
 .sec-head { text-align: center; margin: 0 auto 28px; max-width: 640px; }
 .sec-head h1, .sec-head h2 { font-size: clamp(48px, 6.6vw, 86px); line-height: 0.9; }
 .sec-head p { margin: 10px 0 0; color: var(--ink-1); }
+.tab-anchors, .tab-anchors span { display: block; height: 0; }
 .toolbar {
   position: sticky; top: 12px; z-index: 5; display: flex; flex-direction: column; gap: 8px;
   padding: 8px; margin-bottom: 26px; background: var(--glass); backdrop-filter: blur(12px);

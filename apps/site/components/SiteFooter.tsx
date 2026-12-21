@@ -1,5 +1,5 @@
 import { PixelIcon } from "@pixelitup/react";
-import Link from "next/link";
+import { PageLink } from "./PageLink";
 import { GITHUB, NPM, REQUEST_ICON, SHIPKARO, SOLE } from "@/lib/site";
 import { withBase } from "@/lib/base";
 
@@ -41,7 +41,7 @@ export function SiteFooter() {
             <h3>{title}</h3>
             <ul>
               {links.map(([label, href]) => (
-                <li key={label}>{href.startsWith("/") ? <Link href={href}>{label}</Link> : <a href={href}>{label}</a>}</li>
+                <li key={label}>{href.startsWith("/") ? <PageLink href={href}>{label}</PageLink> : <a href={href}>{label}</a>}</li>
               ))}
             </ul>
           </div>
