@@ -1,0 +1,49 @@
+name: Release
+
+# Publishes @pixelitup/react and @pixelitup/brands to npm when a version tag is pushed:
+#   1. bump "version" in packages/react/package.json and packages/brands/package.json (same number)
+#   2. commit, then: git tag v0.1.0 && git push origin v0.1.0
+# Needs the NPM_TOKEN repository secret (an npm automation token for the @pixelitup scope).
+# Provenance (the "built and signed on GitHub Actions" badge on npm) only works once the repo is public.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+  id-token: write # npm provenance
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Check the package versions match the tag
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          for p in react brands; do
+            v=$(node -p "require('./packages/$p/package.json').version")
+            if [ "v$v" != "$TAG" ]; then echo "packages/$p is $v but the tag is $TAG"; exit 1; fi
+          done
+
+      # Same checks as CI: nothing broken gets published.
+      - run: pnpm gen
+      - run: pnpm turbo run typecheck test build
+
+      # Recursive publish skips any version that is already on npm.
+      - name: Publish to npm
+        run: pnpm -r --filter @pixelitup/react --filter @pixelitup/brands publish --access public --no-git-checks
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_CONFIG_PROVENANCE: ${{ github.event.repository.private == false }}

@@ -35,3 +35,58 @@ jobs:
       # Generate SVGs and component sources once, then let turbo run the rest in dependency order.
       - run: pnpm gen
       - run: pnpm turbo run typecheck test build
+
+  # On pull requests that add or change icons or logos: render their preview sheet (every frame at 8x, real
+  # sizes, mono on light and dark) so the drawing can be reviewed without checking out the branch.
+  preview:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # File names come from the PR, so only plain icon names (a-z, 0-9, -) get through.
+      - name: Find changed icons and logos
+        id: changed
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          pick() { git diff --name-only --diff-filter=AM "$BASE" HEAD -- "$1" | sed -E 's#.*/##; s#\.json$##' | { grep -E '^[a-z0-9-]+$' || true; } | tr '\n' ' '; }
+          echo "icons=$(pick 'icons/*.json')" >> "$GITHUB_OUTPUT"
+          echo "brands=$(pick 'brands/*.json')" >> "$GITHUB_OUTPUT"
+
+      - if: steps.changed.outputs.icons != '' || steps.changed.outputs.brands != ''
+        uses: pnpm/action-setup@v4
+      - if: steps.changed.outputs.icons != '' || steps.changed.outputs.brands != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - if: steps.changed.outputs.icons != '' || steps.changed.outputs.brands != ''
+        run: pnpm install --frozen-lockfile
+
+      - name: Render preview sheets
+        if: steps.changed.outputs.icons != '' || steps.changed.outputs.brands != ''
+        env:
+          ICONS: ${{ steps.changed.outputs.icons }}
+          BRANDS: ${{ steps.changed.outputs.brands }}
+        run: |
+          mkdir -p preview
+          if [ -n "$ICONS" ]; then pnpm preview $ICONS && mv .preview/sheet.png preview/icons.png; fi
+          if [ -n "$BRANDS" ]; then ICONS_DIR=brands pnpm preview $BRANDS && mv .preview/sheet.png preview/logos.png; fi
+          {
+            echo "### Icon preview"
+            [ -n "$ICONS" ] && echo "Icons: \`$ICONS\`"
+            [ -n "$BRANDS" ] && echo "Logos: \`$BRANDS\`"
+            echo
+            echo "Download the **icon-preview** artifact below to see every frame."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - if: steps.changed.outputs.icons != '' || steps.changed.outputs.brands != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: icon-preview
+          path: preview/
+          retention-days: 14

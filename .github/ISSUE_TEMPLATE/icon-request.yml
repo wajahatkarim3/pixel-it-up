@@ -1,0 +1,31 @@
+name: Request an icon
+description: Ask for an icon or a brand logo that is not in the set yet.
+title: "[Icon request]: "
+labels: ["icon-request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Icon name
+      description: One or two words, like "rocket" or "cloud-sync".
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Icon or brand logo?
+      options:
+        - Icon
+        - Brand logo
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Where would you use it?
+      description: A sentence is enough. It helps decide what the icon should look like and how it should move.
+  - type: textarea
+    id: motion
+    attributes:
+      label: How should it move on hover? (optional)
+      description: For example "the bell rings" or "the arrow flies off and comes back".
