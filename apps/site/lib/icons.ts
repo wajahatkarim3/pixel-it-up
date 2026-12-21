@@ -20,7 +20,7 @@ export interface Entry {
   states: string[];
   /** Has a switchable face (the face prop does something). */
   face: boolean;
-  /** Its only animation is an eye blink (idle: base, then blink). On an icon with a switchable face, it shows only with the face on. */
+  /** Its idle animation is only an eye blink (base, then blink). On an icon with a switchable face, it shows only with the face on. */
   blink: boolean;
 }
 
@@ -97,9 +97,9 @@ const read = (dir: string) =>
     .sort()
     .map((f) => JSON.parse(readFileSync(join(ROOT, dir, f), "utf8")));
 
-/** True when every animation frame is just "base" or "blink". */
-function isBlinkOnly(animations: Record<string, { seq?: [string, number][] }> | undefined) {
-  const frames = Object.values(animations ?? {}).flatMap((a) => (a.seq ?? []).map(([f]) => f));
+/** True when an animation only shows "base" and "blink". */
+function isBlink(anim: { seq?: [string, number][] } | undefined) {
+  const frames = (anim?.seq ?? []).map(([f]) => f);
   return frames.length > 0 && frames.every((f) => f === "base" || f === "blink");
 }
 
@@ -127,7 +127,7 @@ export function loadCatalog() {
         tab,
         states: ANIM_STATES.filter((s) => icon.animations[s]),
         face: icon.hasFace,
-        blink: isBlinkOnly(raw.animations),
+        blink: isBlink(raw.animations?.idle),
       });
     }
   }

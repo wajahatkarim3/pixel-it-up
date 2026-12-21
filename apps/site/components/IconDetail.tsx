@@ -1,6 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+
+/** How long the hover motion plays when the sheet opens (every hover loop starts with its motion, then rests). */
+const INTRO_MS = 1100;
 import type { Entry } from "@/lib/icons";
 import { svgUrl, type SvgKind } from "@/lib/svg";
 import { CopyButton } from "./CopyButton";
@@ -38,6 +41,13 @@ export function IconDetail({ entry, onClose }: { entry: Entry; onClose?: () => v
   const { look, set } = useLook();
   const animated = entry.states.length > 0;
   const [play, setPlay] = useState<Play>(animated ? "auto" : "none");
+  // On open, the preview plays the hover motion once so you see it move, then behaves like your app (auto).
+  const [intro, setIntro] = useState(entry.states.includes("hover"));
+  useEffect(() => {
+    const t = setTimeout(() => setIntro(false), INTRO_MS);
+    return () => clearTimeout(t);
+  }, []);
+  const preview: Play = play === "auto" && intro ? "hover" : play;
   const [tab, setTab] = useState<Tab>("react");
   const face = look.face && entry.face;
   const brand = entry.kind === "brand";
@@ -79,7 +89,7 @@ export function IconDetail({ entry, onClose }: { entry: Entry; onClose?: () => v
       <div className="stage pxu-group">
         {/* The preview floats slowly up and down, unless someone switches an animated icon's animation off. */}
         <span className={animated && play === "none" ? "float off" : "float"}>
-          <Glyph entry={entry} size={128} animate={play === "none" ? false : play} />
+          <Glyph entry={entry} size={128} animate={preview === "none" ? false : preview} />
         </span>
       </div>
       <div className="detail-body">
@@ -95,7 +105,7 @@ export function IconDetail({ entry, onClose }: { entry: Entry; onClose?: () => v
               ))}
             </div>
             <p className="hint">{playHint(entry, play)}</p>
-            {entry.blink && entry.face && !face && play !== "none" && (
+            {entry.blink && entry.face && !face && (play === "idle" || (play === "auto" && !entry.states.includes("hover"))) && (
               <p className="hint">
                 The animation is an eye blink, so it needs the face.{" "}
                 <button className="link-btn" onClick={() => set({ face: true })}>
