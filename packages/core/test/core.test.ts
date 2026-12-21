@@ -11,6 +11,7 @@ import {
   parseIcon,
   pathToRects,
   toSvg,
+  translateGrid,
   validateIcon,
   withoutFace,
   type CompiledIcon,
@@ -70,11 +71,16 @@ describe("every icon in icons/ and brands/", () => {
         if (icon.animated)
           it(`${mode}: shared + each frame round-trips to that frame`, () => {
             for (const id of icon.frameIds) {
-              const body = paint(m.frames[id]!, icon.size, paint(m.shared, icon.size));
-              expect(body, id).toEqual(keyed(frameGrid(src, id), mode));
+              // A moved frame is its source frame's drawing, translated (what the CSS does).
+              const move = icon.moves[id];
+              const from = move ? move.from : id;
+              const at = (g: (string | null)[]) => (move ? (translateGrid(g as Grid, icon.size, move.dx, move.dy) as (string | null)[]) : g);
+              expect(move ? m.frames[id] : m.frames[from], `${id}: moved frames have no layers, drawn ones do`).toEqual(move ? undefined : expect.anything());
+              const body = paint(m.frames[from]!, icon.size, paint(m.shared, icon.size));
+              expect(at(body), id).toEqual(keyed(frameGrid(src, id), mode));
               if (!icon.hasFace) continue;
-              const faced = paint(m.face.frames[id]!, icon.size, paint(m.face.shared, icon.size, body, true), true);
-              expect(faced, `${id} with face`).toEqual(keyed(frameGrid(src, id), mode, true));
+              const faced = paint(m.face.frames[from]!, icon.size, paint(m.face.shared, icon.size, body, true), true);
+              expect(at(faced), `${id} with face`).toEqual(keyed(frameGrid(src, id), mode, true));
             }
           });
       }
@@ -114,6 +120,22 @@ describe("frames", () => {
     const at = (rows: string[], x: number, y: number) => rows[y]![x];
     for (let y = 1; y < 15; y++) for (let x = 0; x < 16; x++) expect(g[(y - 1) * 16 + x] ?? ".").toBe(at(heart.base, x, y));
     expect(g[15 * 16]).toBe("o");
+  });
+});
+
+describe("moves", () => {
+  it("stores a frame that is the drawing moved whole as a move, not a copy", () => {
+    const send = compileIcon(load("send.json"));
+    expect(send.moves.out1).toEqual({ from: "base", dx: 2, dy: 0 });
+    expect(send.drawnFrames).not.toContain("out1");
+    expect(send.mono.frames.out1).toBeUndefined();
+    expect(send.css).toContain("translate(2px,0px)");
+    expect(toSvg(send)).toContain('<g class="pxu-m">');
+  });
+  it("leaves icons without moved frames as they were", () => {
+    const heart = compileIcon(load("heart.json"));
+    expect(heart.moves).toEqual({});
+    expect(toSvg(heart)).not.toContain("pxu-m");
   });
 });
 

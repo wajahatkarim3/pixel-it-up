@@ -1,5 +1,5 @@
 import { buildCss } from "./css";
-import { frameGrid, withoutFace } from "./grid";
+import { findShift, frameGrid, translateGrid, withoutFace } from "./grid";
 import { mergeRects, rectsToPath } from "./rects";
 import {
   ANIM_STATES,
@@ -10,6 +10,7 @@ import {
   type CompiledAnimation,
   type CompiledIcon,
   type CompiledMode,
+  type FrameMove,
   type Grid,
   type Layer,
   type LayerSet,
@@ -84,9 +85,30 @@ export function compileIcon(input: unknown): CompiledIcon {
   const grids = new Map<string, Grid>(frameIds.map((id) => [id, frameGrid(src, id)]));
   const hasFace = [...grids.values()].some((g) => g.some((c) => c != null && isFace(c)));
 
+  // A frame that is an earlier drawn frame moved whole becomes a move: CSS translates the drawing, no copy is stored.
+  // It must match with and without the face, so every mode and look stays pixel-identical.
+  const plain = new Map([...grids].map(([id, g]) => [id, withoutFace(g, n)]));
+  const moves: Record<string, FrameMove> = {};
+  const drawnFrames = ["base"];
+  for (const id of frameIds.slice(1)) {
+    let move: FrameMove | null = null;
+    for (const from of drawnFrames) {
+      const d = findShift(grids.get(from)!, grids.get(id)!, n);
+      if (!d) continue;
+      const moved = translateGrid(plain.get(from)!, n, d[0], d[1]);
+      if (moved.every((c, i) => c === (plain.get(id)![i] ?? null))) {
+        move = { from, dx: d[0], dy: d[1] };
+        break;
+      }
+    }
+    if (move) moves[id] = move;
+    else drawnFrames.push(id);
+  }
+  const drawn = new Map([...grids].filter(([id]) => drawnFrames.includes(id)));
+
   const compileMode = (mode: Mode): CompiledMode => {
-    const body = new Map([...grids].map(([id, g]) => [id, withoutFace(g, n).map((c) => bodyKey(c, mode))]));
-    const face = new Map([...grids].map(([id, g]) => [id, g.map((c) => faceKey(c, mode))]));
+    const body = new Map([...drawn].map(([id, g]) => [id, withoutFace(g, n).map((c) => bodyKey(c, mode))]));
+    const face = new Map([...drawn].map(([id, g]) => [id, g.map((c) => faceKey(c, mode))]));
     return {
       ...layerSet(body, animated, n, mode, colors),
       face: hasFace ? layerSet(face, animated, n, mode, colors) : { static: [], shared: [], frames: {} },
@@ -103,9 +125,11 @@ export function compileIcon(input: unknown): CompiledIcon {
     animated,
     hasFace,
     frameIds: animated ? frameIds : ["base"],
+    moves: animated ? moves : {},
+    drawnFrames: animated ? drawnFrames : ["base"],
     animations,
     mono: compileMode("mono"),
     color: compileMode("color"),
-    css: animated ? buildCss(src.name, frameIds, animations) : "",
+    css: animated ? buildCss(src.name, drawnFrames, animations, moves) : "",
   };
 }

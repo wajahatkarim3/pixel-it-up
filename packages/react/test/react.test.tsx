@@ -1,7 +1,9 @@
 import { buildSync } from "esbuild";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
+import { compileIcon, pathToRects } from "../../core/src/index";
 import { BellIcon, HeartIcon, iconNames, PixelIcon, RefreshIcon } from "../src/index";
 
 describe("icon component", () => {
@@ -93,5 +95,35 @@ describe("bundle", () => {
     expect(code).toContain("pxu-heart");
     expect(code).not.toContain("pxu-bell");
     expect(code).not.toContain("pxu-loader");
+  });
+});
+
+describe("static render of animated icons", () => {
+  // Animated icons ship no static copy: animate={false} draws shared + the base frame. It must paint exactly the static SVG.
+  const root = join(__dirname, "../../..");
+  const cellsOf = (paths: [fill: string, d: string][]) => {
+    const g = new Map<string, string>();
+    for (const [fill, d] of paths) for (const r of pathToRects(d)) for (let y = r.y; y < r.y + r.h; y++) for (let x = r.x; x < r.x + r.w; x++) g.set(`${x},${y}`, fill);
+    return Object.fromEntries([...g].sort());
+  };
+  const fromHtml = (html: string) =>
+    cellsOf([...html.matchAll(/<path fill="([^"]+)"(?: fill-opacity="([^"]+)")? d="([^"]+)"/g)].map((m) => [`${m[1]}@${m[2] ?? 1}`, m[3]!] as [string, string]));
+  const files = readdirSync(join(root, "icons")).filter((f) => f.endsWith(".json"));
+  it("paints the same pixels as the compiled static frame, for every animated icon", () => {
+    let checked = 0;
+    for (const f of files) {
+      const icon = compileIcon(JSON.parse(readFileSync(join(root, "icons", f), "utf8")));
+      if (!icon.animated) continue;
+      for (const palette of [false, true])
+        for (const face of [false, true]) {
+          const m = palette ? icon.color : icon.mono;
+          const layers = [...m.static, ...(face && icon.hasFace ? m.face.static : [])];
+          const want = cellsOf(layers.map((l) => [`${l.fill}@${l.opacity ?? 1}`, l.d]));
+          const html = renderToStaticMarkup(<PixelIcon name={icon.name as never} animate={false} palette={palette} face={face} />);
+          expect(fromHtml(html), `${icon.name} palette=${palette} face=${face}`).toEqual(want);
+        }
+      checked++;
+    }
+    expect(checked).toBeGreaterThan(400);
   });
 });

@@ -31,11 +31,14 @@ export function toSvg(icon: CompiledIcon, opts: SvgOptions = {}): string {
     ` fill="none" shape-rendering="crispEdges"`;
   if (!animate) return `${head} class="pxu pxu-${icon.name}"><title>${esc(icon.title)}</title>${[...m.static, ...(f?.static ?? [])].map(layerToSvg).join("")}</svg>`;
 
-  const groups = icon.frameIds
+  const groups = icon.drawnFrames
     .map((id) => `<g class="pxu-f pxu-${icon.name}-${id}">${[...(m.frames[id] ?? []), ...(f?.frames[id] ?? [])].map(layerToSvg).join("")}</g>`)
     .join("");
+  const drawing = `${[...m.shared, ...(f?.shared ?? [])].map(layerToSvg).join("")}${groups}`;
+  // Icons with moved frames wrap the drawing in one group that CSS translates.
+  const body = Object.keys(icon.moves).length ? `<g class="pxu-m">${drawing}</g>` : drawing;
   return (
     `${head} class="pxu pxu-${icon.name} ${playClass(play as "auto" | AnimState)}">` +
-    `<title>${esc(icon.title)}</title><style>${icon.css}</style>${[...m.shared, ...(f?.shared ?? [])].map(layerToSvg).join("")}${groups}</svg>`
+    `<title>${esc(icon.title)}</title><style>${icon.css}</style>${body}</svg>`
   );
 }

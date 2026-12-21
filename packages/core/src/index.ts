@@ -1,6 +1,6 @@
 export * from "./types";
 export { validateIcon, parseIcon, IconError } from "./validate";
-export { frameGrid, gridRows, withoutFace } from "./grid";
+export { frameGrid, gridRows, withoutFace, translateGrid, findShift } from "./grid";
 export { mergeRects, rectsToPath, pathToRects } from "./rects";
 export { buildCss, playClass } from "./css";
 export { compileIcon, bodyKey, faceKey } from "./compile";

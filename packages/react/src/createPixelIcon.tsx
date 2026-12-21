@@ -8,8 +8,8 @@ export type PixelAnimState = "idle" | "hover" | "active";
 export type PixelLayer = [key: string, fill: string, d: string, opacity?: number];
 
 export interface PixelModeData {
-  /** Static base frame. */
-  s: PixelLayer[];
+  /** Static base frame. Animated icons leave it out: shared + the base frame draw it. */
+  s?: PixelLayer[];
   /** Animated only: pixels shared by every frame. */
   sh?: PixelLayer[];
   /** Animated only: per-frame layers, in frame order. */
@@ -26,8 +26,10 @@ export interface PixelIconData {
   title: string;
   /** Grid size (16). */
   grid: number;
-  /** Frame ids, "base" first. Animated icons only. */
+  /** Drawn frame ids, "base" first. Animated icons only. */
   frames?: string[];
+  /** 1 when some frames are the drawing moved whole: the drawing goes in a <g class="pxu-m"> that CSS translates. */
+  m?: 1;
   /** Which animation states exist. */
   states?: PixelAnimState[];
   css?: string;
@@ -66,6 +68,7 @@ const layers = (list: PixelLayer[] | undefined, over: Partial<Record<string, str
  * `displayName` defaults to "<Name>Icon"; @pixelitup/brands passes "<Name>Logo".
  */
 export function createPixelIcon(data: PixelIconData, displayName?: string) {
+  const wrap = (drawing: ReactElement) => (data.m ? <g className="pxu-m">{drawing}</g> : drawing);
   function Icon({
     size = 24,
     width,
@@ -106,20 +109,22 @@ export function createPixelIcon(data: PixelIconData, displayName?: string) {
       >
         {title ? <title>{title}</title> : null}
         {animated ? (
-          <>
-            {layers(mode.sh, over)}
-            {face && layers(mode.fsh, over)}
-            {data.frames!.map((f, i) => (
-              <g key={f} className={`pxu-f pxu-${data.name}-${f}`}>
-                {layers(mode.f?.[i], over)}
-                {face && layers(mode.ff?.[i], over)}
-              </g>
-            ))}
-          </>
+          wrap(
+            <>
+              {layers(mode.sh, over)}
+              {face && layers(mode.fsh, over)}
+              {data.frames!.map((f, i) => (
+                <g key={f} className={`pxu-f pxu-${data.name}-${f}`}>
+                  {layers(mode.f?.[i], over)}
+                  {face && layers(mode.ff?.[i], over)}
+                </g>
+              ))}
+            </>,
+          )
         ) : (
           <>
-            {layers(mode.s, over)}
-            {face && layers(mode.fs, over)}
+            {layers(mode.s ?? [...(mode.sh ?? []), ...(mode.f?.[0] ?? [])], over)}
+            {face && layers(mode.fs ?? [...(mode.fsh ?? []), ...(mode.ff?.[0] ?? [])], over)}
           </>
         )}
       </svg>

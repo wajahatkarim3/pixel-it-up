@@ -106,13 +106,20 @@ export interface LayerSet {
   static: Layer[];
   /** Animated icons only: pixels identical in every frame. */
   shared: Layer[];
-  /** Animated icons only: each frame minus `shared`. Always includes "base". */
+  /** Animated icons only: each drawn frame minus `shared` (moved frames reuse their source). Always includes "base". */
   frames: Record<string, Layer[]>;
 }
 
 export interface CompiledMode extends LayerSet {
   /** Face overlay (eyes, blush), painted on top of the body when the face variant is on. Empty if the icon has no face. */
   face: LayerSet;
+}
+
+/** A frame drawn as another frame moved by (dx, dy) grid cells: CSS moves the drawing instead of storing a copy. */
+export interface FrameMove {
+  from: string;
+  dx: number;
+  dy: number;
 }
 
 export interface CompiledAnimation {
@@ -133,6 +140,10 @@ export interface CompiledIcon {
   hasFace: boolean;
   /** "base" first, then every frame an animation uses, in first-use order. */
   frameIds: string[];
+  /** Frames that are another frame moved whole (hops, wiggles, fly-throughs). They have no layers of their own. */
+  moves: Record<string, FrameMove>;
+  /** Frames with their own layers: frameIds without the moves. */
+  drawnFrames: string[];
   animations: Partial<Record<AnimState, CompiledAnimation>>;
   mono: CompiledMode;
   color: CompiledMode;

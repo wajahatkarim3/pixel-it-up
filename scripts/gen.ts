@@ -79,7 +79,8 @@ rmSync(join(root, RG), { recursive: true, force: true });
 const tuple = (l: Layer) => (l.opacity != null ? [l.key, l.fill, l.d, l.opacity] : [l.key, l.fill, l.d]);
 const set = (m: CompiledMode["face"], icon: CompiledIcon, p = "") =>
   icon.animated
-    ? { [`${p}s`]: m.static.map(tuple), [`${p}sh`]: m.shared.map(tuple), [`${p}f`]: icon.frameIds.map((id) => (m.frames[id] ?? []).map(tuple)) }
+    ? // No static copy for animated icons: shared + the base frame is the same drawing.
+      { [`${p}sh`]: m.shared.map(tuple), [`${p}f`]: icon.drawnFrames.map((id) => (m.frames[id] ?? []).map(tuple)) }
     : { [`${p}s`]: m.static.map(tuple) };
 const modeData = (m: CompiledMode, icon: CompiledIcon) => ({ ...set(m, icon), ...(icon.hasFace ? set(m.face, icon, "f") : {}) });
 
@@ -88,7 +89,12 @@ const iconData = (icon: CompiledIcon) => ({
   title: icon.title,
   grid: icon.size,
   ...(icon.animated
-    ? { frames: icon.frameIds, states: ANIM_STATES.filter((s) => icon.animations[s]), css: icon.css }
+    ? {
+        frames: icon.drawnFrames,
+        ...(Object.keys(icon.moves).length ? { m: 1 } : {}),
+        states: ANIM_STATES.filter((s) => icon.animations[s]),
+        css: icon.css,
+      }
     : {}),
   mono: modeData(icon.mono, icon),
   color: modeData(icon.color, icon),

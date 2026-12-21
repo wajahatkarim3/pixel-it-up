@@ -31,6 +31,35 @@ export function frameGrid(src: IconSource, id: string): Grid {
   return g;
 }
 
+/** The grid moved by dx, dy; cells moved past the edge are lost. */
+export function translateGrid(g: Grid, n: number, dx: number, dy: number): Grid {
+  const out: Grid = new Array(n * n).fill(null);
+  for (let y = 0; y < n; y++)
+    for (let x = 0; x < n; x++) {
+      const X = x + dx;
+      const Y = y + dy;
+      if (X >= 0 && Y >= 0 && X < n && Y < n) out[Y * n + X] = g[y * n + x] ?? null;
+    }
+  return out;
+}
+
+/**
+ * If `g` is exactly `from` moved by some (dx, dy) (edges cropped), returns that offset.
+ * Candidates come from the first filled cell of `g`, so this stays cheap.
+ */
+export function findShift(from: Grid, g: Grid, n: number): [number, number] | null {
+  const first = g.findIndex((c) => c != null);
+  if (first < 0) return null;
+  const same = (a: Grid, b: Grid) => a.every((c, i) => (c ?? null) === (b[i] ?? null));
+  for (let i = 0; i < from.length; i++) {
+    if (from[i] !== g[first]) continue;
+    const dx = (first % n) - (i % n);
+    const dy = Math.floor(first / n) - Math.floor(i / n);
+    if (same(translateGrid(from, n, dx, dy), g)) return [dx, dy];
+  }
+  return null;
+}
+
 /** Turns a grid back into row strings (handy for tests and the editor). */
 export function gridRows(g: Grid, n: number): string[] {
   const rows: string[] = [];
