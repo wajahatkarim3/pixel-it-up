@@ -1,6 +1,6 @@
 {
   "name": "@pixelitup/brands",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Pixel-art brand logos and language marks for React, in the Pixel It Up style. Logos are trademarks of their owners.",
   "license": "MIT",
   "author": "Wajahat Karim (https://wajahatkarim.com)",
@@ -47,7 +47,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@pixelitup/react": "workspace:*"
+    "@pixelitup/react": "workspace:^"
   },
   "peerDependencies": {
     "react": ">=18"

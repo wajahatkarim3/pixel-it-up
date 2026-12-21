@@ -64,7 +64,7 @@ importers:
   packages/brands:
     dependencies:
       '@pixelitup/react':
-        specifier: workspace:*
+        specifier: workspace:^
         version: link:../react
     devDependencies:
       '@types/react':
