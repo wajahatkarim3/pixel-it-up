@@ -33,8 +33,16 @@ const SPOTS_PHONE = [
   { x: 44, bottom: 12, size: 48 },
   { x: 76, bottom: 30, size: 60 },
 ];
+/** Phones (600 px and less): four small stickers in the corners, so the short hero stays calm. */
+const SPOTS_SMALL = [
+  { x: 5, top: 12, size: 48 },
+  { x: 79, top: 20, size: 48 },
+  { x: 8, bottom: 22, size: 52 },
+  { x: 76, bottom: 14, size: 48 },
+];
 type Spot = { x: number; size: number; y?: number; top?: number; bottom?: number };
 const PHONE = "(max-width: 900px)";
+const SMALL = "(max-width: 600px)";
 const tilt = () => Math.round(Math.random() * 24 - 12);
 const shuffle = <T,>(a: T[]) => {
   const b = [...a];
@@ -58,8 +66,8 @@ export function Stickers() {
   const seq = useRef(100);
   const busy = useRef(new Set<number>());
   const drag = useRef<{ el: HTMLElement; i: number; sx: number; sy: number; ox: number; oy: number; moved: boolean } | null>(null);
-  const [phone, setPhone] = useState(false);
-  const spots: Spot[] = phone ? SPOTS_PHONE : SPOTS;
+  const [mode, setMode] = useState<"wide" | "tablet" | "phone">("wide");
+  const spots: Spot[] = mode === "phone" ? SPOTS_SMALL : mode === "tablet" ? SPOTS_PHONE : SPOTS;
   const nSpots = useRef(SPOTS.length);
   nSpots.current = spots.length;
 
@@ -75,11 +83,13 @@ export function Stickers() {
   };
 
   useEffect(() => {
-    const mq = window.matchMedia(PHONE);
-    const on = () => setPhone(mq.matches);
+    const tablet = window.matchMedia(PHONE);
+    const phone = window.matchMedia(SMALL);
+    const on = () => setMode(phone.matches ? "phone" : tablet.matches ? "tablet" : "wide");
     on();
-    mq.addEventListener("change", on);
-    return () => mq.removeEventListener("change", on);
+    tablet.addEventListener("change", on);
+    phone.addEventListener("change", on);
+    return () => (tablet.removeEventListener("change", on), phone.removeEventListener("change", on));
   }, []);
 
   useEffect(() => {

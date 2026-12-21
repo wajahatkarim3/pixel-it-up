@@ -507,9 +507,10 @@ html.dark .made-by .sk-dark { display: block; }
   .dock-pill, .dock-round { height: 46px; }
   .dock-round { width: 46px; }
   .nav-pill > a:not(.pill):not(.star-btn) { display: none; }
-  .kicker { margin-bottom: 20px; font-size: 11.5px; letter-spacing: 0.02em; }
-  .lede { margin: 16px auto 24px; font-size: 16px; }
-  .fine { margin-top: 18px; font-size: 12px; }
+  /* Phone hero: the headline, the button and the install command. Nothing else. */
+  .hero { min-height: min(620px, calc(100svh - 80px)); padding: 76px 20px 104px; }
+  .hero .kicker, .hero .sub, .hero .lede, .hero .fine { display: none; }
+  .hero h1 { margin-bottom: 30px; }
   /* Favourites: 4 across, one-line names. */
   .favs-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
   .favs .card { min-width: 0; gap: 6px; padding: 8px 4px; border-radius: 14px; }
