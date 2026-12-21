@@ -272,6 +272,10 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
   position: relative; display: grid; place-items: center; min-height: 360px; color: var(--ink-0);
   background-color: var(--paper); background-image: radial-gradient(var(--dot) 1px, transparent 1px); background-size: 16px 16px;
 }
+.float { display: grid; animation: float 3.6s ease-in-out infinite; }
+.float.off { animation: none; }
+@keyframes float { 0%, 100% { transform: translateY(-7px); } 50% { transform: translateY(7px); } }
+@media (prefers-reduced-motion: reduce) { .float { animation: none; } }
 .detail-body { padding: 30px 30px 44px; min-width: 0; }
 .detail-body h2 { font-size: 46px; line-height: 0.9; padding-right: 40px; }
 .tags { margin: 8px 0 18px; color: var(--ink-2); font: 13px/1.4 var(--mono); }

@@ -77,7 +77,10 @@ export function IconDetail({ entry, onClose }: { entry: Entry; onClose?: () => v
         </button>
       )}
       <div className="stage pxu-group">
-        <Glyph entry={entry} size={128} animate={play === "none" ? false : play} />
+        {/* The preview floats slowly up and down, unless someone switches an animated icon's animation off. */}
+        <span className={animated && play === "none" ? "float off" : "float"}>
+          <Glyph entry={entry} size={128} animate={play === "none" ? false : play} />
+        </span>
       </div>
       <div className="detail-body">
         <h2>{entry.title}</h2>
