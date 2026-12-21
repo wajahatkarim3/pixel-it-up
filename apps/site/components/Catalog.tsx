@@ -3,6 +3,7 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { Entry, Section, Tab } from "@/lib/icons";
 import { GITHUB, REQUEST_ICON } from "@/lib/site";
+import { zipUrl } from "@/lib/svg";
 import { BrandLogo } from "@pixelitup/brands";
 import { InstallBox } from "./InstallBox";
 import { OPEN_EVENT } from "./Dock";
@@ -19,6 +20,7 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
   const [open, setOpen] = useState<Entry | null>(null);
   const pushed = useRef(false);
   const top = useRef<HTMLDivElement>(null);
+  const sheet = useRef<HTMLDivElement>(null);
   const bySlug = useMemo(() => new Map(entries.map((e) => [e.slug, e])), [entries]);
 
   const setTab = (id: string) => {
@@ -38,6 +40,12 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
     },
     [bySlug],
   );
+  // From one icon to another inside the sheet: replace the URL, so closing still goes straight back to /icons/.
+  const swap = (e: Entry) => {
+    setOpen(e);
+    history.replaceState(history.state, "", `/icons/${e.slug}/`);
+    sheet.current?.scrollTo({ top: 0, behavior: "smooth" });
+  };
   const close = useCallback(() => {
     if (pushed.current) history.back();
     else history.replaceState(history.state, "", "/icons/");
@@ -70,6 +78,8 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
     const hit = (e: Entry) => !q || [e.slug, e.title, e.section, ...e.tags].some((s) => s.toLowerCase().includes(q));
     return entries.filter((e) => (q || tab === "all" || e.tab === tab) && hit(e));
   }, [entries, q, tab]);
+  // The ZIP button follows the open tab; while searching it offers everything.
+  const zipTab = (!q && tabs.find((t) => t.id === tab)) || tabs[0]!;
   const groups = sections.map((s) => ({ ...s, items: shown.filter((e) => e.section === s.id) })).filter((g) => g.items.length);
 
   return (
@@ -89,15 +99,21 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
       <div ref={top} />
 
       <div className="toolbar">
-        <input
-          id="icon-search"
-          className="search"
-          type="search"
-          placeholder={`search ${entries.length} icons…`}
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          aria-label="Search icons"
-        />
+        <div className="search-row">
+          <input
+            id="icon-search"
+            className="search"
+            type="search"
+            placeholder={`search ${entries.length} icons…`}
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            aria-label="Search icons"
+          />
+          <a className="zip-btn pxu-group" href={zipUrl(zipTab.id)} download aria-label={`Download ${zipTab.label === "All" ? "every icon" : zipTab.label} as a ZIP of SVGs`}>
+            <Glyph entry={{ name: "download", kind: "icon" }} size={20} />
+            <span>{zipTab.id}.zip</span>
+          </a>
+        </div>
         <div className="cat-tabs" role="tablist" aria-label="Categories">
           {tabs.map((t) => {
             const on = !q && tab === t.id;
@@ -149,8 +165,9 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
 
       {open && (
         <div className="backdrop" onClick={close}>
-          <div className="sheet" role="dialog" aria-modal="true" aria-label={open.title} onClick={(e) => e.stopPropagation()}>
+          <div ref={sheet} className="sheet" role="dialog" aria-modal="true" aria-label={open.title} onClick={(e) => e.stopPropagation()}>
             <IconDetail key={open.slug} entry={open} onClose={close} />
+            <Related entry={open} entries={entries} sections={sections} onPick={swap} />
             <a className="sheet-link" href={`/icons/${open.slug}/`}>
               open page →
             </a>
@@ -158,5 +175,39 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
         </div>
       )}
     </section>
+  );
+}
+
+/** Up to 12 more icons from the same section, shown under the detail in the sheet. */
+function Related({ entry, entries, sections, onPick }: { entry: Entry; entries: Entry[]; sections: Section[]; onPick: (e: Entry) => void }) {
+  const section = sections.find((s) => s.id === entry.section);
+  const more = entries.filter((e) => e.section === entry.section && e.slug !== entry.slug).slice(0, 12);
+  if (!section || more.length === 0) return null;
+  return (
+    <div className="sheet-related">
+      <h3 className="cat-title">
+        more {section.label.toLowerCase()} <small>{section.count}</small>
+      </h3>
+      <div className="grid">
+        {more.map((e) => (
+          <a
+            key={e.slug}
+            href={`/icons/${e.slug}/`}
+            className="card pxu-group"
+            onClick={(ev) => {
+              if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+              ev.preventDefault();
+              onPick(e);
+            }}
+            aria-label={`${e.title} ${e.kind === "brand" ? "logo" : "icon"}`}
+          >
+            <span className="card-icon">
+              <Glyph entry={e} size={40} />
+            </span>
+            <span className="card-name">{e.kind === "brand" ? e.title : e.slug}</span>
+          </a>
+        ))}
+      </div>
+    </div>
   );
 }
