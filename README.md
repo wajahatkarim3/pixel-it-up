@@ -252,6 +252,9 @@ Would rather ask for an icon? [Open an icon request](https://github.com/wajahatk
 
     Licensed under the MIT License. See the LICENSE file for details.
 
-The logos in `@pixelitup/brands` stay trademarks of their owners. The website's share images use
+The logos in `@pixelitup/brands` stay trademarks of their owners. The MIT license does not cover the
+brand assets in [`apps/site/public/brand/`](apps/site/public/brand/) (the sole, NowKit and shipkaro logos,
+the sole screenshot and my photo) or sole's buddy sprites in `apps/site/lib/sole-buddies.ts`: all rights
+reserved. The website's share images use
 [Jersey 15](https://github.com/google/fonts/tree/main/ofl/jersey15) under the SIL Open Font License 1.1
 (see `apps/site/assets/`).

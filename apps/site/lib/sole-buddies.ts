@@ -1,4 +1,5 @@
 // sole's 12 buddies (heysole.app, same maker), 13x13 pixels, exported from sole's own sprite engine.
+// Not covered by this repository's MIT license: all rights reserved. Used only to show sole on the website.
 // base: [colour, path] per colour with eyes open. blink: the cells that change when the eyes close.
 export interface Buddy {
   name: string;

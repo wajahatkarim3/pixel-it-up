@@ -24,3 +24,7 @@ Every logo and mark in this package is a trademark of its owner. Pixel It Up is 
 If you own a mark and want it changed or removed, open an issue and we will act on it.
 
 The MIT license covers this package's code and the pixel drawings. It grants no rights in the trademarks themselves.
+
+## Credits
+
+A few marks were traced at pixel size from existing outlines: PlayStation, Swift and Svelte from [Simple Icons](https://simpleicons.org) (CC0 1.0), and the OpenAI knot from [Tabler Icons](https://tabler.io/icons) (MIT, Copyright (c) 2020-2026 Paweł Kuna). Tabler's license notice is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
