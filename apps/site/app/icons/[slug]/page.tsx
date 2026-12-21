@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Glyph } from "@/components/Glyph";
 import { IconDetail } from "@/components/IconDetail";
+import { IconLink } from "@/components/IconSheet";
 import { findEntry, loadCatalog } from "@/lib/icons";
 import { ogImage } from "@/lib/og";
 
@@ -45,12 +46,12 @@ export default async function IconPage({ params }: Props) {
           </h2>
           <div className="grid">
             {related.map((e) => (
-              <Link key={e.slug} href={`/icons/${e.slug}/`} className="card pxu-group" aria-label={e.title}>
+              <IconLink key={e.slug} slug={e.slug} className="card pxu-group" aria-label={e.title}>
                 <span className="card-icon">
                   <Glyph entry={e} size={48} />
                 </span>
                 <span className="card-name">{e.kind === "brand" ? e.title : e.slug}</span>
-              </Link>
+              </IconLink>
             ))}
           </div>
         </section>

@@ -266,8 +266,6 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
 /* ---------- icon detail (sheet in the catalog, and /icons/<slug>/) ---------- */
 .backdrop { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 20px 20px 100px; background: rgba(11, 11, 10, 0.45); backdrop-filter: blur(4px); }
 .sheet { position: relative; width: min(960px, 100%); max-height: calc(100vh - 120px); overflow: auto; overscroll-behavior: contain; background: var(--card); border-radius: 28px; box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.45); }
-.sheet-link { position: absolute; right: 22px; bottom: 18px; font: 15px/1 var(--disp); letter-spacing: 0.04em; color: var(--ink-2); text-decoration: none; }
-.sheet-link:hover { color: var(--ink-0); }
 .detail { display: grid; grid-template-columns: 340px 1fr; }
 .close { position: absolute; top: 14px; right: 16px; z-index: 1; border: 0; background: var(--paper); width: 34px; height: 34px; border-radius: 999px; font-size: 22px; line-height: 1; color: var(--ink-1); }
 .stage {
@@ -291,7 +289,7 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
 .crumbs a:hover { color: var(--ink-0); }
 .sheet-page { width: 100%; max-height: none; overflow: hidden; box-shadow: var(--lift); border: 1px solid var(--rule); }
 .related { margin-top: 44px; }
-.sheet-related { padding: 24px 30px 58px; border-top: 1px solid var(--rule); }
+.sheet-related { padding: 24px 30px 30px; border-top: 1px solid var(--rule); }
 .sheet-related .cat-title { font-size: 26px; }
 .sheet-related .grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
 .sheet-related .card { gap: 8px; padding: 10px; border-radius: 16px; }

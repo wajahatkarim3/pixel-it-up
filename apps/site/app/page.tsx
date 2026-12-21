@@ -9,6 +9,7 @@ import { GITHUB, MAKER_LINKS, NOWKIT, SOLE, SPONSOR, X } from "@/lib/site";
 import { BrandLogo } from "@pixelitup/brands";
 import { PixelIcon } from "@pixelitup/react";
 import { withBase } from "@/lib/base";
+import { IconLink } from "@/components/IconSheet";
 
 const FAVOURITES = ["cat", "rocket", "pizza", "unicorn", "astronaut", "heart-eyes", "dinosaur", "ufo", "bell", "trash", "github-logo", "react-logo", "panda", "wizard", "donut", "hot-air-balloon"];
 
@@ -89,12 +90,12 @@ export default function Home() {
           {FAVOURITES.map((slug) => {
             const e = bySlug.get(slug)!;
             return (
-              <Link key={slug} href={`/icons/${slug}/`} className="card pxu-group" aria-label={e.title}>
+              <IconLink key={slug} slug={slug} className="card pxu-group" aria-label={e.title}>
                 <span className="card-icon">
                   <Glyph entry={e} size={48} />
                 </span>
                 <span className="card-name">{e.kind === "brand" ? e.title : slug}</span>
-              </Link>
+              </IconLink>
             );
           })}
         </div>

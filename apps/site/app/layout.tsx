@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Jersey_15 } from "next/font/google";
 import { Dock } from "@/components/Dock";
+import { IconSheetProvider } from "@/components/IconSheet";
 import { LookProvider, THEME_SCRIPT } from "@/components/Look";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteNav } from "@/components/SiteNav";
@@ -35,10 +36,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <LookProvider>
-          <SiteNav />
-          {children}
-          <SiteFooter />
-          <Dock />
+          <IconSheetProvider>
+            <SiteNav />
+            {children}
+            <SiteFooter />
+            <Dock />
+          </IconSheetProvider>
         </LookProvider>
       </body>
     </html>

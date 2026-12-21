@@ -2,11 +2,11 @@
 
 import { PixelIcon } from "@pixelitup/react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { INK, useLook } from "./Look";
 import { Tip } from "./Tip";
-import { withBase } from "@/lib/base";
+import { useIconSheet } from "./IconSheet";
 
 /** Mono colours; the first swatch (rainbow) means the icons' own colours. */
 const COLORS = [
@@ -21,25 +21,14 @@ const COLORS = [
   ["#EC4899", "Pink"],
 ] as const;
 
-/** Open an icon by slug: in the catalog as a sheet, anywhere else as its page. */
-export const OPEN_EVENT = "pxu:open";
-let slugs: Promise<string[]> | undefined;
-
 /** Floating controls at the bottom of every page, after Trazo's dock: colour, face, theme, random, search. */
 export function Dock() {
   const { look, set } = useLook();
   const path = usePathname();
-  const router = useRouter();
   const onCatalog = path === "/icons" || path === "/icons/";
 
   const search = () => document.getElementById("icon-search")?.focus();
-  const random = async () => {
-    slugs ??= fetch(withBase("/slugs.json")).then((r) => r.json());
-    const all = await slugs;
-    const slug = all[Math.floor(Math.random() * all.length)]!;
-    if (onCatalog) window.dispatchEvent(new CustomEvent(OPEN_EVENT, { detail: slug }));
-    else router.push(`/icons/${slug}/`);
-  };
+  const { random } = useIconSheet();
 
   // ⌘K searches the catalog; on other pages the dock button is a plain link, with no shortcut.
   useEffect(() => {
