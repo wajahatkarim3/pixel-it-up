@@ -4,6 +4,7 @@ import { InstallBox } from "@/components/InstallBox";
 import { SoleBuddy } from "@/components/SoleBuddy";
 import { Tip } from "@/components/Tip";
 import { Stickers } from "@/components/Stickers";
+import { RealUI } from "@/components/RealUI";
 import { counts, loadCatalog } from "@/lib/icons";
 import { GITHUB, MAKER_LINKS, NOWKIT, SOLE, SPONSOR, X } from "@/lib/site";
 import { BrandLogo } from "@pixelitup/brands";
@@ -106,6 +107,8 @@ export default function Home() {
           </Link>
         </p>
       </section>
+
+      <RealUI />
 
       <section className="used">
         <div className="sec-head">
