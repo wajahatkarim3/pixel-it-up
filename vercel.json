@@ -2,7 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "pnpm install --frozen-lockfile",
-  "buildCommand": "pnpm gen && pnpm turbo run build --filter site && rm -rf apps/site/dist && mkdir -p apps/site/dist && cp -R apps/site/out apps/site/dist/pixels",
+  "buildCommand": "pnpm gen && pnpm turbo run build --filter site && rm -rf apps/site/dist && mkdir -p apps/site/dist && cp -R apps/site/out apps/site/dist/pixels && cp apps/site/out/404.html apps/site/dist/404.html",
   "outputDirectory": "apps/site/dist",
-  "redirects": [{ "source": "/", "destination": "/pixels/", "permanent": false }]
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/pixels/",
+      "permanent": false
+    }
+  ]
 }
