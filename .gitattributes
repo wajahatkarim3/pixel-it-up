@@ -1,0 +1,2 @@
+# The scripts used to draw the icons are authoring tools, not the library: keep them out of GitHub's language stats.
+scripts/drafts/** linguist-vendored
