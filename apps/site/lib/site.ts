@@ -33,7 +33,7 @@ export const DOWNLOADS_MIN = 100;
 /** Last month's npm downloads of the React package, fetched once per build. null when npm can't be reached. */
 export async function npmDownloads(): Promise<number | null> {
   try {
-    const r = await fetch(`https://api.npmjs.org/downloads/point/last-month/${NPM_PACKAGE}`, { cache: "force-cache" });
+    const r = await fetch(`https://api.npmjs.org/downloads/point/last-month/${NPM_PACKAGE}`, { next: { revalidate: 3600 } });
     if (!r.ok) return null;
     const n = (await r.json()).downloads;
     return typeof n === "number" ? n : null;
@@ -46,7 +46,7 @@ export async function githubStars(): Promise<number | null> {
   try {
     const r = await fetch("https://api.github.com/repos/wajahatkarim3/pixel-it-up", {
       headers: { Accept: "application/vnd.github+json", "User-Agent": "pixel-it-up-site" },
-      cache: "force-cache",
+      next: { revalidate: 3600 }, // not force-cache: the build cache (kept between Vercel builds) would keep an old count forever
     });
     if (!r.ok) return null;
     const n = (await r.json()).stargazers_count;
