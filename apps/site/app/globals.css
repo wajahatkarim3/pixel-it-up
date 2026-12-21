@@ -115,7 +115,8 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
   filter: drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 12px 14px rgba(18, 18, 18, 0.18));
   animation: pop 0.45s cubic-bezier(0.3, 1.7, 0.5, 1) both, drop-out 0.6s ease-in 2.4s forwards; }
 @keyframes pop { from { scale: 0; opacity: 0; } to { scale: 1; opacity: 1; } }
-@keyframes drop-out { to { scale: 0.3; opacity: 0; translate: -50% -20%; } }
+/* Shrinks and fades where it landed (moving it while it went read as a jump). */
+@keyframes drop-out { to { scale: 0.3; opacity: 0; } }
 @keyframes bob { 50% { transform: translateY(-10px); } }
 @media (prefers-reduced-motion: reduce) { .sticker, .sticker-in, .drop { animation: none; } }
 
