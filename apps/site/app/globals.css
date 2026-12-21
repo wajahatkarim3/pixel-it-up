@@ -37,7 +37,9 @@ html.dark {
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; scrollbar-gutter: stable; }
+/* An open sheet locks the page behind it (the gutter above stops the layout jumping when the scrollbar goes). */
+html:has(.backdrop) { overflow: hidden; }
 html, body { margin: 0; background: var(--paper); }
 body { color: var(--ink-0); font: 16px/1.55 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
 h1, h2, h3 { font-family: var(--disp); font-weight: 400; margin: 0; letter-spacing: 0; }
@@ -263,7 +265,7 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
 
 /* ---------- icon detail (sheet in the catalog, and /icons/<slug>/) ---------- */
 .backdrop { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 20px 20px 100px; background: rgba(11, 11, 10, 0.45); backdrop-filter: blur(4px); }
-.sheet { position: relative; width: min(960px, 100%); max-height: calc(100vh - 120px); overflow: auto; background: var(--card); border-radius: 28px; box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.45); }
+.sheet { position: relative; width: min(960px, 100%); max-height: calc(100vh - 120px); overflow: auto; overscroll-behavior: contain; background: var(--card); border-radius: 28px; box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.45); }
 .sheet-link { position: absolute; right: 22px; bottom: 18px; font: 15px/1 var(--disp); letter-spacing: 0.04em; color: var(--ink-2); text-decoration: none; }
 .sheet-link:hover { color: var(--ink-0); }
 .detail { display: grid; grid-template-columns: 340px 1fr; }
