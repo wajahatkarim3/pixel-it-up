@@ -36,21 +36,21 @@ function filesFor(entries: Entry[], label: string, dir: string) {
     `${[icons && `${icons} icons`, logos && `${logos} brand logos`].filter(Boolean).join(" and ")}, 16x16 pixel art as SVG.`,
     "",
     "Folders",
-    icons ? "  mono/       one colour, follows the text colour (currentColor)" : "",
-    icons ? "  color/      the icon's own colours" : "",
-    icons ? "  face/       colour, with eyes and blush (icons that have a face)" : "",
-    icons ? "  animated/   plays its idle loop anywhere, even as an <img>. Hover and press need the SVG inline. name-idle/-hover/-active.svg loop one state." : "",
-    logos ? "  logos/      brand logos: mono/ and color/" : "",
+    icons ? "  mono/       one colour, follows the text colour (currentColor)" : null,
+    icons ? "  color/      the icon's own colours" : null,
+    icons ? "  face/       colour, with eyes and blush (icons that have a face)" : null,
+    icons ? "  animated/   plays its idle loop anywhere, even as an <img>. Hover and press need the SVG inline. name-idle/-hover/-active.svg loop one state." : null,
+    logos ? "  logos/      brand logos: mono/ and color/" : null,
     "",
     "React components, docs and every icon: " + SITE_URL,
     "",
-    "Icons: MIT licence (see LICENSE).",
+    "Drawings: MIT licence (see LICENSE).",
     logos
       ? "Logos: every logo is a trademark of its owner. Pixel It Up is not affiliated with or endorsed by any of them. Use a logo only to refer to that company, product or language, and follow the owner's brand guidelines."
-      : "",
+      : null,
     "",
   ]
-    .filter((l, i, a) => l !== "" || a[i - 1] !== "")
+    .filter((l) => l !== null)
     .join("\n");
   files.unshift({ path: "README.txt", data: Buffer.from(readme) }, { path: "LICENSE", data: readFileSync(join(ROOT, "LICENSE")) });
   // Everything inside one folder named after the ZIP, so unzipping never spills files.
