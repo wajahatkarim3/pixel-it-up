@@ -39,6 +39,9 @@
       "rows": {
         "6": "..ohbbbbbbbbso.."
       }
+    },
+    "mv1": {
+      "shift": [0, -1]
     }
   },
   "animations": {
@@ -46,6 +49,12 @@
       "seq": [
         ["base", 3200],
         ["blink", 120]
+      ]
+    },
+    "hover": {
+      "seq": [
+        ["mv1", 320],
+        ["base", 320]
       ]
     }
   }

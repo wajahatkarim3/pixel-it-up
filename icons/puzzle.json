@@ -40,6 +40,9 @@
       "rows": {
         "8": ".ohbbbbbbbbhbhbo"
       }
+    },
+    "mv1": {
+      "shift": [-1, 0]
     }
   },
   "animations": {
@@ -47,6 +50,14 @@
       "seq": [
         ["base", 3200],
         ["blink", 120]
+      ]
+    },
+    "hover": {
+      "seq": [
+        ["mv1", 90],
+        ["base", 90],
+        ["mv1", 90],
+        ["base", 680]
       ]
     }
   }

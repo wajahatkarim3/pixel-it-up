@@ -39,6 +39,9 @@
   "frames": {
     "blink": {
       "rows": {}
+    },
+    "mv1": {
+      "shift": [0, 1]
     }
   },
   "animations": {
@@ -46,6 +49,14 @@
       "seq": [
         ["base", 3600],
         ["blink", 120]
+      ]
+    },
+    "hover": {
+      "seq": [
+        ["mv1", 110],
+        ["base", 80],
+        ["mv1", 110],
+        ["base", 700]
       ]
     }
   }
