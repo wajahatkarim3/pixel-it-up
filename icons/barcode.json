@@ -29,5 +29,46 @@
     "................",
     "................",
     "................"
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "3": "aaaaaaaaaaaaaaaa"
+      }
+    },
+    "mv2": {
+      "rows": {
+        "5": "aaaaaaaaaaaaaaaa"
+      }
+    },
+    "mv3": {
+      "rows": {
+        "7": "aaaaaaaaaaaaaaaa"
+      }
+    },
+    "mv4": {
+      "rows": {
+        "9": "aaaaaaaaaaaaaaaa"
+      }
+    },
+    "mv5": {
+      "rows": {
+        "11": "aaaaaaaaaaaaaaaa"
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 90],
+        ["mv2", 90],
+        ["mv3", 90],
+        ["mv4", 90],
+        ["mv5", 90],
+        ["mv4", 90],
+        ["mv3", 90],
+        ["mv2", 90]
+      ]
+    }
+  }
 }

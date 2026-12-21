@@ -42,6 +42,21 @@
       "rows": {
         "5": "..oaohhbbbbso..."
       }
+    },
+    "mv1": {
+      "rows": {
+        "1": "..ooooooooooo...",
+        "2": "..oaohhhhhhbo...",
+        "3": "..oaohbbbbbso...",
+        "4": "..oaohebbbeso...",
+        "6": "..oaopbbbbbpo...",
+        "7": "..oaohbbbbbso...",
+        "9": "..oaobsssssso...",
+        "10": "..oaooooooooo...",
+        "11": "..oaowwwwwwwo...",
+        "12": "..ooooooooooo...",
+        "13": "................"
+      }
     }
   },
   "animations": {
@@ -49,6 +64,14 @@
       "seq": [
         ["base", 3200],
         ["blink", 120]
+      ]
+    },
+    "hover": {
+      "seq": [
+        ["mv1", 120],
+        ["base", 90],
+        ["mv1", 120],
+        ["base", 600]
       ]
     }
   }

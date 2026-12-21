@@ -32,5 +32,44 @@
     ".oooooooooooooo.",
     "................",
     "................"
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "2": ".oooooo..oooooo.",
+        "3": ".owwwwwoowwwwwo.",
+        "4": ".owkkkwoowkkkwo.",
+        "5": ".owwwwwoowwwwwo.",
+        "6": ".owkkkwoowkkkwo.",
+        "7": ".owwwwwoowwwwwo.",
+        "8": ".owkkkwoowkkkwo.",
+        "9": ".owwwwwoowwwwwo.",
+        "11": ".oaaaaaooaaaaao.",
+        "12": ".oooooooooooooo.",
+        "13": "................"
+      }
+    },
+    "mv2": {
+      "rows": {
+        "1": ".oooooo..oooooo.",
+        "2": ".owwwwwoowwwwwo.",
+        "3": ".owkkkwoowkkkwo.",
+        "9": ".owwwwwoowwwwwo.",
+        "10": ".oaaaaaooaaaaao.",
+        "11": ".oooooooooooooo.",
+        "12": "................",
+        "13": "................"
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 70],
+        ["mv2", 150],
+        ["mv1", 70],
+        ["base", 700]
+      ]
+    }
+  }
 }

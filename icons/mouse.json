@@ -41,6 +41,12 @@
       "rows": {
         "9": "..ohbbbbbbbbso.."
       }
+    },
+    "mv1": {
+      "rows": {
+        "4": "....ohbhhbbo....",
+        "5": "...ohbbhhbbbo..."
+      }
     }
   },
   "animations": {
@@ -48,6 +54,14 @@
       "seq": [
         ["base", 3200],
         ["blink", 120]
+      ]
+    },
+    "hover": {
+      "seq": [
+        ["mv1", 120],
+        ["base", 120],
+        ["mv1", 120],
+        ["base", 500]
       ]
     }
   }

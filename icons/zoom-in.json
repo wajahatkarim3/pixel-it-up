@@ -34,5 +34,22 @@
     "...........oaaao",
     "............oao.",
     ".............o.."
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "4": ".obbwwwwwbbo....",
+        "6": ".obwwaaawwso....",
+        "8": ".obbwwwwwsso...."
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 170],
+        ["base", 170]
+      ]
+    }
+  }
 }

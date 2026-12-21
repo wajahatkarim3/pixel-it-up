@@ -35,5 +35,36 @@
     "....ooooooooooo.",
     "................",
     "................"
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "5": "..ohbbkbbbkbbbso",
+        "6": ".ohbbbbkbkbbbbso",
+        "7": "ohbbbbbbkbbbbbso",
+        "8": "obbbbbbkbkbbbbso",
+        "9": ".obbbbkbbbkbbbso"
+      }
+    },
+    "mv2": {
+      "rows": {
+        "5": "..ohbbbbkbbbkbso",
+        "6": ".ohbbbbbbkbkbbso",
+        "7": "ohbbbbbbbbkbbbso",
+        "8": "obbbbbbbbkbkbbso",
+        "9": ".obbbbbbkbbbkbso"
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 80],
+        ["mv2", 80],
+        ["mv1", 80],
+        ["mv2", 80],
+        ["base", 680]
+      ]
+    }
+  }
 }

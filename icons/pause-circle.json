@@ -32,5 +32,27 @@
     "....obssssso....",
     ".....oooooo.....",
     "................"
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "4": "..ohbbbbbbbbbo.."
+      }
+    },
+    "mv2": {
+      "rows": {
+        "11": "..obbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 140],
+        ["base", 60],
+        ["mv2", 140],
+        ["base", 500]
+      ]
+    }
+  }
 }

@@ -31,5 +31,27 @@
     "................",
     "................",
     "................"
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "4": ".ossoosssssssso.",
+        "5": "ossowwosssssssso",
+        "6": "osowwwwossssssso",
+        "7": "oowwwwwwosssssso",
+        "8": "oowwwwwwosssssso",
+        "9": "osowwwwossssssso",
+        "10": "ossowwosssssssso",
+        "11": ".ossoosssssssso."
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 420],
+        ["base", 420]
+      ]
+    }
+  }
 }

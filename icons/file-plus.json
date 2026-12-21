@@ -36,5 +36,23 @@
     "..oooooooooooo..",
     "................",
     "................"
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "6": "..ohbbbbbbbbso..",
+        "8": "..ohbbkkkkbbso..",
+        "9": "..ohbbkkkkbbso..",
+        "11": "..ohbbbbbbbbso.."
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 170],
+        ["base", 170]
+      ]
+    }
+  }
 }

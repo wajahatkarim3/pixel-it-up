@@ -32,5 +32,52 @@
     "..obsssobsssso..",
     "...oooo.ooooo...",
     "................"
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "2": ".....oooo.......",
+        "3": "....ohhhbo......",
+        "4": "....ohssso......",
+        "5": "...ohsoobbo.....",
+        "6": "...ooo..obo.....",
+        "7": "..oho...oso.....",
+        "8": "..obo....ooo....",
+        "9": ".ohso....ohbo...",
+        "10": "ohso......ohbo..",
+        "11": "obsooo.oooohso..",
+        "12": ".ohhhbohhhhso...",
+        "13": ".obsssobsssso...",
+        "14": "..oooo.ooooo...."
+      }
+    },
+    "mv2": {
+      "rows": {
+        "2": ".......oooo.....",
+        "3": "......ohhhbo....",
+        "4": "......ohssso....",
+        "5": ".....ohsoobbo...",
+        "6": ".....ooo..obo...",
+        "7": "....oho...oso...",
+        "8": "....obo....ooo..",
+        "9": "...ohso....ohbo.",
+        "10": "..ohso......ohbo",
+        "11": "..obsooo.oooohso",
+        "12": "...ohhhbohhhhso.",
+        "13": "...obsssobsssso.",
+        "14": "....oooo.ooooo.."
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 80],
+        ["mv2", 80],
+        ["mv1", 80],
+        ["mv2", 80],
+        ["base", 680]
+      ]
+    }
+  }
 }

@@ -32,5 +32,27 @@
     ".....owwwwwwwwwo",
     ".....owwwwwwwwwo",
     "......ooooooooo."
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "7": "owwwwowwaawaawwo",
+        "8": "owwwwowaaaaaaawo",
+        "9": "owwwwowaaaaaaawo",
+        "10": "owwwwowwaaaaawwo",
+        "11": "owwwwowwwaaawwwo",
+        "12": ".ooooowwwwawwwwo"
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["mv1", 140],
+        ["base", 110],
+        ["mv1", 140],
+        ["base", 500]
+      ]
+    }
+  }
 }

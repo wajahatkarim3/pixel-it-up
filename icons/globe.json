@@ -34,5 +34,53 @@
     "....obssssso....",
     ".....oooooo.....",
     "................"
-  ]
+  ],
+  "frames": {
+    "mv1": {
+      "rows": {
+        "4": "..oaaaaaabbbao..",
+        "5": ".ohbaaaaabbbaao.",
+        "6": ".ohbaaaaabbbbso.",
+        "8": ".ohbbbbbbbaabso.",
+        "9": ".ohbbbbbbaaaaso.",
+        "10": ".obbbbbbbaaaaso.",
+        "11": "..oabbbbbaaaso..",
+        "12": "...oabbbbbaso..."
+      }
+    },
+    "mv2": {
+      "rows": {
+        "4": "..oaaaaaaabbbo..",
+        "5": ".ohabaaaaabbbao.",
+        "6": ".ohbbaaaaabbbso.",
+        "8": ".ohbbbbbbbbaaso.",
+        "9": ".ohabbbbbbaaaso.",
+        "10": ".oabbbbbbbaaaso.",
+        "11": "..oaabbbbbaaso..",
+        "12": "...oaabbbbbso..."
+      }
+    },
+    "mv3": {
+      "rows": {
+        "4": "..obaaaaaaabbo..",
+        "5": ".ohaabaaaaabbbo.",
+        "6": ".ohbbbaaaaabbso.",
+        "8": ".ohabbbbbbbbaso.",
+        "9": ".ohaabbbbbbaaso.",
+        "10": ".oaabbbbbbbaaso.",
+        "11": "..oaaabbbbbaso..",
+        "12": "...obaabbbbso..."
+      }
+    }
+  },
+  "animations": {
+    "hover": {
+      "seq": [
+        ["base", 130],
+        ["mv1", 130],
+        ["mv2", 130],
+        ["mv3", 130]
+      ]
+    }
+  }
 }
