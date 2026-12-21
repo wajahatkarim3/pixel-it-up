@@ -140,4 +140,11 @@ export function loadCatalog() {
   return cache;
 }
 
+/** Totals for copy: icons, logos, and icons that animate (logos never do). */
+export function counts() {
+  const { entries } = loadCatalog();
+  const icons = entries.filter((e) => e.kind === "icon");
+  return { all: entries.length, icons: icons.length, logos: entries.length - icons.length, animated: icons.filter((e) => e.states.length > 0).length };
+}
+
 export const findEntry = (slug: string) => loadCatalog().entries.find((e) => e.slug === slug);

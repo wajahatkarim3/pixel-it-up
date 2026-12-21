@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { ogImage } from "@/lib/og";
 import { Catalog } from "@/components/Catalog";
-import { loadCatalog } from "@/lib/icons";
+import { counts, loadCatalog } from "@/lib/icons";
 
-const DESCRIPTION = `Browse ${loadCatalog().entries.length} animated pixel-art icons and brand logos. Search, recolour, turn faces on, copy React code or download SVG.`;
+const n = counts();
+const DESCRIPTION = `Browse ${n.icons} pixel-art icons (${n.animated} animated) and ${n.logos} brand logos. Search, recolour, turn faces on, copy React code or download SVG.`;
 
 export const metadata: Metadata = {
   title: "All icons",

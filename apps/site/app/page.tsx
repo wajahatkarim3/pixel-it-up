@@ -4,7 +4,7 @@ import { InstallBox } from "@/components/InstallBox";
 import { SoleBuddy } from "@/components/SoleBuddy";
 import { Tip } from "@/components/Tip";
 import { Stickers } from "@/components/Stickers";
-import { loadCatalog } from "@/lib/icons";
+import { counts, loadCatalog } from "@/lib/icons";
 import { GITHUB, MAKER_LINKS, NOWKIT, SOLE, SPONSOR, X } from "@/lib/site";
 import { BrandLogo } from "@pixelitup/brands";
 import { PixelIcon } from "@pixelitup/react";
@@ -15,6 +15,7 @@ const FAVOURITES = ["cat", "rocket", "pizza", "unicorn", "astronaut", "heart-eye
 
 export default function Home() {
   const { entries, sections } = loadCatalog();
+  const n = counts();
   const logos = entries.filter((e) => e.kind === "brand").length;
   const iconSets = sections.filter((s) => s.tab !== "brands" && s.tab !== "languages").length;
   const bySlug = new Map(entries.map((e) => [e.slug, e]));
@@ -59,11 +60,11 @@ export default function Home() {
         </div>
         <div className="tile tile-pink pxu-group">
           <h3>alive on hover</h3>
-          <p>Bells ring, hearts beat, trash lids pop. Pure CSS, so it works in Server Components.</p>
+          <p>{n.animated} icons move on hover. Rockets launch, clocks tick, padlocks pop open. Pure CSS, so it works in Server Components.</p>
           <div className="tile-icons">
-            <Glyph entry={icon("bell")} size={64} />
-            <Glyph entry={icon("heart")} size={64} />
-            <Glyph entry={icon("trash")} size={64} />
+            <Glyph entry={icon("rocket")} size={64} />
+            <Glyph entry={icon("clock")} size={64} />
+            <Glyph entry={icon("lock")} size={64} />
           </div>
         </div>
         <div className="tile tile-green">

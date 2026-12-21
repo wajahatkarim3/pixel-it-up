@@ -5,7 +5,7 @@ import { IconSheetProvider } from "@/components/IconSheet";
 import { LookProvider, THEME_SCRIPT } from "@/components/Look";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteNav } from "@/components/SiteNav";
-import { loadCatalog } from "@/lib/icons";
+import { counts } from "@/lib/icons";
 import { ogImage } from "@/lib/og";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
@@ -17,7 +17,8 @@ const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 const SITE_OG = ogImage("site", "Pixel It Up: animated pixel icons for React and SVG");
 const TITLE = "Pixel It Up: animated pixel icons for React and SVG";
-const DESCRIPTION = `${loadCatalog().entries.length} free, open-source animated pixel-art icons and brand logos for React, Next.js and plain SVG. Hover them, recolour them, give them faces.`;
+const n = counts();
+const DESCRIPTION = `${n.icons} free, open-source pixel-art icons for React, Next.js and plain SVG, ${n.animated} of them animated, plus ${n.logos} brand logos. Hover them, recolour them, give them faces.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
