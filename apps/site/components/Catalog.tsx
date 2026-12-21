@@ -9,8 +9,9 @@ import { InstallBox } from "./InstallBox";
 import { OPEN_EVENT } from "./Dock";
 import { Glyph } from "./Glyph";
 import { IconDetail } from "./IconDetail";
+import { BASE, withBase } from "@/lib/base";
 
-const slugFromPath = (p: string) => /^\/icons\/([^/]+)\/?$/.exec(p)?.[1] ?? null;
+const slugFromPath = (p: string) => /^\/icons\/([^/]+)\/?$/.exec(p.slice(BASE.length))?.[1] ?? null;
 
 /** Tabs, search and every icon and logo, grouped in sections. Opening one shows it in a sheet at /icons/<slug>/. */
 export function Catalog({ entries, sections, tabs }: { entries: Entry[]; sections: Section[]; tabs: Tab[] }) {
@@ -28,14 +29,14 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
     // Jump back to the first result, with the tabs where they stick.
     const y = (top.current?.getBoundingClientRect().top ?? 0) + window.scrollY - 12;
     if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" });
-    history.replaceState(history.state, "", id === "all" ? "/icons/" : `/icons/#${id}`);
+    history.replaceState(history.state, "", withBase(id === "all" ? "/icons/" : `/icons/#${id}`));
   };
   const show = useCallback(
     (slug: string) => {
       const e = bySlug.get(slug);
       if (!e) return;
       setOpen(e);
-      history.pushState(history.state, "", `/icons/${slug}/`);
+      history.pushState(history.state, "", withBase(`/icons/${slug}/`));
       pushed.current = true;
     },
     [bySlug],
@@ -43,12 +44,12 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
   // From one icon to another inside the sheet: replace the URL, so closing still goes straight back to /icons/.
   const swap = (e: Entry) => {
     setOpen(e);
-    history.replaceState(history.state, "", `/icons/${e.slug}/`);
+    history.replaceState(history.state, "", withBase(`/icons/${e.slug}/`));
     sheet.current?.scrollTo({ top: 0, behavior: "smooth" });
   };
   const close = useCallback(() => {
     if (pushed.current) history.back();
-    else history.replaceState(history.state, "", "/icons/");
+    else history.replaceState(history.state, "", withBase("/icons/"));
     pushed.current = false;
     setOpen(null);
   }, []);
@@ -138,7 +139,7 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
             {g.items.map((e) => (
               <a
                 key={e.slug}
-                href={`/icons/${e.slug}/`}
+                href={withBase(`/icons/${e.slug}/`)}
                 className="card pxu-group"
                 onClick={(ev) => {
                   if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
@@ -168,7 +169,7 @@ export function Catalog({ entries, sections, tabs }: { entries: Entry[]; section
           <div ref={sheet} className="sheet" role="dialog" aria-modal="true" aria-label={open.title} onClick={(e) => e.stopPropagation()}>
             <IconDetail key={open.slug} entry={open} onClose={close} />
             <Related entry={open} entries={entries} sections={sections} onPick={swap} />
-            <a className="sheet-link" href={`/icons/${open.slug}/`}>
+            <a className="sheet-link" href={withBase(`/icons/${open.slug}/`)}>
               open page →
             </a>
           </div>
@@ -192,7 +193,7 @@ function Related({ entry, entries, sections, onPick }: { entry: Entry; entries: 
         {more.map((e) => (
           <a
             key={e.slug}
-            href={`/icons/${e.slug}/`}
+            href={withBase(`/icons/${e.slug}/`)}
             className="card pxu-group"
             onClick={(ev) => {
               if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;

@@ -1,6 +1,7 @@
 import { PixelIcon } from "@pixelitup/react";
 import Link from "next/link";
 import { GITHUB, NPM, REQUEST_ICON, SHIPKARO, SOLE } from "@/lib/site";
+import { withBase } from "@/lib/base";
 
 const COLUMNS: [string, [string, string][]][] = [
   ["Product", [["Icons", "/icons/"], ["Brand logos", "/icons/#brands"], ["Docs", "/docs/"], ["npm", NPM]]],
@@ -14,8 +15,8 @@ export function MadeBy() {
   return (
     <a className="made-by" href={SHIPKARO} target="_blank" rel="noopener">
       made with <PixelIcon name="heart" size={16} palette animate={false} /> by
-      <img className="sk-light" src="/brand/shipkaro.png" alt="shipkaro" width={78} height={19} />
-      <img className="sk-dark" src="/brand/shipkaro-dark.png" alt="shipkaro" width={78} height={19} />
+      <img className="sk-light" src={withBase("/brand/shipkaro.png")} alt="shipkaro" width={78} height={19} />
+      <img className="sk-dark" src={withBase("/brand/shipkaro-dark.png")} alt="shipkaro" width={78} height={19} />
     </a>
   );
 }

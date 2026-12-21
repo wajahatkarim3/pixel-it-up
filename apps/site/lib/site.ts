@@ -1,8 +1,8 @@
 /**
- * Where the site lives, for canonical URLs, the sitemap and og:image links.
- * PLACEHOLDER until the domain is picked: set SITE_URL at build time or change it here.
+ * Where the site lives, for canonical URLs, the sitemap, og:image links and the URL printed on og images.
+ * Must end in the same path as basePath in next.config.ts. Override with SITE_URL at build time.
  */
-export const SITE_URL = (process.env.SITE_URL ?? "https://pixelitup.dev").replace(/\/$/, "");
+export const SITE_URL = (process.env.SITE_URL ?? "https://shipkaro.dev/pixels").replace(/\/$/, "");
 export const GITHUB = "https://github.com/wajahatkarim3/pixel-it-up";
 export const NPM = "https://www.npmjs.com/package/@pixelitup/react";
 export const REQUEST_ICON = `${GITHUB}/issues/new?labels=icon-request&title=${encodeURIComponent("[Icon request]: ")}`;

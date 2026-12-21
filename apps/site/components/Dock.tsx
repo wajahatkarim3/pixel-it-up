@@ -6,6 +6,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { INK, useLook } from "./Look";
 import { Tip } from "./Tip";
+import { withBase } from "@/lib/base";
 
 /** Mono colours; the first swatch (rainbow) means the icons' own colours. */
 const COLORS = [
@@ -33,7 +34,7 @@ export function Dock() {
 
   const search = () => document.getElementById("icon-search")?.focus();
   const random = async () => {
-    slugs ??= fetch("/slugs.json").then((r) => r.json());
+    slugs ??= fetch(withBase("/slugs.json")).then((r) => r.json());
     const all = await slugs;
     const slug = all[Math.floor(Math.random() * all.length)]!;
     if (onCatalog) window.dispatchEvent(new CustomEvent(OPEN_EVENT, { detail: slug }));

@@ -8,6 +8,7 @@ import { loadCatalog } from "@/lib/icons";
 import { GITHUB, MAKER_LINKS, NOWKIT, SOLE, SPONSOR, X } from "@/lib/site";
 import { BrandLogo } from "@pixelitup/brands";
 import { PixelIcon } from "@pixelitup/react";
+import { withBase } from "@/lib/base";
 
 const FAVOURITES = ["cat", "rocket", "pizza", "unicorn", "astronaut", "heart-eyes", "dinosaur", "ufo", "bell", "trash", "github-logo", "react-logo", "panda", "wizard", "donut", "hot-air-balloon"];
 
@@ -116,7 +117,7 @@ export default function Home() {
             <p>A to-do app that lives in your MacBook&apos;s notch. One task at a time, and a pixel buddy that eats every task you finish. Its buddies are drawn in the same pixel style as these icons.</p>
             <span className="pill dark">heysole.app →</span>
           </div>
-          <img className="used-shot" src="/brand/sole-notch.webp" width={640} height={560} alt="sole's to-do list open in the MacBook notch" />
+          <img className="used-shot" src={withBase("/brand/sole-notch.webp")} width={640} height={560} alt="sole's to-do list open in the MacBook notch" />
         </a>
       </section>
 
@@ -131,11 +132,11 @@ export default function Home() {
         <p className="sp-fine">Click the empty slot to add your logo.</p>
         <div className="sp-row">
           <a className="sp-tile tipped" href={NOWKIT} aria-label="NowKit">
-            <img src="/brand/nowkit.png" width={96} height={96} alt="" />
+            <img src={withBase("/brand/nowkit.png")} width={96} height={96} alt="" />
             <Tip title="NowKit" sub="Mobile app starter kits" />
           </a>
           <a className="sp-tile sp-light tipped" href={SOLE} aria-label="sole">
-            <img src="/brand/sole.svg" width={60} height={60} alt="" />
+            <img src={withBase("/brand/sole.svg")} width={60} height={60} alt="" />
             <Tip title="sole" sub="A to-do app in your notch" />
           </a>
           <a className="sp-tile sp-add tipped" href={SPONSOR} aria-label="Become a sponsor">
@@ -166,7 +167,7 @@ export default function Home() {
 
       <section className="maker">
         <div className="mk-face">
-          <img className="me" src="/brand/wajahat.jpg" width={128} height={128} alt="Wajahat Karim" loading="lazy" />
+          <img className="me" src={withBase("/brand/wajahat.jpg")} width={128} height={128} alt="Wajahat Karim" loading="lazy" />
           <span className="perch">
             <Glyph entry={icon("star")} size={52} face />
           </span>

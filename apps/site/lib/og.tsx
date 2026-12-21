@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import type { Entry } from "./icons";
+import { SITE_URL } from "./site";
 
 // og:image for the site and for every icon page, rendered once at build time (static export).
 export const OG_SIZE = { width: 1200, height: 630 };
@@ -34,6 +35,18 @@ const Brand = () => (
 /** og:image entry for page metadata. */
 export const ogImage = (file: string, alt: string) => ({ url: `/og/${file}.png`, ...OG_SIZE, alt, type: "image/png" });
 
+/** The page's address, printed on the card: shipkaro.dev/pixels, shipkaro.dev/pixels/icons/cat. */
+function Url({ path = "" }: { path?: string }) {
+  const text = SITE_URL.replace(/^https?:\/\//, "") + path;
+  // One line always: long icon URLs get a smaller font (Jersey is about 0.5em per character).
+  const fontSize = Math.min(30, Math.floor(1000 / text.length));
+  return (
+    <div style={{ display: "flex", marginTop: 28 }}>
+      <span style={{ fontFamily: "Jersey", fontSize, whiteSpace: "nowrap", color: "#fff", background: INK, borderRadius: 999, padding: "10px 22px 12px" }}>{text}</span>
+    </div>
+  );
+}
+
 export function render(node: React.ReactElement) {
   return new ImageResponse(node, { ...OG_SIZE, fonts: [{ name: "Jersey", data: jersey(), weight: 400, style: "normal" }] });
 }
@@ -46,7 +59,8 @@ export function siteCard(count: number, picks: Pick<Entry, "name" | "kind" | "fa
         <Brand />
         <div style={{ display: "flex", flexDirection: "column" }}>
           <span style={{ fontFamily: "Jersey", fontSize: 120, lineHeight: 0.9, color: INK }}>{`${count} pixel icons`}</span>
-          <span style={{ marginTop: 24, fontSize: 30, color: INK_2 }}>Animated, free and open source. For React and SVG.</span>
+          <span style={{ marginTop: 24, fontSize: 30, color: INK_2 }}>Animated, free, for React and SVG.</span>
+          <Url />
         </div>
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", alignContent: "center", gap: 20, marginLeft: "auto", width: 476 }}>
@@ -73,6 +87,7 @@ export function iconCard(e: Entry) {
         <div style={{ display: "flex", flexDirection: "column" }}>
           <span style={{ fontFamily: "Jersey", fontSize: e.title.length > 14 ? 76 : 104, lineHeight: 0.9, color: INK }}>{e.title}</span>
           <span style={{ marginTop: 20, fontSize: 30, color: INK_2 }}>{`${what} for React and SVG`}</span>
+          <Url path={`/icons/${e.slug}`} />
         </div>
       </div>
     </div>,
