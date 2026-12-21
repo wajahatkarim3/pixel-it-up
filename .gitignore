@@ -18,3 +18,5 @@ next-env.d.ts
 *.tsbuildinfo
 apps/site/public/svg/
 packages/brands/src/generated/
+apps/site/dist/
+.vercel

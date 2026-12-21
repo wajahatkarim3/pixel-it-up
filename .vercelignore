@@ -1,0 +1,11 @@
+# Vercel builds from source: never upload local installs or build output.
+node_modules
+**/node_modules
+.turbo
+.preview
+.next
+apps/site/out
+apps/site/dist
+apps/site/public/svg
+packages/*/dist
+packages/*/src/generated
