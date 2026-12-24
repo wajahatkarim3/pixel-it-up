@@ -1,6 +1,6 @@
 # @pixelitup/react
 
-**442 hand-drawn pixel icons for React. 427 of them move when you hover them.**
+**442 cute pixel icons for React. 427 of them move when you hover them.**
 
 Bells ring, rockets launch, clocks tick and padlocks pop open. Every icon is a 16×16 sprite, and over a hundred of them can wear a face. Zero dependencies, and it works in React Server Components.
 

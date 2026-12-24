@@ -36,7 +36,7 @@ export default function Home() {
             that come alive.
           </h1>
           <p className="sub">hover them. poke them. give them faces.</p>
-          <p className="lede">Hand-drawn pixel-art icons that blink, beat and ring. One tiny component, no dependencies, crisp at every size.</p>
+          <p className="lede">Cute pixel-art icons that blink, beat and ring. One tiny component, no dependencies, crisp at every size.</p>
           <div className="cta">
             <Link className="pill dark big" href="/icons/">
               browse {entries.length} icons
