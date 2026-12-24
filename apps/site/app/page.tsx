@@ -26,10 +26,10 @@ export default function Home() {
       <header className="hero">
         <Stickers />
         <div className="hero-copy">
-          <p className="kicker">
-            <Glyph entry={icon("flame")} size={16} />
-            animated pixel icons · react · svg
-          </p>
+          <a className="kicker" href={SPONSOR}>
+            <Glyph entry={icon("heart")} size={16} />
+            sponsor pixel it up on github →
+          </a>
           <h1>
             pixel icons
             <br />

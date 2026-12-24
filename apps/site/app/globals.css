@@ -92,6 +92,8 @@ svg.pxu { image-rendering: pixelated; flex: none; display: block; }
   background: var(--card); border: 1px solid var(--rule); border-radius: 999px; box-shadow: var(--lift);
   font: 13px/1 var(--mono); letter-spacing: 0.06em; color: var(--ink-1);
 }
+a.kicker { text-decoration: none; transition: color 0.15s, border-color 0.15s; }
+a.kicker:hover { color: var(--ink-0); border-color: var(--ink-2); }
 .hero h1 { font-size: clamp(56px, 9.6vw, 128px); line-height: 0.86; }
 .sub { margin: 18px 0 0; font: clamp(28px, 3.6vw, 42px)/1 var(--disp); color: var(--gold); letter-spacing: 0.02em; }
 .lede { margin: 20px auto 30px; max-width: 470px; font-size: 17px; color: var(--ink-1); }
