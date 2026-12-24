@@ -133,10 +133,10 @@ export default function Home() {
           sponsors. <Glyph entry={icon("cat")} size={56} className="sp-mascot" />
         </h2>
         <p>
-          You just scrolled to the good part of the page. Pixel It Up is built by one developer, for everyone, and it keeps going because of kind sponsors like
-          these.
+          I make Pixel It Up on my own, and every icon in it is free. NowKit and sole are my own products, keeping the first two spots warm. Sponsors pay for the
+          time I spend drawing new icons.
         </p>
-        <p className="sp-fine">Click the empty slot to add your logo.</p>
+        <p className="sp-fine">The next spot is yours. Click the + to put your logo here.</p>
         <div className="sp-row">
           <a className="sp-tile tipped" href={NOWKIT} aria-label="NowKit">
             <img src={withBase("/brand/nowkit.png")} width={96} height={96} alt="" />
@@ -157,6 +157,11 @@ export default function Home() {
             <span className="sp-badge">+</span>
             <Tip title="Star on GitHub" sub="Free, and it helps a lot" />
           </a>
+          <a className="sp-tile sp-support tipped" href={SPONSOR} aria-label="Sponsor on GitHub">
+            <PixelIcon name="heart" size={48} palette />
+            <span className="sp-badge">+</span>
+            <Tip title="Sponsor on GitHub" sub="Monthly or one time" />
+          </a>
           <a className="sp-tile sp-support tipped" href={X} aria-label="Talk about sponsoring on X">
             <BrandLogo name="x" size={32} color="currentColor" />
             <span className="sp-badge">
@@ -166,9 +171,9 @@ export default function Home() {
           </a>
         </div>
         <p className="sp-sign">
-          Thank you all.
+          Thank you so much,
           <br />
-          Wajahat.
+          Wajahat
         </p>
       </section>
 

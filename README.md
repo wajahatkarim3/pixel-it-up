@@ -1,7 +1,7 @@
 <div align="center"><img src=".github/readme/landing.webp" alt="Pixel It Up: pixel icons that come alive" width="100%"/></div>
 <h1 align="center">👾 Pixel It Up</h1>
 <h4 align="center">Hand-drawn pixel icons for React and SVG that come alive when you hover them.<br/>527 icons and logos, free and open source.</h4>
-<p align="center"><a href="https://shipkaro.dev/pixels"><b>🌐 shipkaro.dev/pixels</b></a> &nbsp;·&nbsp; <a href="https://shipkaro.dev/pixels/icons/"><b>🔍 Browse every icon</b></a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/@pixelitup/react"><b>📦 npm</b></a></p>
+<p align="center"><a href="https://shipkaro.dev/pixels"><b>🌐 shipkaro.dev/pixels</b></a> &nbsp;·&nbsp; <a href="https://shipkaro.dev/pixels/icons/"><b>🔍 Browse every icon</b></a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/@pixelitup/react"><b>📦 npm</b></a> &nbsp;·&nbsp; <a href="https://github.com/sponsors/wajahatkarim3"><b>💖 Sponsor</b></a></p>
 <div align="center"><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fshipkaro.dev%2Fpixels&text=Pixel%20It%20Up%3A%20527%20hand-drawn%20pixel%20icons%20for%20React%20that%20come%20alive%20on%20hover.%20Free%20and%20open%20source&hashtags=react%2Cicons%2Cpixelart%2Copensource">
         <img src="https://img.shields.io/twitter/url/http/shields.io.svg?style=social"/>
     </a> <a href="https://twitter.com/WajahatKarim">
@@ -197,7 +197,8 @@ more fun, here is how you can help:
 
 - **[Star the repo](https://github.com/wajahatkarim3/pixel-it-up)**: it really helps more people find it.
 - **[Share it on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Fshipkaro.dev%2Fpixels&text=Pixel%20It%20Up%3A%20527%20hand-drawn%20pixel%20icons%20for%20React%20that%20come%20alive%20on%20hover.%20Free%20and%20open%20source)** with your team or your followers.
-- **[Become a sponsor](https://twitter.com/WajahatKarim)**: send me a message on X, and your product gets a spot on the [website](https://shipkaro.dev/pixels) and in this README.
+- **[Sponsor me on GitHub](https://github.com/sponsors/wajahatkarim3)**: monthly or one time. Some tiers put your logo in this README and on the [website](https://shipkaro.dev/pixels).
+- **[Ask me on X](https://twitter.com/WajahatKarim)** if you have a question about sponsoring.
 
 ### 🌟 Official Sponsors
 
@@ -206,7 +207,7 @@ more fun, here is how you can help:
   &nbsp;&nbsp;
   <a href="https://heysole.app"><img src=".github/readme/sponsor-sole.png" alt="sole" width="64" height="64"/></a>
   &nbsp;&nbsp;
-  <a href="https://twitter.com/WajahatKarim"><img src=".github/readme/sponsor-add.png" alt="Become a sponsor" title="Become a sponsor" width="64" height="64"/></a>
+  <a href="https://github.com/sponsors/wajahatkarim3"><img src=".github/readme/sponsor-add.png" alt="Become a sponsor" title="Become a sponsor" width="64" height="64"/></a>
 </p>
 
 - **[NowKit](https://kit.shipkaro.dev)**: Mobile app starter kits.

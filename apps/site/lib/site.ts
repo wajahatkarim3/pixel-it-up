@@ -15,8 +15,8 @@ export const MAKER_LINKS = [
   { href: "https://github.com/wajahatkarim3", label: "wajahatkarim3", sub: "GitHub", icon: "github", kind: "brand" },
   { href: "https://youtube.com/@wajahatkarim-yt", label: "@wajahatkarim-yt", sub: "YouTube", icon: "youtube", kind: "brand" },
 ] as const;
-/** Where "become a sponsor" goes until there is a checkout: a DM on X. */
-export const SPONSOR = X;
+/** Where every "become a sponsor" link goes: the GitHub Sponsors page. */
+export const SPONSOR = "https://github.com/sponsors/wajahatkarim3";
 export const SHIPKARO = "https://shipkaro.dev";
 export const SOLE = "https://heysole.app";
 export const NOWKIT = "https://kit.shipkaro.dev";

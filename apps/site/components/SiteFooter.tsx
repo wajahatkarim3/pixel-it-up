@@ -1,12 +1,12 @@
 import { PixelIcon } from "@pixelitup/react";
 import { PageLink } from "./PageLink";
-import { GITHUB, NPM, REQUEST_ICON, SHIPKARO, SOLE } from "@/lib/site";
+import { GITHUB, NPM, REQUEST_ICON, SHIPKARO, SOLE, SPONSOR } from "@/lib/site";
 import { withBase } from "@/lib/base";
 
 const COLUMNS: [string, [string, string][]][] = [
   ["Product", [["Icons", "/icons/"], ["Brand logos", "/icons/#brands"], ["Docs", "/docs/"], ["npm", NPM]]],
   ["Contribute", [["Request an icon", REQUEST_ICON], ["Report a bug", `${GITHUB}/issues/new?labels=bug`], ["Icon source files", `${GITHUB}/tree/main/icons`]]],
-  ["Community", [["GitHub", GITHUB], ["Issues & feedback", `${GITHUB}/issues`], ["Releases", `${GITHUB}/releases`]]],
+  ["Community", [["GitHub", GITHUB], ["Sponsor", SPONSOR], ["Issues & feedback", `${GITHUB}/issues`], ["Releases", `${GITHUB}/releases`]]],
   ["Legal", [["MIT license", `${GITHUB}/blob/main/LICENSE`], ["Trademarks", "/docs/#logos"]]],
 ];
 
